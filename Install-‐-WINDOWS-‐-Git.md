@@ -4,7 +4,8 @@ Git helps you download and manage projects from websites like GitHub. Here's how
 
 1. Go to the Git website: [https://git-scm.com/downloads](https://git-scm.com/downloads)
 2. Click the **Download for Windows** button.
-3. Wait for the download to finish. It might take a few minutes.
+3. You will typically be downloading **Standalone Installer** and specifically the **64-bit Git for Windows Setup**.
+4. Wait for the download to finish. It might take a few minutes.
 
 ## Step 2: Install Git
 
