@@ -1,4 +1,4 @@
-Git helps you download and manage projects from websites like GitHub. Here's how to install it on your Windows computer:
+Git helps you download and manage projects from websites like GitHub. Here's how to install it on your Windows computer:<br>
 
 ## Step 1: Download Git
 
@@ -7,7 +7,7 @@ Git helps you download and manage projects from websites like GitHub. Here's how
 3. You will typically be downloading **Standalone Installer** and specifically the **64-bit Git for Windows Setup**.
 4. Wait for the download to finish. It might take a few minutes.
 
-## Step 2: Install Git (Uses around 350MB of disk space)
+## Step 2: Install Git
 
 1. Find the file you just downloaded. It's probably in your Downloads folder.
 2. Double-click the file. Its name will look something like "Git-2.x.x-64-bit.exe".
