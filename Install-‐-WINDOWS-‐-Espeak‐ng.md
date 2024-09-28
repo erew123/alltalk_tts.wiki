@@ -4,7 +4,7 @@ Because of this role, installing eSpeak-NG is essential for AllTalk to function 
 
 ## Installation Steps
 
-eSpeak-NG comes with AllTalk, so you don't need to download it separately. Here's how to install it:
+eSpeak-NG comes with AllTalk, so you don't need to download it separately. Once you `git clone` the AllTalk repository, here's how to install it:
 
 1. Find the installer:
    - Open the AllTalk folder on your computer
