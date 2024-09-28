@@ -1,0 +1,1 @@
+To download & manage Github projects, you will need to install Git. This can be downloaded from the Git SCM website [here](https://git-scm.com/downloads)
