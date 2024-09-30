@@ -9,6 +9,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 
 ## Features
 - [Low VRAM Option](https://github.com/erew123/alltalk_tts/wiki/Low-VRAM-Option)
+- [Multi Engine Manager](https://github.com/erew123/alltalk_tts/wiki/Multi-Engine-Manager) (Simultaneous TTS requests & Queue system)
 - [Narrator Function](https://github.com/erew123/alltalk_tts/wiki/Narrator-Function)
 - [RVC (Retrieval-based Voice Conversion)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
 - [TTS Generator](https://github.com/erew123/alltalk_tts/wiki/TTS-Generator) (Bulk TTS generation)
