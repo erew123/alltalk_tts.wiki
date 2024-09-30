@@ -1,6 +1,7 @@
 The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not be applicable to **AllTalk V1**
 
 ## Installation
+- [GOOGLE COLAB](https://github.com/erew123/alltalk_tts/wiki/Google-COLAB)
 - [LINUX - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-LINUX-%E2%80%90-Requirements-and-DeepSpeed)
 - [WINDOWS - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Windows-%E2%80%90-Requirements-&-DeepSpeed)
   - [WINDOWS - Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
