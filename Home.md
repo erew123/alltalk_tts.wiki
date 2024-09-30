@@ -11,6 +11,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [RVC (Retrieval-based Voice Conversion)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
 
 ## 3rd Party integrations
+- [Home Assistant](https://github.com/erew123/alltalk_tts/wiki/Home-Assistant-Integration)
 - [Kobold Support](https://github.com/erew123/alltalk_tts/wiki/Kobold-Support)
 - [OpenAI API V1 Speech endpoint built into AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
 - [SillyTavern Extension](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
