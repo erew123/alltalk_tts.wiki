@@ -1,7 +1,5 @@
 The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not be applicable to **AllTalk V1**
 
-# AllTalk TTS Wiki
-
 ## Installation
 - [WINDOWS - Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
 - [WINDOWS - Git](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Git)
