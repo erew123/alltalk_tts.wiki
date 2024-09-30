@@ -89,8 +89,7 @@ To manage these limitations effectively:
 - Choose number of files per export block (recommended: 500 or less)
 - Lower export batches reduce memory requirements, beneficial for 8GB or 16GB systems.
 
-## Exporting and Importing JSON
-
+### Exporting and Importing JSON
 The JSON export and import feature is a crucial tool for managing your TTS generation projects:
 
 - **Purpose**: Save your work, transfer between sessions, or create backups.
