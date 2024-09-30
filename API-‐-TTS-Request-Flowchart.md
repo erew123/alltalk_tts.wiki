@@ -14,7 +14,7 @@ flowchart TD
     X -->|No| Z[Return error to request source and stop]
     W -->|No| H{Is Narrator Enabled in the request?}
     H -->|No| I[Send all text to TTS Engine]
-    H -->|Yes| J[Identify text type]
+    H -->|Yes| J[Identify text type Character/Narrator]
     J --> K[Process based on text type & send to TTS Engine]
     I --> L[Apply API Allowed Text Filtering/Passthrough from Global API settings]
     K --> L
