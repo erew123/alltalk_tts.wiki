@@ -10,6 +10,8 @@ AllTalk can be seamlessly integrated with SillyTavern to enhance your text-to-sp
  - `\SillyTavern\public\scripts\extensions\tts\`
 4. This will replace the existing `alltalk.js` file, updating the extension to the latest version.
 
+NOTE: Text-generation-webui users will need to disable the `Enable TTS` option in TGWUI's chat interface extensions area, otherwise not only will SillyTavern generate TTS, but also TGWUI will generate TTS, resulting in duplicate audio and long strings of numbers being pronounced in the audio.
+
 ## Configuration
 
 ### Changing the Default IP Address
