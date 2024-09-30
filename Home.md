@@ -12,8 +12,9 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 
 ## 3rd Party integrations
 - [Kobold Support](https://github.com/erew123/alltalk_tts/wiki/Kobold-Support)
-- [SillyTavern Extension](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
 - [OpenAI API V1 Speech endpoint built into AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
+- [SillyTavern Extension](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
+- [Text generation webui REMOTE extension](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension)
 
 ## API Documentation
 - [Best Practices AllTalk API Integration](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Best-Practices-AllTalk-API-Integration)
