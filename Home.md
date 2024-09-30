@@ -18,3 +18,6 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [Standard Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Standard-Generation-API)
 - [Streaming TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Streaming-TTS-Generation-API)
 - [TTS Request Flowchart](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-TTS-Request-Flowchart)
+
+## Support & Diagnostics
+- [AllTalk Diagnostics Tool](https://github.com/erew123/alltalk_tts/wiki/AllTalk-Diagnostics-Tool)
