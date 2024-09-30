@@ -1,0 +1,1 @@
+The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not be applicable to **AllTalk V1**
