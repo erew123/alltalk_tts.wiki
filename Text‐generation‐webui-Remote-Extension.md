@@ -1,0 +1,38 @@
+Aside from installing AllTalk as part of Text-generation-webui, AllTalk can be integrated with Text-generation-webui as a **remote extension**, allowing you to use AllTalk's TTS capabilities without installing it directly within Text-generation-webui's Python environment. This setup is ideal for users who want to run AllTalk on separate hardware or in its own Python environment.
+
+## Features
+
+- Connect to a remote AllTalk server from Text-generation-webui
+- Access all AllTalk TTS features through Text-generation-webui interface
+- Maintain separate environments or hardware for Text-generation-webui and AllTalk
+
+## Installation
+
+1. Locate your Text-generation-webui installation directory.
+2. In the `extensions` folder, create a new folder named `alltalk_tts`.
+3. Copy all files from the `\alltalk_tts\system\TGWUI Extension` folder into the newly created `alltalk_tts` folder.
+
+## Setup
+
+1. Start or restart Text-generation-webui.
+2. In the Text-generation-webui interface, find and select the "alltalk_tts" extension in the list of available extensions.
+3. Save your settings and restart Text-generation-webui.
+4. Upon restart, the AllTalk extension will load. You may see an error or warning if the IP address of your remote AllTalk server is not yet configured.
+
+## Configuration
+
+1. In the extension settings, enter the correct IP address and port of your remote AllTalk server.
+2. If your AllTalk server is accessed through a secure tunnel, use "https://" instead of "http://" in the protocol dropdown.
+3. Click the "Refresh settings & voices" button to download all available settings from the AllTalk server.
+
+## Usage
+
+- The first successful TTS generation will automatically save your settings to a local configuration file.
+- Use the "Refresh settings & voices" button to ensure the extension is in sync with your AllTalk server, especially after making changes on the server.
+- If certain settings or features are unavailable (greyed out) in the extension, it may be because the loaded TTS Engine that's running on the AllTalk server doesn't support them.
+
+## Troubleshooting
+
+- If you encounter connection issues, verify the IP address, port, and protocol settings.
+- Check firewall settings to ensure Text-generation-webui can communicate with the AllTalk server.
+- Review the Text-generation-webui console for any error messages related to the AllTalk extension.
