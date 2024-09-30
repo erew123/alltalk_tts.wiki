@@ -1,6 +1,4 @@
-# SillyTavern Integration
-
-AllTalk can be seamlessly integrated with SillyTavern to enhance your text-to-speech experience. This section covers the setup process, configuration, and troubleshooting for using AllTalk with SillyTavern.
+This section covers the setup process, configuration, and troubleshooting for using AllTalk with SillyTavern.
 
 ## Basic Setup
 
