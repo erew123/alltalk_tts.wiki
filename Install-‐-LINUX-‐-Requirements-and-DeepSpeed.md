@@ -26,11 +26,14 @@ For TGWUI installations, a simplified DeepSpeed installation method is available
    - CUDA version used by PyTorch (e.g., 11.8, 12.1)
 
 2. **Filename Explanation**: 
-   For example, `deepspeed-0.14.2+cu121torch2.3-cp312-cp312-manylinux_2_24_x86_64.whl` means:
-   - DeepSpeed version: 0.14.2
-   - CUDA version: 12.1
-   - PyTorch version: 2.3
-   - Python version: 3.12
+   For example, `deepspeed-0.14.2+cu121torch2.3-cp312-cp312-manylinux_2_24_x86_64.whl` breaks down as:
+   * DeepSpeed version: `0.14.2`
+   * CUDA version: `cu121` (meaning CUDA 12.1)
+   * PyTorch version: `torch2.3`
+   * Python version: `cp312-cp312` (meaning Python 3.12)
+   * Linux build: `manylinux_2_24_x86_64`
+
+   So `deepspeed-`**`0.14.2`**`+`*`cu121`*`torch`**`2.3`**`-`*`cp312`*`-cp312-manylinux_2_24_x86_64.whl`
 
 3. **Installation Process**:
    - Determine your Python, PyTorch, and CUDA versions (use AllTalk's diagnostics tool).
