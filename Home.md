@@ -22,7 +22,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [Control and Configuration API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Control-and-Configuration-API)
 - [OpenAI V1 Speech Compatible Endpoint](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
 - [Server & TTS Engine Status API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Server-&-TTS-Engine-Status-API)
-- [Standard Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Standard-Generation-API)
+- [Standard TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Standard-TTS-Generation-API)
 - [Streaming TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Streaming-TTS-Generation-API)
 - [TTS Request Flowchart](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-TTS-Request-Flowchart)
 
