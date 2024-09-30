@@ -6,6 +6,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [WINDOWS - Python C & SDK Requirements](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Python-C-&-SDK-Requirements)
 
 ## Features
+- [Kobold Support](https://github.com/erew123/alltalk_tts/wiki/Kobold-Support)
 - [Low VRAM Option](https://github.com/erew123/alltalk_tts/wiki/Low-VRAM-Option)
 - [Narrator Function](https://github.com/erew123/alltalk_tts/wiki/Narrator-Function)
 - [RVC (Retrieval-based Voice Conversion)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
