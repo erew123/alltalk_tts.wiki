@@ -9,11 +9,11 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [Manual Installation - Windows, Linux & Mac](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide)
 
 **General System Requirements Guides**
-- [LINUX - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-LINUX-%E2%80%90-Requirements-and-DeepSpeed)
-- [WINDOWS - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Windows-%E2%80%90-Requirements-&-DeepSpeed)
-  - [WINDOWS - Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
-  - [WINDOWS - Git](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Git)
-  - [WINDOWS - Python C & SDK Requirements](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Python-C-&-SDK-Requirements)
+- [Linux - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-LINUX-%E2%80%90-Requirements-and-DeepSpeed)
+- [Windows - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Windows-%E2%80%90-Requirements-&-DeepSpeed)
+  - [Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
+  - [Git](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Git)
+  - [Python C & SDK Requirements](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Python-C-&-SDK-Requirements)
 
 ## Features
 - [Low VRAM Option](https://github.com/erew123/alltalk_tts/wiki/Low-VRAM-Option)
@@ -27,7 +27,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [Kobold Support](https://github.com/erew123/alltalk_tts/wiki/Kobold-Support)
 - [OpenAI API V1 Speech endpoint built into AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
 - [SillyTavern Extension](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
-- [Text generation webui REMOTE extension](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension)
+- [Text-generation-webui Remote Extension](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension)
 
 ## API Documentation
 - [Best Practices AllTalk API Integration](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Best-Practices-AllTalk-API-Integration)
