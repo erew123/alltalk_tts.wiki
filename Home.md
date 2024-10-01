@@ -1,6 +1,6 @@
 The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not be applicable to **AllTalk V1**
 
-## Installation
+## 📖 Installation
 
 **Installation Options**
 - [Quick Setup - Standalone - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Standalone-Installation)
@@ -15,21 +15,21 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
   - [Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
   - [Python C & SDK Requirements](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Python-C-&-SDK-Requirements)
 
-## Features
+## 📖 Features
 - [Low VRAM Option](https://github.com/erew123/alltalk_tts/wiki/Low-VRAM-Option)
 - [Multi Engine Manager](https://github.com/erew123/alltalk_tts/wiki/Multi-Engine-Manager) (Simultaneous TTS requests & Queue system)
 - [Narrator Function](https://github.com/erew123/alltalk_tts/wiki/Narrator-Function)
 - [RVC (Retrieval-based Voice Conversion)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
 - [TTS Generator](https://github.com/erew123/alltalk_tts/wiki/TTS-Generator) (Bulk TTS generation)
 
-## 3rd Party integrations
+## 📖 3rd Party integrations
 - [Home Assistant](https://github.com/erew123/alltalk_tts/wiki/Home-Assistant-Integration)
 - [Kobold Support](https://github.com/erew123/alltalk_tts/wiki/Kobold-Support)
 - [OpenAI API V1 Speech endpoint built into AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
 - [SillyTavern Extension](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
 - [Text-generation-webui Remote Extension](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension)
 
-## API Documentation
+## 📖 API Documentation
 - [Best Practices AllTalk API Integration](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Best-Practices-AllTalk-API-Integration)
 - [Control and Configuration API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Control-and-Configuration-API)
 - [OpenAI V1 Speech Compatible Endpoint](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
@@ -38,5 +38,5 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
   - [TTS Request Flowchart](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-TTS-Request-Flowchart)
 - [Streaming TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Streaming-TTS-Generation-API)
 
-## Support & Diagnostics
+## 📖 Support & Diagnostics
 - [AllTalk Diagnostics Tool](https://github.com/erew123/alltalk_tts/wiki/AllTalk-Diagnostics-Tool)
