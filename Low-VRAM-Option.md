@@ -29,6 +29,8 @@ The Low VRAM option is most useful when:
 
 If you have ample free VRAM after loading your LLM, there's no benefit to using the Low VRAM option. In such cases, keeping the TTS model in VRAM will provide the best performance.
 
+If you are using a TTS model like XTTS and you only have 2GB of VRAM and that model is all you have loaded. If you can load the XTTS model, you will probably find no benefit from Low VRAM mode (as I say, if you have NOTHING else loaded and IF you can get it loaded)
+
 ## Hardware Requirements
 
 An Nvidia Graphics card/CUDA is required for the Low VRAM option to work effectively. Without an Nvidia GPU, the system will default to using system RAM for TTS processing.
