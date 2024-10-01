@@ -2,6 +2,21 @@ This guide provides detailed manual installation instructions for AllTalk TTS ve
 
 **Note for Existing AllTalk V1 Users** - If you have an existing AllTalk installation, you'll need to rename your old `alltalk_tts` folder or install this version in a different location. A fresh install is currently required due to necessary Python environment rebuilding.
 
+<details>
+<summary><b>Mac Support Disclaimer</b></summary>
+<br>
+AllTalk TTS support for Mac systems is currently untested & therefore theoretical. Please be aware of the following limitations:<br><br>
+
+- The installation process and functionality on Mac systems have not been verified due to lack of testing hardware.
+- Compatibility of various TTS engines with Mac is uncertain and may vary.
+- Features requiring GPU acceleration (such as DeepSpeed and CUDA) will not function on Mac systems.
+- Some TTS engines may have limited or no support for Mac due to their development focus on other platforms.
+
+These limitations are inherent to the TTS engines themselves and are beyond the control of the AllTalk TTS project. Improvements in Mac support would require updates from the individual TTS engine developers.
+
+Users attempting to install and run AllTalk TTS on Mac systems should proceed with caution and be prepared for potential compatibility issues or reduced functionality.
+</details>
+
 ## Prerequisites
 
 <details>
