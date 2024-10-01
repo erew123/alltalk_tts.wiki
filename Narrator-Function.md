@@ -114,7 +114,7 @@ graph TD
 2. It first checks if the Narrator function is enabled.
 3. If Narrator is disabled, all text is spoken as Character.
 4. If Narrator is enabled, it checks the type of text:
-   - Text in asterisks (*...*) is processed according to the Narrator Mode.
+   - Text in asterisks (\*...\*) is processed according to the Narrator Mode.
    - Text in quotes ("...") is always spoken as Character.
    - Text neither in asterisks nor quotes is processed according to the Text-Not-Inside setting.
 5. Narrator Mode can be either Enabled (text is spoken) or Enabled Silent (text is recognized but not spoken).
