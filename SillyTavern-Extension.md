@@ -1,4 +1,6 @@
-This section covers the setup process, configuration, and troubleshooting for using AllTalk with SillyTavern.
+This section covers the setup process, configuration, and troubleshooting for using AllTalk V2 with SillyTavern.
+
+**The current extension that comes with SillyTavern is for AllTalk V1, so you currently need to update it with the below instructions**
 
 ## Basic Setup
 
