@@ -11,8 +11,8 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 **General System Requirements Guides**
 - [Linux - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-LINUX-%E2%80%90-Requirements-and-DeepSpeed)
 - [Windows - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Windows-%E2%80%90-Requirements-&-DeepSpeed)
-  - [Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
   - [Git](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Git)
+  - [Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
   - [Python C & SDK Requirements](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Python-C-&-SDK-Requirements)
 
 ## Features
