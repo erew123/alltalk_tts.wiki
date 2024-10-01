@@ -1,4 +1,4 @@
-AllTalk can be integrated with Home Assistant using the OpenAI TTS Custom Component. This allows you to utilize AllTalk's TTS capabilities within your Home Assistant setup, leveraging the OpenAI-compatible endpoint provided by AllTalk.
+AllTalk can be integrated with Home Assistant using a 3rd Party OpenAI TTS Custom Component (not managed or coded by me). This allows you to utilize AllTalk's TTS capabilities within your Home Assistant setup, leveraging the OpenAI-compatible endpoint provided by AllTalk.
 
 ## Overview
 
