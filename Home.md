@@ -41,3 +41,4 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 ## 📖 Support & Help
 - [AllTalk Diagnostics Tool](https://github.com/erew123/alltalk_tts/wiki/AllTalk-Diagnostics-Tool)
 - [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified)
+- [Error Messages Help/Support](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
