@@ -25,6 +25,7 @@
 * [Narrator Function](https://github.com/erew123/alltalk_tts/wiki/Narrator-Function)
 * [RVC (Retrieval-based Voice Conversion)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
 * [TTS Generator](https://github.com/erew123/alltalk_tts/wiki/TTS-Generator)
+* [Current Features Request List](https://github.com/erew123/alltalk_tts/discussions/74)
 
 </details>
 
