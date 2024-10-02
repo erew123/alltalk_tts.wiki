@@ -21,6 +21,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [Narrator Function](https://github.com/erew123/alltalk_tts/wiki/Narrator-Function)
 - [RVC (Retrieval-based Voice Conversion)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
 - [TTS Generator](https://github.com/erew123/alltalk_tts/wiki/TTS-Generator) (Bulk TTS generation)
+- [Current Features Request List](https://github.com/erew123/alltalk_tts/discussions/74)
 
 ## 📖 3rd Party integrations
 - [Home Assistant](https://github.com/erew123/alltalk_tts/wiki/Home-Assistant-Integration)
