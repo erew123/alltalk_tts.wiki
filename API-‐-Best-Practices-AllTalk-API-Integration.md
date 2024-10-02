@@ -1,4 +1,4 @@
-When integrating the AllTalk API into your project, following these best practices will help ensure smooth operation and optimal performance.
+When integrating the AllTalk API into your project, following these best practices will help ensure smooth operation and optimal performance. Code examples for each type of API request can be found on the relevant API help pages.
 
 ## Storing Connection Information
 
