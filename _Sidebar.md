@@ -54,8 +54,12 @@
 
 </details>
 
-Support & Help
+</details>
+<details open>
+<summary>Support & Help</summary>
 
-* [Diagnostics Tool](AllTalk-Diagnostics-Tool)
-* [Understanding Python Environments](Understanding-Python-Environments-Simplified)
-* [Error Messages Help](Error-Messages-List)
+* [Diagnostics Tool](https://github.com/erew123/alltalk_tts/wiki/_Sidebar/AllTalk-Diagnostics-Tool)
+* [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/_Sidebar/Understanding-Python-Environments-Simplified)
+* [Error Messages Help](https://github.com/erew123/alltalk_tts/wiki/_Sidebar/Error-Messages-List)
+
+</details>
