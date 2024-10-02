@@ -133,3 +133,132 @@ Note: The response no longer includes the IP address and port number. You will n
 - TTS engine-specific settings, such as voices to use or engine parameters, can be set on an engine-by-engine basis in TTS Engine Settings > TTS Engine of your choice.
 - Although you can send all variables/settings, the loaded TTS engine will only support them if it is capable. For example, you can request a TTS generation in Russian, but if the TTS model that is loaded only supports English, it will only generate English-sounding text-to-speech.
 - Voices sent in the request have to match the voices available within the TTS engine loaded. Generation requests where the voices don't match will result in nothing being generated and possibly an error message.
+
+## Code Examples
+
+#### Python Example
+```
+import requests
+import json
+
+# API endpoint
+API_URL = "http://127.0.0.1:7851/api/tts-generate"
+
+# Function to generate TTS
+def generate_tts(text, character_voice, narrator_voice=None, language="en", output_file="output", autoplay=False):
+    # Prepare the payload
+    payload = {
+        "text_input": text,
+        "text_filtering": "standard",
+        "character_voice_gen": character_voice,
+        "narrator_enabled": "true" if narrator_voice else "false",
+        "narrator_voice_gen": narrator_voice if narrator_voice else "",
+        "text_not_inside": "character",
+        "language": language,
+        "output_file_name": output_file,
+        "output_file_timestamp": "true",
+        "autoplay": str(autoplay).lower(),
+        "autoplay_volume": "0.8"
+    }
+
+    # Send POST request to the API
+    response = requests.post(API_URL, data=payload)
+
+    # Check if the request was successful
+    if response.status_code == 200:
+        result = json.loads(response.text)
+        if result["status"] == "generate-success":
+            print(f"TTS generated successfully!")
+            print(f"File path: {result['output_file_path']}")
+            print(f"File URL: {result['output_file_url']}")
+            print(f"Cache URL: {result['output_cache_url']}")
+        else:
+            print("TTS generation failed.")
+    else:
+        print(f"Error: {response.status_code} - {response.text}")
+
+# Example usage
+if __name__ == "__main__":
+    text = "Hello, this is a test of the TTS API. *This part is narrated.* \"And this is spoken by a character.\""
+    character_voice = "female_01.wav"
+    narrator_voice = "male_01.wav"
+
+    generate_tts(text, character_voice, narrator_voice)
+
+# Note: Make sure to replace the API_URL with the correct IP address and port if different from the default
+# You can customize the payload further by adding more parameters as needed (e.g., pitch, speed, temperature)
+# Error handling can be improved for production use
+```
+
+#### Javascript Example
+```
+// API endpoint
+const API_URL = "http://127.0.0.1:7851/api/tts-generate";
+
+// Function to generate TTS
+async function generateTTS(text, characterVoice, narratorVoice = null, language = "en", outputFile = "output", autoplay = false) {
+    // Prepare the payload
+    const payload = new URLSearchParams({
+        text_input: text,
+        text_filtering: "standard",
+        character_voice_gen: characterVoice,
+        narrator_enabled: narratorVoice ? "true" : "false",
+        narrator_voice_gen: narratorVoice || "",
+        text_not_inside: "character",
+        language: language,
+        output_file_name: outputFile,
+        output_file_timestamp: "true",
+        autoplay: autoplay.toString(),
+        autoplay_volume: "0.8"
+    });
+
+    try {
+        // Send POST request to the API
+        const response = await fetch(API_URL, {
+            method: 'POST',
+            body: payload,
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+            },
+        });
+
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+
+        const result = await response.json();
+
+        if (result.status === "generate-success") {
+            console.log("TTS generated successfully!");
+            console.log(`File path: ${result.output_file_path}`);
+            console.log(`File URL: ${result.output_file_url}`);
+            console.log(`Cache URL: ${result.output_cache_url}`);
+            return result;
+        } else {
+            console.error("TTS generation failed.");
+            return null;
+        }
+    } catch (error) {
+        console.error("Error:", error);
+        return null;
+    }
+}
+
+// Example usage
+const text = "Hello, this is a test of the TTS API. *This part is narrated.* \"And this is spoken by a character.\"";
+const characterVoice = "female_01.wav";
+const narratorVoice = "male_01.wav";
+
+generateTTS(text, characterVoice, narratorVoice)
+    .then(result => {
+        if (result) {
+            // Handle successful generation, e.g., play audio or update UI
+        }
+    });
+
+// Note: Make sure to replace the API_URL with the correct IP address and port if different from the default
+// You can customize the payload further by adding more parameters as needed (e.g., pitch, speed, temperature)
+// This example uses async/await for better readability, but you can also use .then() chains if preferred
+// Error handling can be improved for production use
+// For browser usage, ensure CORS is properly configured on the server side
+```
