@@ -1,5 +1,7 @@
 This endpoint allows you to generate Text-to-Speech (TTS) audio based on text input. It supports both character and narrator speech generation.
 
+To understand how tts requests to this endpoint flow through AllTalk V2, please see the [flowchart here](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-TTS-Request-Flowchart)
+
 ## Endpoint Details
 
 - **URL**: `http://{ipaddress}:{port}/api/tts-generate`
