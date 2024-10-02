@@ -1,6 +1,6 @@
 This is a work in progress list and therefore some instructions need detail adding e.g. the requirements file locations etc.
 
-## 🟦 ModuleNotFoundError: No module named 'XXXXXXX'
+### 🟦 ModuleNotFoundError: No module named 'XXXXXXX'
 
 <details>
 <summary>Explanation and Fix</summary>
@@ -37,7 +37,7 @@ If you're still experiencing issues, ensure you're using the correct version of 
 </details>
 
 
-## 🟦 ModuleNotFoundError: No module named 'ffmpeg.asyncio'
+### 🟦 ModuleNotFoundError: No module named 'ffmpeg.asyncio'
 
 <details>
 <summary>Explanation and Resolution</summary>
@@ -100,7 +100,7 @@ Always check that you have the correct build tools installed before setting up A
 </details>
 
 
-## 🟦 ImportError: DLL load failed while importing
+### 🟦 ImportError: DLL load failed while importing
 
 <details>
 <summary>Explanation and Fix</summary>
@@ -139,7 +139,7 @@ If the problem continues, you may need to investigate which specific DLL is fail
 
 </details>
 
-## 🟦 error: command 'gcc' failed: No such file or directory
+### 🟦 error: command 'gcc' failed: No such file or directory
 
 <details>
 <summary>Explanation and Fix</summary>
@@ -166,7 +166,7 @@ After installing gcc and any necessary development libraries, remember to rerun 
 
 </details>
 
-## 🟦 RuntimeError: PyTorch version mismatch with DeepSpeed
+### 🟦 RuntimeError: PyTorch version mismatch with DeepSpeed
 
 <details>
 <summary>Explanation and Fix</summary>
@@ -198,7 +198,7 @@ These guides provide step-by-step instructions for setting up the correct enviro
 
 </details>
 
-## 🟦 Warning: The text length exceeds the character limit of XXX for language 'XX'
+### 🟦 Warning: The text length exceeds the character limit of XXX for language 'XX'
 
 <details>
 <summary>Explanation and Potential Solutions</summary>
@@ -240,7 +240,7 @@ For more detailed discussions on this topic, you can refer to:
 
 </details>
 
-## 🟦 TypeError in Transformers Library with Coqui XTTS TTS Engine `*prepare*attention_mask_for_generation`
+### 🟦 TypeError in Transformers Library with Coqui XTTS TTS Engine `*prepare*attention_mask_for_generation`
 
 <details>
 <summary>Explanation and Fix</summary>
@@ -279,7 +279,7 @@ Until this update is released, using the older version of Transformers as descri
 
 </details>
 
-## 🟦 ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+### 🟦 ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
 
 <details>
 <summary>Explanation and Troubleshooting Steps</summary>
@@ -337,7 +337,7 @@ If the issue persists after trying these steps, it may be worth checking for any
 </details>
 
 
-## 🟦 Pip Dependency Resolver Warning: Coqui-TTS and Transformers Version Conflict
+### 🟦 Pip Dependency Resolver Warning: Coqui-TTS and Transformers Version Conflict
 
 <details>
 <summary>Explanation and Resolution</summary>
@@ -394,7 +394,7 @@ If you primarily use XTTS for streaming audio, it's recommended to downgrade Tra
 </details>
 
 
-## 🟦 SillyTavern Error: HTTP 404: Failed to fetch audio data
+### 🟦 SillyTavern Error: HTTP 404: Failed to fetch audio data
 
 <details>
 <summary>Explanation and Resolution</summary>
@@ -441,7 +441,7 @@ Before reporting issues with AllTalk integration in SillyTavern, always verify t
 </details>
 
 
-## 🟦 UserWarning: Torch was not compiled with flash attention
+### 🟦 UserWarning: Torch was not compiled with flash attention
 
 <details>
 <summary>Explanation</summary>
