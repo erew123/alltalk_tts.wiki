@@ -1,4 +1,4 @@
-# AllTalk Version 2
+# AllTalk Version 2 Index
 
 <details>
 <summary>Installation</summary>
