@@ -8,7 +8,7 @@
 * [Google Colab](https://github.com/erew123/alltalk_tts/wiki/Google-COLAB)
 * [Manual Installation (Windows, Linux & Mac)](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide)
 
-### System Requirements
+#### System Requirements
 * [Linux - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-LINUX-%E2%80%90-Requirements-and-DeepSpeed)
 * [Windows - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Windows-%E2%80%90-Requirements-&-DeepSpeed)
   * [Git](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Git)
