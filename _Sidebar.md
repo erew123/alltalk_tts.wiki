@@ -1,6 +1,4 @@
-<!-- Place this content in your _Sidebar.md file -->
-
-# AllTalk TTS
+# AllTalk Version 2
 
 <details>
 <summary>Installation</summary>
