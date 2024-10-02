@@ -1,65 +1,64 @@
 <!-- Place this content in your _Sidebar.md file -->
 
-# AllTalk V2
+# AllTalk TTS
 
 <details>
 <summary>Installation</summary>
 
-* [Standalone (Windows & Linux)](Install‐Standalone-Installation)
-* [For TGWUI (Windows & Linux)](Install‐Text‐generation‐webui-Installation)
-* [Google Colab](Google-COLAB)
-* [Manual Installation](Install‐Manual-Installation-Guide)
+* [Quick Setup - Standalone (Windows & Linux)](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Standalone-Installation)
+* [Quick Setup - For TGWUI (Windows & Linux)](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Text%E2%80%90generation%E2%80%90webui-Installation)
+* [Google Colab](https://github.com/erew123/alltalk_tts/wiki/Google-COLAB)
+* [Manual Installation (Windows, Linux & Mac)](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide)
 
 ### System Requirements
-* [Linux Requirements & DeepSpeed](Install‐LINUX‐Requirements-and-DeepSpeed)
-* [Windows Requirements & DeepSpeed](Windows‐Requirements-&-DeepSpeed)
-  * [Git](Install‐WINDOWS‐Git)
-  * [Espeak-ng](Install‐WINDOWS‐Espeak‐ng)
-  * [Python C & SDK Requirements](Install‐WINDOWS‐Python-C-&-SDK-Requirements)
+* [Linux - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-LINUX-%E2%80%90-Requirements-and-DeepSpeed)
+* [Windows - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Windows-%E2%80%90-Requirements-&-DeepSpeed)
+  * [Git](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Git)
+  * [Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
+  * [Python C & SDK Requirements](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Python-C-&-SDK-Requirements)
 
 </details>
 
 <details>
 <summary>Features</summary>
 
-* [Low VRAM Option](Low-VRAM-Option)
-* [Multi Engine Manager](Multi-Engine-Manager)
-* [Narrator Function](Narrator-Function)
-* [RVC (Voice Conversion)](RVC-(Retrieval‐based-Voice-Conversion))
-* [TTS Generator](TTS-Generator)
+* [Low VRAM Option](https://github.com/erew123/alltalk_tts/wiki/Low-VRAM-Option)
+* [Multi Engine Manager](https://github.com/erew123/alltalk_tts/wiki/Multi-Engine-Manager)
+* [Narrator Function](https://github.com/erew123/alltalk_tts/wiki/Narrator-Function)
+* [RVC (Retrieval-based Voice Conversion)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
+* [TTS Generator](https://github.com/erew123/alltalk_tts/wiki/TTS-Generator)
 
 </details>
 
 <details>
 <summary>3rd Party Integrations</summary>
 
-* [Home Assistant](Home-Assistant-Integration)
-* [Kobold Support](Kobold-Support)
-* [OpenAI API V1 Speech](API‐OpenAI-V1-Speech-Compatible-Endpoint)
-* [SillyTavern Extension](SillyTavern-Extension)
-* [Text-generation-webui Remote](Text‐generation‐webui-Remote-Extension)
+* [Home Assistant](https://github.com/erew123/alltalk_tts/wiki/Home-Assistant-Integration)
+* [Kobold Support](https://github.com/erew123/alltalk_tts/wiki/Kobold-Support)
+* [OpenAI API V1 Speech endpoint built into AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
+* [SillyTavern Extension](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
+* [Text-generation-webui Remote Extension](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension)
 
 </details>
 
 <details>
 <summary>API Documentation</summary>
 
-* [Best Practices](API‐Best-Practices-AllTalk-API-Integration)
-* [Control and Configuration API](API‐Control-and-Configuration-API)
-* [OpenAI V1 Speech Endpoint](API‐OpenAI-V1-Speech-Compatible-Endpoint)
-* [Server & TTS Engine Status API](API‐Server-&-TTS-Engine-Status-API)
-* [Standard TTS Generation API](API‐Standard-TTS-Generation-API)
-  * [TTS Request Flowchart](API‐TTS-Request-Flowchart)
-* [Streaming TTS Generation API](API‐Streaming-TTS-Generation-API)
+* [Best Practices AllTalk API Integration](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Best-Practices-AllTalk-API-Integration)
+* [Control and Configuration API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Control-and-Configuration-API)
+* [OpenAI V1 Speech Compatible Endpoint](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
+* [Server & TTS Engine Status API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Server-&-TTS-Engine-Status-API)
+* [Standard TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Standard-TTS-Generation-API)
+  * [TTS Request Flowchart](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-TTS-Request-Flowchart)
+* [Streaming TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Streaming-TTS-Generation-API)
 
 </details>
 
-</details>
 <details open>
 <summary>Support & Help</summary>
 
-* [Diagnostics Tool](https://github.com/erew123/alltalk_tts/wiki/_Sidebar/AllTalk-Diagnostics-Tool)
-* [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/_Sidebar/Understanding-Python-Environments-Simplified)
-* [Error Messages Help](https://github.com/erew123/alltalk_tts/wiki/_Sidebar/Error-Messages-List)
+* [AllTalk Diagnostics Tool](https://github.com/erew123/alltalk_tts/wiki/AllTalk-Diagnostics-Tool)
+* [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified)
+* [Error Messages Help/Support](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
 
 </details>
