@@ -44,6 +44,7 @@
 <summary>API Documentation</summary>
 
 * [Best Practices AllTalk API Integration](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Best-Practices-AllTalk-API-Integration)
+* [Global Settings > API Defaults Explanation](https://github.com/erew123/alltalk_tts/wiki/Global-Settings---API-Defaults-Explanation#api-default-settings)
 * [Control and Configuration API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Control-and-Configuration-API)
 * [OpenAI V1 Speech Compatible Endpoint](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
 * [Server & TTS Engine Status API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Server-&-TTS-Engine-Status-API)
