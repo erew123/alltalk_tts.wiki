@@ -57,6 +57,7 @@
 <details open>
 <summary>Support & Help</summary>
 
+* [FAQ, Quirks & General Questions](https://github.com/erew123/alltalk_tts/wiki/FAQ,-Quirks-&-General-Questions)
 * [Error Messages Help/Support](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
 * [AllTalk Diagnostics Tool](https://github.com/erew123/alltalk_tts/wiki/AllTalk-Diagnostics-Tool)
 * [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified)
