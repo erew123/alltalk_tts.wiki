@@ -1,0 +1,71 @@
+
+This page addresses common questions, quirks, and general information about AllTalk V2.
+
+## Table of Contents
+
+1. [Configuration Files](#configuration-files)
+2. [TTS Engines and Models](#tts-engines-and-models)
+3. [Language Support](#language-support)
+4. [Interface Navigation](#interface-navigation)
+5. [Additional Information](#additional-information)
+
+## Configuration Files
+
+**Q: Which are the main configuration files changed by AllTalk TTS?**
+
+A: The two main configuration files that are changed are:
+
+1. `\alltalk_tts\confignew.json`: This file stores almost all the configuration settings.
+2. `\alltalk_tts\system\tts_engines\tts_engines.json`: This file stores the currently loaded TTS engine & model, as well as a list of available TTS engines and models.
+
+## TTS Engines and Models
+
+**Q: How do I change/set the TTS Engine to XTTS, Piper, VITS, etc.?**
+
+A: You can change the TTS Engine in the Gradio interface:
+
+1. Go to the "Generate TTS" > "Generate" tab.
+2. Look for the "Swap TTS Engine" option to change the engine.
+3. Use the "Load Different Model" option to change the model for the selected engine.
+
+**Note**: There is also a "Generate Help" tab that provides detailed explanations for this portion of the interface.
+
+## Language Support
+
+**Q: Can AllTalk TTS support Hindi?**
+
+A: Yes, but with some limitations:
+
+- The Coqui XTTS engine can process Hindi, but only with the XTTS 2.0.3 model loaded as `apitts`.
+- Idiap (which maintains the Coqui TTS engine) is working on updating the tokenizer to improve Hindi support. However, this update is not yet available.
+- You can track the progress of this update in [this GitHub commit](https://github.com/idiap/coqui-ai-TTS/commit/192032882272945bdeb1253b140074ec2bce7737).
+
+## Interface Navigation
+
+**Q: How can I find more information about each TTS Engine?**
+
+A: The Gradio interface provides detailed information for each TTS Engine:
+
+1. Go to the "TTS Engine Settings" tab.
+2. Select the engine you're interested in.
+3. For each engine, you'll find:
+   - Available settings you can configure
+   - An "Engine Information" tab with details about the engine, including the developer's website
+   - A "Models Download" area where you can download models for that TTS Engine
+   - An "Engine Help" tab with specific information about the engine, including:
+     - Where its models are stored
+     - How to create voices (if available)
+     - Any other relevant information or quirks
+
+## Additional Information
+
+**Q: Where can I find help on using the Generate TTS interface?**
+
+A: In the Gradio interface, navigate to the "Generate TTS" > "Generate" tab. There is a "Generate Help" tab that provides comprehensive explanations for all the options and features available in this section of the interface.
+
+**Q: Are there any known quirks or limitations I should be aware of?**
+
+A: Yes, here are a few:
+- Some languages may have limited support depending on the TTS engine and model you're using.
+- Certain features or settings may only be available with specific engines or models.
+- Always check the "Engine Help" tab for any engine-specific quirks or limitations.
