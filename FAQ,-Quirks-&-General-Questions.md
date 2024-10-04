@@ -9,7 +9,7 @@ This page addresses common questions, quirks, and general information about AllT
 4. [Interface Navigation](#interface-navigation)
 5. [Additional Information](#additional-information)
 
-## Configuration Files
+## Configuration Files and Environment
 
 **Q: Which are the main configuration files changed by AllTalk TTS?**
 
@@ -17,6 +17,35 @@ A: The two main configuration files that are changed are:
 
 1. `\alltalk_tts\confignew.json`: This file stores almost all the configuration settings.
 2. `\alltalk_tts\system\tts_engines\tts_engines.json`: This file stores the currently loaded TTS engine & model, as well as a list of available TTS engines and models.
+
+**Q: Where is the Python environment for AllTalk stored?**
+
+A: The Python environment for AllTalk is built in the `alltalk_environment` folder. This folder contains all the necessary Python packages and dependencies for running AllTalk.
+
+**Q: What are the "start_xxxx" files?**
+
+A: The installation process creates several "start_xxxx" batch (for Windows) or shell (for Unix-based systems) files:
+
+- `start_alltalk`: Starts the main AllTalk application
+- `start_environment`: Activates the AllTalk Python environment
+- `start_finetune`: Starts the finetuning process
+- `start_diagnostics`: Generates a diagnostics file
+
+These files are created to make it easier to run different aspects of AllTalk without having to manually activate the Python environment each time.
+
+**Q: Can I transfer the `alltalk_environment` folder or "start_xxxx" files between different installations?**
+
+A: No, it's not recommended to transfer the `alltalk_environment` folder or the "start_xxxx" files between different installations or disk locations. Doing so can cause issues because these files and folders contain absolute paths specific to their original installation location. If you need to set up AllTalk in a new location, it's best to perform a fresh installation.
+
+**Q: How can I completely rebuild the Python environment from scratch?**
+
+A: To rebuild the Python environment from scratch:
+
+1. Delete the `alltalk_environment` folder entirely.
+2. Delete all the "start_xxxx" files.
+3. Run the installation process again (typically by running `atsetup.bat` or the equivalent for your system).
+
+This will create a fresh Python environment and new startup scripts tailored to your current installation location.
 
 ## TTS Engines and Models
 
