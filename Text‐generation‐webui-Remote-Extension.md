@@ -36,3 +36,5 @@ Aside from installing AllTalk as part of Text-generation-webui, AllTalk can be i
 - If you encounter connection issues, verify the IP address, port, and protocol settings.
 - Check firewall settings to ensure Text-generation-webui can communicate with the AllTalk server.
 - Review the Text-generation-webui console for any error messages related to the AllTalk extension.
+
+![image](https://github.com/user-attachments/assets/a13db8d8-39e0-45e7-a487-96c13172ce92)
