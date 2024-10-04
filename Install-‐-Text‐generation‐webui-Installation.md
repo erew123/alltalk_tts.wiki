@@ -116,7 +116,8 @@ Aside from installing AllTalk directly within Text-generation-webui, AllTalk can
 Features:
 * Connect to a remote AllTalk server from Text-generation-webui
 * Access all AllTalk TTS features through Text-generation-webui interface
-* Maintain separate environments or hardware for Text-generation-webui and AllTalk
+* Maintain separate Python environments or hardware for Text-generation-webui and AllTalk
+* Avoid Python environment conflicts if TGWUI's requirements are updated sooner than AllTalk's
 
 For more information on setting up AllTalk as a remote extension, please refer to the [Remote Extension Guide](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension).
 
