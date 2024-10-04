@@ -52,7 +52,7 @@ curl -X GET "http://127.0.0.1:7851/api/voices"
 
 ## 3. RVC Voices List Endpoint
 
-Retrieve a list of available RVC voices for further processing your TTS with the RVC pipeline.
+Retrieve a list of available RVC voices for further processing your TTS with the RVC pipeline. If RVC is disabled on the server or there are no available voices, the voice returned will just be "Disabled". "Disabled" will always be added as a voice to the list, even if RVC is enabled on the server. This way Disabled can be chosen as a voice to bypass RVC processing, even when RVC is enabled server side.
 
 - **URL**: `http://{ipaddress}:{port}/api/rvcvoices`
 - **Method**: `GET`
