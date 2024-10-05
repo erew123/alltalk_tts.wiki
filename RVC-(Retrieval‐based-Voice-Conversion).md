@@ -6,7 +6,7 @@ When you first enable RVC on the `Global Settings > RVC Settings` tab and click 
 
 ## Voice Model Files
 
-- Store voice models in the `/models/rvc_voices/{subfolder}` directory in their own subfolder.
+- Store voice models in the `/models/rvc_voices/{subfolder}` directory in their own subfolder. The `rvc_voices` folder is created when RVC is enabled in the Gradio interface.
 - A voice model typically includes a PTH file and potentially an index file.
 - If an index file is present, AllTalk will automatically select and use it.
 - If multiple index files are found, none will be used, and a message will be output to the console.
