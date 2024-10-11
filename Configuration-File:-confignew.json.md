@@ -36,7 +36,7 @@ The `confignew.json` file contains various configuration settings for the AllTal
 - `delete_output_wavs`: Whether to delete output WAV files on start-up.
 - `gradio_interface`: Enable or disable the Gradio interface.
 - `output_folder`: The folder where TTS output files are saved.
-- `gradio_port_number`: The port number for the Gradio interface.
+- `gradio_port_number`: The port number for the Gradio interface. API port number is in the API section (futher down).
 - `firstrun_model`: Flag for first run of the AllTalk to display the model choices on start-up.
 - `firstrun_splash`: Flag for displaying the first run splash screen in the Gradio interface.
 - `launch_gradio`: Whether to launch the Gradio interface on startup.
