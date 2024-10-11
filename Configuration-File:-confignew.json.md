@@ -1,4 +1,4 @@
-The `confignew.json` file contains various configuration settings for the AllTalk application. Below is the structure of the file along with explanations for each section and setting.
+The `confignew.json` file contains various configuration settings for the AllTalk application. Below is the structure of the file along with explanations for each section and setting. The base/default `confignew.json` can be downloaded from here https://github.com/erew123/alltalk_tts/blob/alltalkbeta/confignew.json
 
 ```json
 {
