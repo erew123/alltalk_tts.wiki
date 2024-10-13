@@ -57,8 +57,9 @@ ModuleNotFoundError: No module named 'ffmpeg.asyncio'
 ```
 
 ### Explanation:
+Please check the Windows sections if you are on Windows and the Linux sections further down in "Manual Installation of ffmpeg"
 
-This error typically occurs when the necessary build tools are not properly installed or configured on your Windows system. Specifically, it's likely related to missing or incorrectly installed:
+Windows: This error typically occurs when the necessary build tools are not properly installed or configured on your Windows system. Specifically, it's likely related to missing or incorrectly installed:
 
 - "MSVC v143 - VS 2022 C++ x64/x86 build tools"
 - "Windows 10 SDK" or "Windows 11 SDK" (depending on your version of Windows)
@@ -96,6 +97,83 @@ For detailed instructions on installing these requirements, refer to the AllTalk
 ### Recommendation:
 
 Always check that you have the correct build tools installed before setting up AllTalk or any Python environment that requires compiled modules. This can save time troubleshooting compilation-related errors later.
+
+
+### Manual Installation of ffmpeg
+
+If the above steps don't resolve the issue, you can try manually installing ffmpeg using conda in your Python environment. Follow these instructions based on your operating system and the environment you're using.
+
+If you do not understand Python environments, when you are in a Python environment or what a Python environment really is, then please read the quick explainer here [Understanding Python Environments Simplified](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified)
+
+#### For Standalone AllTalk's Custom Python Environment
+
+**Windows:**
+1. Open a command prompt in the AllTalk folder `alltalk_tts`
+2. Activate AllTalk's custom Python environment:
+   ```
+   start_environment.bat
+   ```
+3. Navigate to the Conda scripts folder:
+   ```
+   cd alltalk_environment\conda\Scripts
+   ```
+4. Install ffmpeg:
+   ```
+   conda install -y conda-forge::ffmpeg
+   ```
+
+**Linux:**
+1. Open a terminal in the AllTalk folder `alltalk_tts`
+2. Activate AllTalk's custom Python environment:
+   ```
+   ./start_environment.sh
+   ```
+3. Navigate to the Conda scripts folder:
+   ```
+   cd alltalk_environment/conda/Scripts
+   ```
+4. Install ffmpeg:
+   ```
+   conda install -y conda-forge::ffmpeg
+   ```
+
+#### For Text Generation Web UI's Python Environment
+
+**Windows:**
+1. Open a command prompt in the Text Generation Web UI folder `text-generation-webui`
+2. Activate Text Generation Web UI's custom Python environment:
+   ```
+   cmd_windows.bat
+   ```
+3. Navigate to the Conda scripts folder:
+   ```
+   cd installer_files\conda\Scripts
+   ```
+4. Install ffmpeg:
+   ```
+   conda install -y conda-forge::ffmpeg
+   ```
+
+**Linux:**
+1. Open a terminal in the Text Generation Web UI folder `text-generation-webui`
+2. Activate Text Generation Web UI's custom Python environment:
+   ```
+   ./cmd_linux.sh
+   ```
+3. Navigate into the Text Generation Web UI's conda scripts folder:
+   ```
+   cd installer_files/conda/Scripts
+   ```
+4. Install ffmpeg:
+   ```
+   conda install -y conda-forge::ffmpeg
+   ```
+
+### Additional Notes:
+- Make sure you have internet connectivity when running these commands.
+- If you encounter permission issues, you may need to run the command prompt or terminal as an administrator.
+- After installation, restart your application or script to ensure the changes take effect.
+- If you still encounter the "No module named 'ffmpeg.asyncio'" error after installing ffmpeg, you may need to reinstall or update the ffmpeg-python package:
 
 </details>
 
