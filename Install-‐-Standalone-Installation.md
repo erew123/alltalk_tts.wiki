@@ -2,6 +2,8 @@ This guide provides quick setup instructions for a standalone installation of Al
 
 **Note for Existing AllTalk V1 Users** - If you have an existing AllTalk installation, you'll need to rename your old `alltalk_tts` folder or install this version in a different location. A fresh install is currently required due to necessary Python environment rebuilding.
 
+**OCTOBER 13th 2024** There are current issues around requirements files, [explained here](https://github.com/erew123/alltalk_tts/issues/377). Please read that first before installing AllTalk. 
+
 ## Prerequisites
 
 <details>
