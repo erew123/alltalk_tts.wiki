@@ -2,6 +2,8 @@ This guide provides quick setup instructions for installing AllTalk TTS version 
 
 **Note for Existing AllTalk V1 Users** - If you have an existing AllTalk installation, you'll need to rename your old `alltalk_tts` folder or install this version in a different location. A fresh install is currently required due to necessary Python environment rebuilding.
 
+**OCTOBER 13th 2024** There are current issues around requirements files, [explained here](https://github.com/erew123/alltalk_tts/issues/377). Please read that first before installing AllTalk. 
+
 ## Remote Extension Option 
 
 Aside from installing AllTalk directly within Text-generation-webui, AllTalk can be integrated as a **remote extension** if you prefer **(otherwise follow the instructions further down this page)**. The Remote Extension Option allows you to use AllTalk's TTS capabilities without installing it directly within Text-generation-webui's Python environment. It's ideal for users who want to run AllTalk on separate hardware or in its own Standalone Python environment.
