@@ -527,7 +527,7 @@ Before reporting issues with AllTalk integration in SillyTavern, always verify t
 You may encounter the following warning when running PyTorch-based applications:
 
 ```
-UserWarning: Torch was not compiled with flash attention
+UserWarning: 1Torch was not compiled with flash attention.
 ```
 
 ### Explanation:
