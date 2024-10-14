@@ -569,3 +569,12 @@ This issue has been widely discussed in the PyTorch community. For more details,
 Unless you specifically need Flash Attention for your work (which is rare for most users), you can continue using PyTorch as normal. This warning does not indicate a problem with your setup or code on Windows systems.
 
 </details>
+
+#### 🟦 IMPORTANT: You are using gradio version 4.32.2, however version 5.x.x is available, please upgrade.
+
+<details>
+<summary>Explanation and Troubleshooting Steps</summary>
+
+Gradio's developers just like telling everyone to upgrade to their latest version. I cant stop the messages appearing and I have as yet **not** tested later versions of Gradio, the messages are safe to ignore.
+
+</details>
