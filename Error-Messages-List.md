@@ -739,3 +739,26 @@ This error if safe to ignore at this time assuming you are using the XTTS models
 `FutureWarning: You are using torch.load with weights_only=False (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for weights_only will be flipped to True. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via torch.serialization.add_safe_globals. We recommend you start setting weights_only=True for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.`
 
 </details>
+
+#### 🟦 UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files.....etc
+
+<details>
+<summary>Explanation</summary>
+
+### Explanation:
+This is typically only seen on Windows machines and is safe to ignore. This is just a warning from Huggingface's cache system that downloads **may** be slightly degraded as it doesn't have full Administrator access to your user accounts temp cache area https://huggingface.co/docs/huggingface_hub/v0.25.2/guides/manage-cache#limitations and it in no way impacts AllTalk.
+
+```
+UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your 
+machine does not support them in C:\Users\useraccount\.cache\huggingface\hub\models--Systran--faster-whisper-large-v2. 
+Caching files will still work but in a degraded version that might require more space on your disk. This warning can 
+be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see 
+https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In 
+order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable
+-your-device-for-development
+  warnings.warn(message)
+```
+
+</details>
