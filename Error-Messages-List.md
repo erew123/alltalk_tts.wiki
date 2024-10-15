@@ -1,5 +1,148 @@
 This is a work in progress list and therefore some instructions need detail adding e.g. the requirements file locations etc.
 
+#### 🟦 XTTS/Coqui TTS - Streaming - ERROR:Exception in ASGI application
+
+<details>
+<summary>Explanation and Fix</summary>
+
+You can get an error message similar to the one shown below when you are using the Coqui TTS engine, with XTTS and you are trying to stream audio. This will therefore affect Kobold as it currently only uses streaming. It will affect any other application where you are using streaming with XTTS.
+
+This issue is caused by the fact that the Coqui TTS engine (at time of writing) requires transformers version 4.42.4 to support streaming. Other TTS engines or software like Text-generation-webui **may** install a different version of transformers. Parler for example, installs version 4.43.X and you are given the option when installing AllTalk to downgrade transformers. The fix is listed down below the example error message.
+
+
+```
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 257, in __call__
+    await wrap(partial(self.listen_for_disconnect, receive))
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 253, in wrap
+    await func()
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 230, in listen_for_disconnect
+    message = await receive()
+              ^^^^^^^^^^^^^^^
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 534, in receive
+    await self.message_event.wait()
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\asyncio\locks.py", line 213, in wait
+    await fut
+asyncio.exceptions.CancelledError: Cancelled by cancel scope 2564324bb90
+
+During handling of the above exception, another exception occurred:
+
+  + Exception Group Traceback (most recent call last):
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 406, in run_asgi
+  |     result = await app(  # type: ignore[func-returns-value]
+  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+  |     return await self.app(scope, receive, send)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+  |     await super().__call__(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\applications.py", line 113, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\errors.py", line 187, in __call__
+  |     raise exc
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\errors.py", line 165, in __call__
+  |     await self.app(scope, receive, _send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
+  |     await self.app(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 715, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 735, in app
+  |     await route.handle(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 288, in handle
+  |     await self.app(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 76, in app
+  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 74, in app
+  |     await response(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 250, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\anyio\_backends\_asyncio.py", line 763, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 253, in wrap
+    |     await func()
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 242, in stream_response
+    |     async for chunk in self.body_iterator:
+    |   File "C:\AI\text-generation-webui\extensions\alltalk_tts\tts_server.py", line 708, in stream_response
+    |     async for chunk in response:
+    |   File "C:\AI\text-generation-webui\extensions\alltalk_tts\system\tts_engines\xtts\model_engine.py", line 556, in generate_tts
+    |     for i, chunk in enumerate(output):
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\torch\utils\_contextlib.py", line 36, in generator_context
+    |     response = gen.send(None)
+    |                ^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\TTS\tts\models\xtts.py", line 658, in inference_stream
+    |     gpt_generator = self.gpt.get_generator(
+    |                     ^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\TTS\tts\layers\xtts\gpt.py", line 602, in get_generator
+    |     return self.gpt_inference.generate_stream(
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+    |     return func(*args, **kwargs)
+    |            ^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\TTS\tts\layers\xtts\stream_generator.py", line 179, in generate
+    |     model_kwargs["attention_mask"] = self._prepare_attention_mask_for_generation(
+    |                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\transformers\generation\utils.py", line 498, in _prepare_attention_mask_for_generation
+    |     torch.isin(elements=inputs, test_elements=pad_token_id).any()
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | TypeError: isin() received an invalid combination of arguments - got (elements=Tensor, test_elements=int, ), but expected one of:
+    |  * (Tensor elements, Tensor test_elements, *, bool assume_unique = False, bool invert = False, Tensor out = None)
+    |  * (Number element, Tensor test_elements, *, bool assume_unique = False, bool invert = False, Tensor out = None)
+    |  * (Tensor elements, Number test_element, *, bool assume_unique = False, bool invert = False, Tensor out = None)
+    |
+    +------------------------------------
+```
+
+To fix this:
+1. Ensure you're using the correct Python environment:
+   - On Windows: Run `start_environment.bat`
+   - On Linux: Run `./start_environment.sh`
+
+Obviously if you are running within Text-generation-webui's Python environment (not installing AllTalk as a Standalone install) you would use Text-generation-webui's files to start its Python environment e.g. cmd_windows.bat. If you don't feel you quite understand Python environments, please go read [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified) which should help explain things.
+
+2. Install transformers version 4.42.4:
+   ```
+   pip install transformers==4.42.4
+   ```
+
+When this installs, you will see a message showing the version of transformers it is replacing, `Successfully uninstalled transformers-X.XX.X`, so you may want to make a note of that in case you want to revert back at a later stage. The message would look something like:
+
+    ```
+    Installing collected packages: transformers
+      Attempting uninstall: transformers
+        Found existing installation: transformers 4.43.3
+        Uninstalling transformers-4.43.3:
+          Successfully uninstalled transformers-4.43.3
+    ```
+
+You WILL get a message about PIP not being able to confirm all version are correct and it may say there COULD be issues with other packages (the PIP dependency resolver will report this, typically in RED text). This should get you back to working with XTTS, though it may cause issues with Parler TTS as Parler's dev's have not tested Parler with an earlier version of transformers (though it appears to be working absolutely fine). I cannot speak as to any other software it may impact e.g. it **may** impact Text-generation-webui's model loaders (possibly). You can always upgrade transformers with the above method and changing the version installed. 
+
+If for any reason you have an issue where AllTalk is failing to load because it cant find the model file or something like that, you can always reset the model it is trying to load, to something like Piper, which should at least allow AllTalk to load in. Instructions to do this are below on `Dealing with a TTS engine not loading e.g. model file is missing etc.`.
+
+</details>
+
+#### 🟦 Dealing with a TTS engine not loading e.g. model file is missing etc.
+
+<details>
+<summary>Explanation and Fix</summary>
+
+If you have an issue with one of the TTS engines failing to start-up because Coqui TTS (XTTS, VITS) is damaged OR Parler TTS is damaged, you can download the base `tts_engine.json` and save it over your current `tts_engine.json` file to get back to factory. It can be downloaded from  [here](https://github.com/erew123/alltalk_tts/blob/alltalkbeta/system/tts_engines/tts_engines.json) using the `Download Raw file` (arrow pointing down over an inbox icon on the top right of the page) and saving it over the top of your `alltalk_tts/system/tts_engines/tts_engine.json` file.
+
+</details>
+
 #### 🟦 ModuleNotFoundError: No module named 'XXXXXXX'
 
 <details>
