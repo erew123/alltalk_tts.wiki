@@ -9,7 +9,6 @@ You can get an error message similar to the one shown below when you are using t
 
 This issue is caused by the fact that the Coqui TTS engine (at time of writing) requires transformers version 4.42.4 to support streaming. Other TTS engines or software like Text-generation-webui **may** install a different version of transformers. Parler for example, installs version 4.43.X and you are given the option when installing AllTalk to downgrade transformers. The fix is listed down below the example error message.
 
-
 ```
 ERROR:    Exception in ASGI application
 Traceback (most recent call last):
@@ -719,5 +718,24 @@ Unless you specifically need Flash Attention for your work (which is rare for mo
 <summary>Explanation and Troubleshooting Steps</summary>
 
 Gradio's developers just like telling everyone to upgrade to their latest version. I cant stop the messages appearing and I have as yet **not** tested later versions of Gradio, the messages are safe to ignore.
+
+</details>
+
+#### 🟦 FutureWarning: You are using `torch.load` with `weights_only=False`.....etc
+
+<details>
+<summary>Explanation</summary>
+
+### Explanation:
+
+PyTorch whom make Torch have included this message with Torch version 2.4.x to state that some time in the future, they will be removing a feature from Torch. At this stage in time, it is nothing more than a warning note to anyone whom develops things to work with Torch. Annoying as the message is, its just a warning message and I cannot filter it out, well, I can, but it would filter out other possible Torch errors that may actually mean something at this point in time. 
+
+I am **not** the developer of the Coqui TTS engine and I know that the developer is currently working on updating the Coqui TTS engine and so assumedly a change will be made in future that will clear up this message.
+
+This error if safe to ignore at this time assuming you are using the XTTS models supplied by AllTalk and not using someone else's model that (I guess) they could have **potentially** done something with, though this is highly unlikely as I've never seen any other persons XTTS model being shared, so I only mention this as an FYI. 
+
+### Example error message:
+
+`FutureWarning: You are using torch.load with weights_only=False (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for weights_only will be flipped to True. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via torch.serialization.add_safe_globals. We recommend you start setting weights_only=True for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.`
 
 </details>
