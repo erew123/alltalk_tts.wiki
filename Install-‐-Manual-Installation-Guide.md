@@ -238,7 +238,7 @@ xcode-select --install
 
 15. (Optional) Downgrade transformers for XTTS streaming support:
     ```
-    pip install transformers==4.40.2
+    pip install transformers==4.42.4
     ```
 
 <br><br>
@@ -321,7 +321,7 @@ xcode-select --install
 
 14. (Optional) Downgrade transformers for XTTS streaming support:
     ```
-    pip install transformers==4.40.2
+    pip install transformers==4.42.4
     ```
 
 **Note**: DeepSpeed is not installed on Mac as it's primarily for NVIDIA GPUs. Some features requiring GPU acceleration may not work on Mac systems.
