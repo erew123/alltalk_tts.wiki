@@ -179,6 +179,51 @@ If you're still experiencing issues, ensure you're using the correct version of 
 </details>
 
 
+#### 🟦 LibMambaUnsatisfiableError: Encountered problems while solving: package xxxxxxx is excluded by strict repo priority
+
+<details>  
+<summary>Explanation and Fix</summary>
+
+This error occurs due to **strict channel priority** in Conda, which prevents packages from lower-priority channels (like `conda-forge`) from being installed, even if explicitly requested. It typically happens when Conda is configured to prefer packages from higher-priority channels (e.g., `defaults`) over others, causing certain packages to be excluded.
+
+### To fix this:
+1. **Ensure you're using the correct Conda environment**:
+   - **On Windows**: Run your environment setup script or locate `conda.exe` in your system.  
+     You can often find it in the **Miniconda** or **Anaconda** installation directory:
+     ```bash
+     C:\Users\<YourUsername>\Miniconda3\Scripts\conda.exe
+     ```
+     or
+     ```bash
+     C:\ProgramData\Anaconda3\Scripts\conda.exe
+     ```
+   - **On Linux/Mac**: Locate `conda` by running:
+     ```bash
+     which conda
+     ```
+
+2. **Check if there is a system-wide Conda installation**:
+   There may be a **global Conda installation** on your system, separate from the environment currently being set up. To confirm, search for other installations of Conda:
+   - On Windows: Look in `C:\Program Files` or `C:\ProgramData` directories for global installations.
+   - On Linux/Mac: Check common global installation paths like `/opt/anaconda3/` or `/usr/local/miniconda3/`.
+
+3. **Change the channel priority to flexible**:
+   Run the following command to allow Conda to consider packages from lower-priority channels like `conda-forge`:
+   ```bash
+   conda config --set channel_priority flexible
+
+
+4. **Install the required package:** After changing the priority, you can now install the package without encountering the error:
+    ```
+    conda install -y conda-forge::ffmpeg
+    ```
+
+By setting channel priority to flexible, Conda can use packages from any listed channel as long as they fulfill the dependencies, rather than strictly preferring packages from high-priority channels.
+
+Conda's documentation on channels can be found here https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-channels.html
+
+</details>
+
 #### 🟦 ModuleNotFoundError: No module named 'ffmpeg.asyncio'
 
 <details>
