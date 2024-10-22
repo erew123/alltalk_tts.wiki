@@ -364,6 +364,54 @@ If you do not understand Python environments, when you are in a Python environme
 
 </details>
 
+#### 🟦 Espeak for Windows WAS NOT FOUND
+
+<details>
+<summary>Explanation and Fix</summary>
+
+If you have not installed Espeak-NG, please do so by installing it from the `\alltalk_tts\system\espeak-ng\` folder.
+
+If you **have** installed Espeak-NG you can try closing the Command Prompt window, opening a new one and trying again. Sometimes Windows may have altered the System Path Variables and opening a new Command Prompt can resolve this.
+
+You can test espeak-ng is available by typing `espeak-ng --version`, which should show the version number of Espeak-NG. You can also run the AllTalk Python Environment and test it in there, which should also work. If it does, then AllTalk should now start up fine. But if not, keep reading.
+
+![image](https://github.com/user-attachments/assets/95a816e8-709b-452a-bbae-5125e7d06cd8)
+
+If that doesn't work you can check a list of all folders in the path, by opening a Command Prompt and typing `path` which will show all folders that can be searched when you type in a command. You should find `C:\Program Files\eSpeak NG\` in the list. (This is the typical location it would be installed to) 
+
+If the folder path doesn't show up, you can add it to the path with the following method.
+
+To fix this:
+1. Open the Start Menu 
+   - Click on the **Start** button (Windows logo) or press the **Windows key** on your keyboard.
+
+2. Search for "Environment Variables"
+   - In the search bar, type **"Environment Variables"**.
+   - Click on **"Edit the system environment variables"** when it appears in the search results.
+
+3. Open Environment Variables Window
+   - In the **System Properties** window that appears, click the **"Environment Variables..."** button at the bottom.
+
+4. Find the PATH Variable
+   - In the **Environment Variables** window, under the **System variables** section, scroll down and find the variable called **Path**.
+   - Select **Path** and then click **Edit...**.
+
+5. Add a New Entry
+   - In the **Edit Environment Variable** window, click **New**.
+   - Type (or paste) the folder path: `C:\Program Files\eSpeak NG\` (This is the typical location it would be installed to) 
+
+6. Save the Changes
+   - Once the path is added, click **OK** to close each window:
+   - First, close the **Edit Environment Variable** window.
+   - Then, close the **Environment Variables** window.
+   - Finally, close the **System Properties** window.
+
+7. Restart Command Prompt or Applications
+   - If you have any Command Prompt windows or applications open, close them and reopen them to apply the changes.
+   - The system will now recognize the `C:\Program Files\eSpeak NG\` directory when searching for executable files.
+
+</details>
+
 
 #### 🟦 ImportError: DLL load failed while importing
 
