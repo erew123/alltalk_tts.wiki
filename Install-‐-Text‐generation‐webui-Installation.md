@@ -5,6 +5,8 @@ This guide provides quick setup instructions for installing AllTalk TTS version 
 ## READ THIS BEFORE INSTALLING INTO TGWUI
 **OCTOBER 13th 2024** There are current issues around requirements files, [explained here](https://github.com/erew123/alltalk_tts/issues/377). Please read that first before installing AllTalk. You are **currently** best installing AllTalk as a Standalone install and using the TGWUI Remote Extension option until I can update the integration in future. Click the [explained here](https://github.com/erew123/alltalk_tts/issues/377) link for more detail.
 
+So please install AllTalk as a Standalone installation and then use the Remote Extension as detailed below. You will not lose any functionality by doing this.
+
 ## Remote Extension Option 
 
 Aside from installing AllTalk directly within Text-generation-webui, AllTalk can be integrated as a **remote extension** if you prefer **(otherwise follow the instructions further down this page)**. The Remote Extension Option allows you to use AllTalk's TTS capabilities without installing it directly within Text-generation-webui's Python environment. It's ideal for users who want to run AllTalk on separate hardware or in its own Standalone Python environment.
