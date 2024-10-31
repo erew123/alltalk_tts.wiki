@@ -25,6 +25,16 @@ When you first enable RVC on the `Global Settings > RVC Settings` tab and click 
 
 The index file helps improve the quality of the generated audio by providing a reference during the conversion process. The FAISS index enables faster and more accurate retrieval of voice characteristics, leading to more natural and high-quality voice synthesis.
 
+## Model Caching
+
+AllTalk implements LRU (Least Recently Used) caching for RVC models and embedders to optimize performance. The system caches up to 3 voice models in memory, automatically removing the least recently used model when loading a new one. This means:
+
+- Frequently used voice models stay in memory, reducing load times
+- When a fourth model is loaded, the least recently used model is unloaded
+- Embedder models (hubert/contentvec) are cached separately
+
+This caching system helps balance memory usage with performance, particularly beneficial when using the same voices repeatedly in a session.
+
 ## RVC Settings
 
 ### Default Character Voice Model
