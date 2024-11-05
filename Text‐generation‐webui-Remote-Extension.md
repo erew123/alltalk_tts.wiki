@@ -9,8 +9,20 @@ Aside from installing AllTalk as part of Text-generation-webui, AllTalk can be i
 ## Installation
 
 1. Locate your Text-generation-webui installation directory.
-2. In the `extensions` folder, create a new folder named `alltalk_tts`.
-3. Copy all files from the `\alltalk_tts\system\TGWUI Extension` folder into the newly created `alltalk_tts` folder.
+2. In the Text-generation-webui `extensions` folder, create a new folder named `alltalk_tts`.
+3. Copy all files from within `\alltalk_tts\system\TGWUI Extension\` folder into the newly created `alltalk_tts` folder.
+
+```
+text-generation-webui/
+      ├── extensions/
+      │   └── alltalk_tts/           # Create this folder
+      │       ├── script.py          # Copied from \alltalk_tts\system\TGWUI Extension
+      │       ├── settings.py        # Copied from \alltalk_tts\system\TGWUI Extension
+      │       └── [other files]      # Copy all other files from \alltalk_tts\system\TGWUI Extension
+      ├── models/
+      ├── characters/
+      └── [other text-gen-webui folders]
+```
 
 ## Setup
 
