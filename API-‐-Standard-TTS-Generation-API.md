@@ -25,7 +25,7 @@ To understand how tts requests to this endpoint flow through AllTalk V2, please 
 | `language` | string | Choose the language for TTS. (See supported languages below) |
 | `output_file_name` | string | The name of the output file (excluding the .wav extension). |
 | `output_file_timestamp` | boolean | Add a timestamp to the output file name. |
-| `autoplay` | boolean | Enable or disable playing the generated TTS to your standard sound output device. |
+| `autoplay` | boolean | Enable or disable playing the generated TTS to your standard sound output device at the Terminal/Command prompt window. |
 | `autoplay_volume` | float | Set the autoplay volume. Range: 0.1 to 1.0 |
 | `speed` | float | Set the speed of the generated audio. Range: 0.25 to 2.0 |
 | `pitch` | integer | Set the pitch of the generated audio. Range: -10 to 10 |
