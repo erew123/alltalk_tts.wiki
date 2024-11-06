@@ -650,6 +650,82 @@ If the issue persists after trying these steps, it may be worth checking for any
 </details>
 
 
+#### 🟦 [Errno 10048] error while attempting to bind on address ('0.0.0.0', 7851): only one usage of each socket address (protocol/network address/port) is normally permitted
+<details>
+<summary>Explanation and Troubleshooting Steps</summary>
+
+This error indicates that something is already running on the port number specified **OR** for some reason multiple AllTalk instances of the tts_engine.py is running and a new one is attempting to start up on the same port number.
+
+### Error Message:
+```
+[Errno 10048] error while attempting to bind on address ('0.0.0.0', 7851): only one usage of each socket address (protocol/network address/port) is normally permitted
+```
+
+### Explanation:
+This error indicates that port 7851 is already in use by another process. In networking, only one application can bind to a specific port at a time. This is a common issue when:
+- A previous instance of AllTalk didn't shut down properly
+- Another application is using the same port
+- Multiple instances of AllTalk are trying to run simultaneously
+
+### Potential Causes:
+1. Zombie AllTalk process still running in the background
+2. Another application is using port 7851
+3. Multiple instances of tts_engine.py were started
+4. Previous crash or improper shutdown left the port in a bound state
+
+### Troubleshooting Steps:
+
+#### Option 1: Change the Port Number
+1. Open the Gradio interface
+2. Navigate to the settings section
+3. Look for the port configuration option
+4. Change the port number to an unused port (e.g., 7852)
+5. Alternatively, edit the `confignew.json` file directly and modify the port number
+6. Restart AllTalk
+
+#### Option 2: Kill Existing Processes
+##### Windows:
+1. Open Task Manager (Ctrl + Shift + Esc)
+2. Go to the "Details" or "Processes" tab
+3. Look for Python processes
+4. Right-click and select "Properties" to verify if it's AllTalk-related
+5. If confirmed, right-click and select "End Task"
+
+##### Linux:
+1. Open terminal
+2. Find processes using the port:
+   ```bash
+   sudo lsof -i :7851
+   ```
+3. Find Python processes that might be AllTalk:
+   ```bash
+   ps aux | grep python
+   ```
+4. Kill the specific process:
+   ```bash
+   kill <process_id>
+   ```
+   or force kill if necessary:
+   ```bash
+   kill -9 <process_id>
+   ```
+
+#### Option 3: Check Port Usage
+1. Check what's using the port:
+   - Windows: `netstat -ano | findstr :7851`
+   - Linux: `netstat -tulpn | grep :7851`
+2. Identify the process ID (PID)
+3. Verify if it's AllTalk-related
+4. Close the application using that port
+
+### Prevention:
+1. Always close AllTalk properly through the interface
+2. Check for running instances before starting a new one
+3. Consider setting up a different default port in the configuration
+4. Implement a startup script that checks for existing instances
+
+</details>
+
 #### 🟦 Pip Dependency Resolver Warning: Coqui-TTS and Transformers Version Conflict
 
 <details>
