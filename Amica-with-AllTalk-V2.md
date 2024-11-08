@@ -27,7 +27,7 @@ Amica's [official documentation](https://docs.heyamica.com/connecting-speech-opt
 ```json
 {
     "output_file_url": "http://127.0.0.1:7851/audio/tts_173109742477b95.wav",
-    "output_cache_url": "http://127.0.0.1:7851//audiocache/tts_173109742477b95.wav"
+    "output_cache_url": "http://127.0.0.1:7851/audiocache/tts_173109742477b95.wav"
 }
 ```
 
