@@ -364,6 +364,76 @@ If you do not understand Python environments, when you are in a Python environme
 
 </details>
 
+#### 🟦 PortAudio Installation on Linux
+
+<details>
+
+<summary>Explanation and Fix</summary>
+
+### Method 1: Check Library Files
+Run this command to check if PortAudio libraries exist on your system:
+```bash
+ls /usr/lib/x86_64-linux-gnu/libportaudio*
+```
+
+Expected output should show these files:
+```bash
+/usr/lib/x86_64-linux-gnu/libportaudio.so
+/usr/lib/x86_64-linux-gnu/libportaudio.so.2
+/usr/lib/x86_64-linux-gnu/libportaudio.so.2.0.0
+```
+
+### Method 2: Check Package Configuration
+Alternatively, you can verify PortAudio installation using pkg-config:
+```bash
+pkg-config --libs portaudio-2.0
+```
+
+Expected output:
+```bash
+-L/usr/lib/x86_64-linux-gnu -lportaudio
+```
+
+## Installing/Reinstalling PortAudio
+
+If the above checks fail, you can perform a complete reinstallation:
+
+```bash
+# Update package list
+sudo apt-get update
+
+# Remove existing PortAudio installation
+sudo apt-get remove --purge portaudio19-dev
+
+# Install PortAudio and related packages
+sudo apt-get install portaudio19-dev python3-pyaudio
+sudo apt-get install libasound2-dev
+```
+
+## Verifying Python Environment Setup
+
+After installing system packages, ensure PortAudio works in your Python environment:
+
+1. Activate the AllTalk environment:
+   ```bash
+   ./start_environment.sh
+   ```
+
+2. Check if sounddevice is installed:
+   ```bash
+   pip show sounddevice
+   ```
+
+3. If sounddevice is not installed, install it:
+   ```bash
+   pip install sounddevice
+   ```
+
+After completing these steps, the PortAudio checks in AllTalk should pass successfully.
+
+**Note**: If you use Synaptic Package Manager, you can also verify the PortAudio installation through its graphical interface.
+</details>
+
 #### 🟦 Espeak for Windows WAS NOT FOUND
 
 <details>
