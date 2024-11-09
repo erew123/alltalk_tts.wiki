@@ -1,5 +1,3 @@
-# Using Amica with AllTalk V2
-
 ## Background
 Amica's [official documentation](https://docs.heyamica.com/connecting-speech-options-tts/using-alltalk) is written for AllTalk V1. I have provided a PR to the Amica team which will update the AllTalk extension to support both V1 and V2 of AllTalk. https://github.com/semperai/amica/pull/141
 
