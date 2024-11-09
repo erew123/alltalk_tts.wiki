@@ -1,17 +1,20 @@
 # Using Amica with AllTalk V2
 
 ## Background
-Amica's [official documentation](https://docs.heyamica.com/connecting-speech-options-tts/using-alltalk) is written for AllTalk V1. To ensure compatibility with AllTalk V2, you'll need to make a configuration adjustment.
+Amica's [official documentation](https://docs.heyamica.com/connecting-speech-options-tts/using-alltalk) is written for AllTalk V1. I have provided a PR to the Amica team which will update the AllTalk extension to support both V1 and V2 of AllTalk. https://github.com/semperai/amica/pull/141
 
 ## Configuration Steps
 
-1. Navigate to the Gradio interface
-2. Go to Global Settings
-3. Select AllTalk API Defaults
-4. Change `AllTalk API version` to `AllTalk v1 API (Legacy)`
+1. When using the Amica extension, ensure you pick the correct Server Version.
+2. Input the correct Server URL.
+3. Click the Refresh button.
+4. Choose your settings for voice etc.
+
+The preview voice button will not include the RVC voice.
+The settings will be saved in your browser cache and so will be lost when you wipe your browser history/cache.
 
 ## Visual Reference
-![AllTalk Settings Interface](https://github.com/user-attachments/assets/b10825f7-279e-4f95-ae09-cb096b74fbf3)
+![image](https://github.com/user-attachments/assets/b5ed1344-c40d-4352-a97a-5aa60cc7950b)
 
 ## API Response Differences
 
@@ -30,8 +33,3 @@ Amica's [official documentation](https://docs.heyamica.com/connecting-speech-opt
     "output_cache_url": "http://127.0.0.1:7851/audiocache/tts_173109742477b95.wav"
 }
 ```
-
-## Important Notes
-- This change affects all AllTalk V2 responses
-- It may impact compatibility with AllTalk V2-specific integrations
-- You can revert to V2 mode by changing `AllTalk API version` back to `AllTalk v2 API`
