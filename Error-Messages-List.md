@@ -1001,3 +1001,37 @@ order to activate developer mode, see this article: https://docs.microsoft.com/e
 ```
 
 </details>
+
+#### 🟦 Error: `mkl-service + Intel(R) MKL: MKL_THREADING_LAYER=INTEL is incompatible with {library-name-here} library`
+
+<details>
+<summary>Explanation and Fix</summary>
+
+This error may arise due to incompatibility between Intel’s MKL threading layer (`MKL_THREADING_LAYER=INTEL`) and certain libraries, such as `libgomp-a34b3233.so.1`, used by the Python environment. It often appears with messages similar to:
+
+```
+Error: mkl-service + Intel(R) MKL: MKL_THREADING_LAYER=INTEL is incompatible with libgomp-a34b3233.so.1 library.
+Try to import numpy first or set the threading layer accordingly. Set MKL_SERVICE_FORCE_INTEL to force it.
+```
+
+In addition, it may be accompanied by warnings during the AllTalk startup sequence:
+
+```
+[AllTalk Startup] Warning TTS Subprocess has NOT started up yet, Will keep trying for 120 seconds maximum. Please wait.
+[AllTalk Startup] Startup timed out. Full help available here https://github.com/erew123/alltalk_tts#-help-with-problems
+```
+
+This error may occur due to a version mismatch between PyTorch and DeepSpeed or an environmental setting conflict that prevents AllTalk from initializing. When this happens, AllTalk may repeatedly attempt to start without success, leading to a startup timeout.
+
+To resolve this issue:
+
+1. **Set the MKL Threading Layer**: Set the environment variable `MKL_THREADING_LAYER=GNU` before starting AllTalk. This can resolve compatibility issues between MKL and other libraries. For example:
+   ```bash
+   export MKL_THREADING_LAYER=GNU
+   ./start_alltalk.sh
+   ```
+   Or simply starting AllTalk as
+   ```
+   MKL_THREADING_LAYER=GNU ./start_alltalk.sh
+   ```
+</details>
