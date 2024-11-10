@@ -194,10 +194,14 @@ After finetuning, export and organize the model files:
    - `config.json`: Configuration settings
    - `vocab.json`: Tokenizer vocabulary
    - `speakers_xtts.pth`: Speaker embeddings
+   - `dvae.pth`: Discrete Variational Autoencoder (DVAE) model file
+   - `mel_stats.pth`: Mel spectrogram statistics
 
 - **Storage Requirements**:
    - Model size: ~1.5GB
    - Reference audio varies based on content.
+
+In the `wavs` folder, under the models folder, you will find an `audio_report.txt` along with a few folders. The `audio_report.txt` will explain which wav files are suitable to use for voice cloning with the XTTS model you have finetuned, along with details of what you can do with the other files if you so need. The files you want to use for voice cloning should be copied into your `alltalk_tts\voices\` folder.
 
 ### Integration and Usage
 
@@ -206,9 +210,15 @@ After finetuning, export and organize the model files:
 models/
 └── xtts/
     └── your_model_name/
+        ├── wavs (in this folder you will find wav files with an audio_report.txt)
+        │    ├── suitable (read the audio_report.txt)
+        │    ├── too_long (read the audio_report.txt)
+        │    └── too_short (read the audio_report.txt)
         ├── model.pth
         ├── config.json
         ├── vocab.json
+        ├── dvae.pth
+        ├── mel_stats.pth
         └── speakers_xtts.pth
 ```
 
