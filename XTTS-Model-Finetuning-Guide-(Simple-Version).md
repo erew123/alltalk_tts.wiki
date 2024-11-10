@@ -113,7 +113,7 @@ An **epoch** is a full pass through the dataset. Choose the number of epochs bas
 - Highly unique voices or accents: 40+ epochs
 - Complex voices or new languages: May require 100+ epochs.
 
-**Tip**: Monitor loss values to avoid overfitting. See [Overtraining](#recognizing-overtraining).
+**Tip**: Monitor loss values to avoid overfitting. See [Overtraining](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version)#understanding-model-training-results).
 
 #### Batch Size
 - **Small Batch Size** (4–8): Lower memory use, more frequent updates.
@@ -180,9 +180,6 @@ The script uses **Byte-Pair Encoding (BPE)** tokenization, which helps the model
    - Use efficient settings, e.g., float16 precision if supported.
    - Regularly monitor memory and processing efficiency.
    - Adjust `gradient_accumulation_steps` for limited VRAM.
-
-3. **Progress Monitoring**:
-   - The Gradio interface shows a `refresh_symbol` (🔄) to indicate ongoing processes, making it easier to track training progress.
 
 ---
 
