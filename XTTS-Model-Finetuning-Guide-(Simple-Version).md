@@ -156,6 +156,8 @@ The script uses **Byte-Pair Encoding (BPE)** tokenization, which helps the model
 
 ### Improving Model Quality
 
+You can read advanced sections on this topic [here](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version)#understanding-model-training-results)
+
 1. **Signs of Good Training Progression**:
    - Loss values consistently decrease over epochs. Example:
      ```
