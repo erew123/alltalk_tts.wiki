@@ -3,10 +3,10 @@ This advanced guide dives into detailed aspects of finetuning XTTS models, cover
 ## Table of Contents
 
 1. [Preparing High-Quality Audio Data](#preparing-high-quality-audio-data)
-   - [Quality Requirements](#quality-requirements)
-   - [Format Requirements](#format-requirements)
-   - [Content Selection](#content-selection)
-   - [Pre-processing Recommendations](#pre-processing-recommendations)
+   - [Quality Requirements](#1-quality-requirements)
+   - [Format Requirements](#2-format-requirements)
+   - [Content Selection](#3-content-selection)
+   - [Pre-processing Recommendations](#4-pre-processing-recommendations)
 
 2. [Memory Management and Optimization](#memory-management-and-optimization)
    - [VRAM and System RAM Usage](#vram-and-system-ram-usage)
