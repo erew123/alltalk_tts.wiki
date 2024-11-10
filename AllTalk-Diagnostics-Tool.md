@@ -5,6 +5,22 @@ The AllTalk Diagnostics Tool is crucial for troubleshooting issues, especially w
 1. Generate a `diagnostics.log` file with detailed information about your Python environment setup.
 2. Compare your `diagnostics.log` file to the base `basediagnostics.log` to identify discrepancies.
 3. Provide semi-automated repair options for your Python environment.
+4. Your `diagnostics.log` file will be generated in the `alltalk_tts` folder e.g.
+
+```
+alltalk_tts/
+│    ├── alltalk_environment/ 
+│    ├── models/ 
+│    ├── outputs/ 
+│    ├── system/ 
+│    ├── trainer_alltalk/ 
+│    └── voices/ 
+├── atsetup.bat
+├── atsetup.sh
+├── confignew.json
+├── diagnostics.log (THIS FILE HERE)
+└── etc...
+```
 
 ## Understanding the Diagnostics Output
 
