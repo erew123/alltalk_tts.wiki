@@ -42,6 +42,14 @@
 </details>
 
 <details>
+<summary>XTTS Finetuning Guides</summary>
+
+* [XTTS Model Finetuning Guide (Simple Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version))
+* [XTTS Model Finetuning Guide (Advanced Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version))
+
+</details>
+
+<details>
 <summary>API Documentation</summary>
 
 * [Best Practices AllTalk API Integration](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Best-Practices-AllTalk-API-Integration)
