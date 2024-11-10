@@ -1,5 +1,7 @@
 This advanced guide dives into detailed aspects of finetuning XTTS models, covering everything from preparing high-quality audio data to managing memory, optimizing training parameters, and troubleshooting common issues. Use the table of contents below to navigate each section.
 
+Please refer to Coqui's Documentation & Forums for anything not covered here https://docs.coqui.ai/en/latest/index.html
+
 ## Table of Contents
 
 1. [Preparing High-Quality Audio Data](#preparing-high-quality-audio-data)
