@@ -215,10 +215,11 @@ In the `wavs` folder, under the models folder, you will find an `audio_report.tx
 models/
 └── xtts/
     └── your_model_name/
-        ├── wavs (in this folder you will find wav files with an audio_report.txt)
-        │    ├── suitable (read the audio_report.txt)
-        │    ├── too_long (read the audio_report.txt)
-        │    └── too_short (read the audio_report.txt)
+        ├── wavs/ 
+        │    ├── audio_report.txt (READ THIS FILE)
+        │    ├── suitable/ 
+        │    ├── too_long/ 
+        │    └── too_short/ 
         ├── model.pth
         ├── config.json
         ├── vocab.json
