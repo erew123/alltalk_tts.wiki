@@ -221,6 +221,3 @@ models/
         ├── mel_stats.pth
         └── speakers_xtts.pth
 ```
-
-**Performance Tuning**:
-- Optimize batch size, VRAM usage, and inference parameters for production.
