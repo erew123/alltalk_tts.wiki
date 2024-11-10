@@ -646,8 +646,8 @@ This page provides solutions to the most frequent problems encountered during XT
 - Incorrect directory structure.
 
 **Solutions**:
-1. **Verify Required Files**: Ensure that the following files are in `models/xtts/`: `config.json`, `model.pth`, `mel_stats.pth`, `speakers_xtts.pth`, `vocab.json`, and `dvae.pth`.
-2. **Check Directory Structure**: Verify that the directory structure is correct. All required files should be located directly within `models/xtts/`.
+1. **Verify Required Files**: Ensure that the following files are in `models/xtts/{model-folder}/`: `config.json`, `model.pth`, `mel_stats.pth`, `speakers_xtts.pth`, `vocab.json`, and `dvae.pth`.
+2. **Check Directory Structure**: Verify that the directory structure is correct. All required files should be located directly within `models/xtts/{model-folder}/`.
 3. **Restart Training**: If files are correct but still not detected, try restarting the script to clear any temporary detection issues.
 
 ---
