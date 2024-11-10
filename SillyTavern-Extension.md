@@ -1,8 +1,6 @@
-This section covers the setup process, configuration, and troubleshooting for using AllTalk V2 with SillyTavern.
+The new SillyTavern extension will work with both AllTalk V1 and AllTalk V2. You just need to select the correct AllTalk server version in the SillyTavern interface. Should you need to manually update your SillyTavern AllTalk extension, please follow the Basic Setup below.
 
-**The current extension that comes with SillyTavern is for AllTalk V1, so you currently need to update it with the below instructions**
-
-## Basic Setup
+## Basic Setup (
 
 1. Locate the `alltalk.js` file provided with AllTalk in `alltalk_tts\system\SillyTavern Extension\`.
 2. Navigate to your SillyTavern installation directory.
@@ -22,10 +20,13 @@ If you need to change the default IP address or URL in the SillyTavern interface
 2. Press Enter to save the setting.
 3. **Important:** Simply typing the address without pressing Enter will not save the change.
 
+Be sure to select the correct AllTalk server version in the interface, otherwise you may get errors and no audio in the SillyTavern interface.
+
 ### Available Settings
 
 The AllTalk extension in SillyTavern provides several configurable options:
 
+- **AllTalk Server Version:** Choose the correct version of AllTalk server you are running, V1 or V2.
 - **AllTalk TTS Generation Method:** Choose between Standard Audio Generation (with optional AT Narrator) and Streaming Audio Generation.
 - **AT Narrator:** Enable, disable, or set to silent mode.
 - **Text Not Inside * or ":** Specify how to handle text outside asterisks or quotes.
