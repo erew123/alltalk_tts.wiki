@@ -63,7 +63,7 @@
 - **Poor Quality Output**: Verify audio quality and consider increasing training epochs.
 - **Training Errors**: Ensure CUDA is installed and GPU is available.
 - **Slow Training**: Adjust batch size and worker threads for efficiency.
-- **Model Detection Issues**: Ensure all required files (`config.json`, `model.pth`, `mel_stats.pth`, `speakers_xtts.pth`, `vocab.json`, `dvae.pth`) are present in the `models/xtts/` folder.
+- **Model Detection Issues**: Ensure all required files (`config.json`, `model.pth`, `mel_stats.pth`, `speakers_xtts.pth`, `vocab.json`, `dvae.pth`) are present in the `models/xtts/{base-model}` folder.
 
 ---
 
