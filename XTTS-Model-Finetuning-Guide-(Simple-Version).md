@@ -25,14 +25,14 @@
 
 ### Requirements
 - **Hardware**: Nvidia GPU with at least 12GB VRAM (Windows) or 16GB VRAM (Linux)
-- **Software**: CUDA 11.8 toolkit
+- **Software**: CUDA 11.8 toolkit (requirements should be installed by the atsetup setup process)
 - **Data**: Minimum 2 minutes of clean voice samples (MP3, WAV, or FLAC)
 - **Storage**: 18GB of free disk space
 
 ### Step-by-Step Process
 1. **Prepare Environment**:
    - Install and launch AllTalk.
-   - Ensure CUDA toolkit is correctly installed.
+   - Ensure CUDA toolkit is correctly installed (requirements should be installed by the atsetup setup process).
    - Close any GPU-intensive applications.
 
 2. **Prepare Audio**:
