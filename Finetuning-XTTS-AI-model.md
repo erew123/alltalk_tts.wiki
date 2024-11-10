@@ -801,3 +801,115 @@ Issue: Slow Training
 Issue: Overfitting
 → Reduce epochs, increase dataset variety
 ```
+
+Certainly! I'll add some example numbers to make the explanation clearer and show how these values change over time during training. This will help users connect the abstract ideas of "loss" and "performance" with concrete examples they might see in their own outputs.
+
+---
+
+# Understanding Model Training Results
+
+When training a Text-to-Speech (TTS) model, it's important to know if the model is improving with each round of training or if it’s no longer benefiting from additional training. Below is a guide on how to read the training output, recognize signs of improvement, and spot potential issues like overtraining. We’ll start with a simple explanation and then provide a more detailed, technical breakdown for those interested.
+
+## Simple Explanation
+
+Each time the model completes a training step, you'll see an **EVAL PERFORMANCE** section in the output with values that indicate how well the model is doing. Here’s what the key metrics mean:
+
+- **Loader Time:** This shows how fast the data is being fed into the model. It’s more about the efficiency of the training process than the model’s actual performance, so lower values are usually better but not critical.
+
+- **Loss Values:** These are the main numbers to watch, as they measure the model’s "mistakes." Lower loss values mean fewer mistakes, so we want these numbers to decrease over time. There are three types of losses:
+  - **Text Categorical Cross-Entropy Loss (text_ce):** How well the model understands the text.
+  - **Mel Spectrogram Loss (mel_ce):** How well the model creates sound patterns (spectrograms) from text.
+  - **Average Loss:** A combination of the above, giving an overall view of the model’s performance.
+
+### Example of Good Training Progression
+
+Imagine the following **EVAL PERFORMANCE** output after each epoch:
+
+| Epoch | Text Loss (text_ce) | Mel Loss (mel_ce) | Average Loss |
+|-------|----------------------|-------------------|--------------|
+| 1     | 0.020               | 4.5              | 4.0          |
+| 2     | 0.015               | 3.8              | 3.5          |
+| 3     | 0.012               | 3.2              | 3.0          |
+| 4     | 0.010               | 3.0              | 2.8          |
+
+**What to Notice:** In this example, all the loss values are steadily decreasing after each epoch, which suggests the model is learning and improving. If you see this trend, the training is progressing well, and the model is likely becoming more accurate.
+
+### Example of Overtraining
+
+Sometimes, training continues even though the model has stopped improving. Here’s what that might look like:
+
+| Epoch | Text Loss (text_ce) | Mel Loss (mel_ce) | Average Loss |
+|-------|----------------------|-------------------|--------------|
+| 5     | 0.009               | 2.9              | 2.7          |
+| 6     | 0.009               | 3.0              | 2.8          |
+| 7     | 0.010               | 3.1              | 2.9          |
+
+**What to Notice:** Here, the model's performance has plateaued after epoch 5, and even worsened slightly by epoch 7. This is a sign that additional training might not be beneficial and could even harm the model's ability to generalize to new data (overtraining). Stopping training here would be a good idea.
+
+---
+
+## Detailed Explanation
+
+For users who want a deeper look at the numbers, let’s examine each part in detail.
+
+### 1. Epoch and Global Step
+
+Each **epoch** is a full pass through the training data. The "global step" represents progress within an epoch. For example, if you see:
+
+```
+Epoch: 3/4  Step: 7/31
+```
+
+This means you're on the 3rd epoch out of 4 total, and the model is on the 7th step out of 31 steps for this epoch. Watching these can give you a sense of the progress during each training phase.
+
+### 2. Loss Values Explained in Detail
+
+- **Text Cross-Entropy Loss (text_ce):** This checks the model’s understanding of the input text. For instance, if the model starts with a `text_ce` of `0.025` and decreases to `0.015` over time, it’s learning to interpret the text better. This decrease suggests that the model is getting better at converting text into features that will eventually be used to generate speech.
+
+- **Mel Spectrogram Loss (mel_ce):** This is about the quality of the audio representation. Imagine starting with a `mel_ce` of `5.0` in the first epoch, and after training, it decreases to `3.0`. This drop indicates the model is producing more accurate sound representations of the text, essential for creating good TTS output.
+
+- **Average Loss:** This is a weighted combination of the other losses and serves as a general health check on the model’s performance. In many cases, it’s the primary value to monitor. 
+
+   For instance, if you see:
+   
+   ```
+   Average Loss: 4.0 -> 3.5 -> 3.2 -> 3.0
+   ```
+   
+   The downward trend shows steady improvement. But if it stabilizes or starts increasing, it might be time to stop training.
+
+### 3. Recognizing Overtraining (or Overfitting)
+
+Overtraining occurs when the model starts to "memorize" the training data rather than learning patterns that generalize to new data. Here’s an example of what this might look like:
+
+| Epoch | Text Loss (text_ce) | Mel Loss (mel_ce) | Average Loss |
+|-------|----------------------|-------------------|--------------|
+| 1     | 0.025               | 5.0              | 4.5          |
+| 2     | 0.020               | 4.3              | 3.8          |
+| 3     | 0.018               | 3.9              | 3.5          |
+| 4     | 0.018               | 3.8              | 3.5          |
+| 5     | 0.018               | 3.9              | 3.6          |
+
+**What to Notice:** From epoch 3 to epoch 5, the loss values have stopped decreasing and even start to increase slightly in epoch 5. This suggests the model isn’t learning anything new from the data and might be overfitting. Continuing training at this point might cause the model to perform well on training data but poorly on new data.
+
+### 4. Best Model Saves
+
+In the output, you’ll often see lines like:
+
+```
+BEST MODEL = E:/path/to/model_file.pth
+```
+
+This indicates the model has reached a new "best" performance for the loss values, and it saves a copy of the model at this point. If the model hasn’t saved a new "best" for several epochs, it might be a signal that it’s reached its peak performance.
+
+### What to Do if Overtraining is Detected
+
+If you notice that loss values are no longer decreasing or start increasing:
+
+1. **Early Stopping:** Stop training if there’s no improvement after a few epochs.
+2. **Use Regularization:** Techniques like dropout can help prevent overfitting by randomly "turning off" parts of the model during training, encouraging it to generalize better.
+3. **Adjust Learning Rate:** Lowering the learning rate can help the model make finer adjustments without overfitting.
+
+By monitoring these values, you can ensure the model is improving meaningfully and stop training when it’s no longer beneficial. This approach helps create a robust TTS model that performs well on new, unseen data. 
+
+---
