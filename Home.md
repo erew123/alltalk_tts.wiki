@@ -23,6 +23,10 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [TTS Generator](https://github.com/erew123/alltalk_tts/wiki/TTS-Generator) (Bulk TTS generation)
 - [Current Features Request List](https://github.com/erew123/alltalk_tts/discussions/74)
 
+## 📖 XTTS Finetuning Guides
+- [XTTS Model Finetuning Guide (Simple Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version))
+- [XTTS Model Finetuning Guide (Advanced Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version))
+
 ## 📖 3rd Party integrations
 - [Home Assistant](https://github.com/erew123/alltalk_tts/wiki/Home-Assistant-Integration)
 - [Kobold Support](https://github.com/erew123/alltalk_tts/wiki/Kobold-Support)
