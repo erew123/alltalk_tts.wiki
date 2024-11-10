@@ -50,6 +50,7 @@
      ```
    - Follow the interface steps:
      - Step 1: Generate dataset
+          - Use Dataset Validation Tab (if needed)
      - Step 2: Train model
      - Step 3: Test results
      - Step 4: Export model
@@ -88,8 +89,9 @@ Finetuning is the process of adjusting a pre-trained model using new, specific v
 
 ### Training Process Overview
 1. **Dataset Generation**:
-   - Audio is segmented and transcribed.
-   - Dataset split into training and evaluation sets.
+   - Audio is segmented and transcribed using Whisper.
+   - Dataset split into training and evaluation sets (`metadata_train.csv` and `metadata_eval.csv`).
+   - Use the Dataset Validation tab to look for inconsistencies in the transcriptions & correct as necessary.
 
 2. **Model Training**:
    - Set training parameters and monitor progress. Model learns to emulate the target voice.
@@ -100,6 +102,7 @@ Finetuning is the process of adjusting a pre-trained model using new, specific v
 
 4. **Model Export**:
    - Compact model, save essential files, and clean up training artifacts.
+   - After the model is compacted and moved, select the wav files from the models folder for using with voice cloning [Details here](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version)#5-deploying-your-model).
 
 ---
 
