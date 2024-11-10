@@ -1,3 +1,5 @@
+**NOTE** For those interested in highly detailed topics such as advanced training parameters, memory management, optimizing audio data quality, and understanding model performance metrics, Understanding Model Training Results, please refer to the [XTTS Model Finetuning Guide (Advanced Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version)).
+
 ## Table of Contents
 
 1. [Quick Start Guide](#quick-start-guide)
