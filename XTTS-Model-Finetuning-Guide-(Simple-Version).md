@@ -58,6 +58,7 @@
 4. **After Training**:
    - Save your model.
    - Optionally delete training data to free up space.
+   - Select the wav files to using for voice cloning [Details here](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version)#5-deploying-your-model).
 
 ### Common Issues & Quick Solutions
 - **Out of Memory**: Reduce batch size or use gradient accumulation.
