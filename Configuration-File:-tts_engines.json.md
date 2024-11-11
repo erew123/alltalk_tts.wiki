@@ -62,3 +62,54 @@ The `engines_available` array contains objects for each available TTS engine:
    - Only the `selected_model` field would update to reflect the new Piper model
 
 This configuration allows for flexible management of multiple TTS engines and their respective models, enabling easy switching and state management within the application.
+
+## Config loader flowchart
+
+```mermaid
+flowchart TD
+    Start[Program Start] --> ConfigCheck{Check Config Files}
+    
+    %% Config Update Process
+    ConfigCheck --> LoadConfigs[Load main_config, update_config,\nand downgrade_config]
+    LoadConfigs --> NeedChanges{Changes\nNeeded?}
+    NeedChanges -->|Yes| BackupConfig[Create Timestamped Backup\n.YYYYMMDDHHMMSS.bak]
+    BackupConfig --> UpdateConfig[Apply Updates/Downgrades\nto confignew.json]
+    NeedChanges -->|No| SkipConfig[Skip Config Update]
+    
+    %% TTS Engines Process
+    ConfigCheck --> LoadTTSEngines{Load TTS\nEngines Config}
+    
+    LoadTTSEngines -->|Success| CheckNew[Check new_engines.json\nfor new engines]
+    LoadTTSEngines -->|Fail| TryBackup{Backup\nExists?}
+    
+    TryBackup -->|Yes| RestoreBackup[Restore from\n.backup file]
+    TryBackup -->|No| CreateDefault[Create Default\nConfiguration]
+    
+    CheckNew --> NewFound{New Engine\nFound?}
+    NewFound -->|Yes| BackupTTS[Create .backup of\ntts_engines.json]
+    BackupTTS --> AddEngine[Add New Engine\nto Configuration]
+    NewFound -->|No| Complete
+    
+    RestoreBackup --> CheckNew
+    CreateDefault --> CheckNew
+    UpdateConfig --> Complete
+    SkipConfig --> Complete
+    AddEngine --> Complete
+    
+    Complete[Configuration Complete]
+    
+    subgraph "File Types"
+        ConfigFiles["Configuration Files:
+        - confignew.json (main config)
+        - at_configupdate.json (additions)
+        - at_configdowngrade.json (removals)
+        - tts_engines.json (engine config)
+        - new_engines.json (new engine definitions)"]
+    end
+    
+    subgraph "Backup Types"
+        BackupFiles["Backup Files:
+        - .YYYYMMDDHHMMSS.bak (config changes)
+        - .backup (TTS engine changes)"]
+    end
+```
