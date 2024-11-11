@@ -231,7 +231,7 @@ The `CUDA out of memory` error signifies that:
 
 #### 2. Adjust Batch Size or Model Parameters
    - If applicable, reduce the batch size or modify parameters that may increase VRAM usage.
-   - When finetuning you can adjust a few settings to potentially improve the situation, [Finetuning Memory Management Link](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version)#3-technical-deep-dives)
+   - When finetuning you can adjust a few settings to potentially improve the situation, Memory Management [Link 1](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version)#3-technical-deep-dives) and [ink 2](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version)#memory-management-and-optimization)
 
 #### 3. **For Windows Users with NVIDIA GPUs**: Enable or Disable Shared Memory Fallback (Optional)
    In NVIDIA drivers version 536.40 and above, a “shared memory fallback” feature allows applications to use system RAM if the GPU runs out of VRAM, which can prevent crashes but may reduce performance. Disabling this setting may help maintain performance stability but could cause the application to crash if VRAM maxes out. **Enabling** it will allow your Windows system to use System Ram as GPU VRAM, but will slow things down and can still result in out of memory issues.
