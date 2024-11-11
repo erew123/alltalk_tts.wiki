@@ -1,7 +1,7 @@
 ## Table of Contents
 
-- [Installation Issues](#installation-issues)
-- [Start-up Issues](#start-up-issues)
+- [AllTalk Installation Issues](#alltalk-installation-issues)
+- [AllTalk Start-up Issues](#alltalk-start-up-issues)
 - [3rd Party Apps Issues](#3rd-party-apps-issues)
 - [TTS Generation Issues](#tts-generation-issues)
 
