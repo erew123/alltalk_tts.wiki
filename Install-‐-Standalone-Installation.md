@@ -39,9 +39,6 @@ Depending on your Linux distribution, you'll need to install some packages for A
 
 ## Quick Setup - Standalone installations
 
-For a video guide on the standalone installation process, visit:
-[Standalone Installation Guide](https://www.youtube.com/watch?v=AQYCccDRbaY)
-
 <details>
 <summary><b>Windows Instructions</b></summary>
 <br>
@@ -108,3 +105,12 @@ For a video guide on the standalone installation process, visit:
 - Always activate the appropriate Python environment before making adjustments or using features like Fine-tuning.
 - For more detailed instructions on Fine-tuning and DeepSpeed, refer to the setup utility and the full documentation.
 - If you're new to Python environments, consider reviewing the [Understanding Python Environments Simplified](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified) section in the Help documentation.
+
+## Quick Setup - Video Guide
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=AQYCccDRbaY" target="_blank">
+    <img src="https://img.youtube.com/vi/AQYCccDRbaY/0.jpg" alt="Watch the video" width="500" />
+  </a>
+</p>
+
