@@ -59,6 +59,21 @@ A: You can change the TTS Engine in the Gradio interface:
 
 **Note**: There is also a "Generate Help" tab that provides detailed explanations for this portion of the interface.
 
+**Q: How can I find more information about each TTS Engine?**
+
+A: The Gradio interface provides detailed information for each TTS Engine:
+
+1. Go to the "TTS Engine Settings" tab.
+2. Select the engine you're interested in.
+3. For each engine, you'll find:
+   - Available settings you can configure
+   - An "Engine Information" tab with details about the engine, including the developer's website
+   - A "Models Download" area where you can download models for that TTS Engine
+   - An "Engine Help" tab with specific information about the engine, including:
+     - Where its models are stored
+     - How to create voices (if available)
+     - Any other relevant information or quirks
+
 **Q: What are the basic differences between the TTS Engines?**
 
 | Engine | Type | Voice Cloning | Resource Usage | Generation Speed | Key Features |
@@ -81,22 +96,6 @@ A: Yes, but with some limitations:
 - Idiap (which maintains the Coqui TTS engine) is working on updating the tokenizer to improve Hindi support. However, this update is not yet available.
 - You can track the progress of this update in [this GitHub commit](https://github.com/idiap/coqui-ai-TTS/commit/192032882272945bdeb1253b140074ec2bce7737).
 
-## Interface Navigation
-
-**Q: How can I find more information about each TTS Engine?**
-
-A: The Gradio interface provides detailed information for each TTS Engine:
-
-1. Go to the "TTS Engine Settings" tab.
-2. Select the engine you're interested in.
-3. For each engine, you'll find:
-   - Available settings you can configure
-   - An "Engine Information" tab with details about the engine, including the developer's website
-   - A "Models Download" area where you can download models for that TTS Engine
-   - An "Engine Help" tab with specific information about the engine, including:
-     - Where its models are stored
-     - How to create voices (if available)
-     - Any other relevant information or quirks
 
 ## Additional Information
 
