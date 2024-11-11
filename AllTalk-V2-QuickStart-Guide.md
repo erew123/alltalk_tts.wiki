@@ -59,8 +59,8 @@ This is where you control TTS engine selection and model loading:
 
 Adjust global settings here. Examples include:
 
-- **Enable/Disable** audio transcoding.
-- **Delete Old WAVs**: Automatically delete files older than a specified period.
+- **Enable/Disable** audio transcoding to different file formats e.g MP3.
+- **Delete Old WAVs**: Automatically delete output TTS files older than a specified period on start-up.
 - **Adjust API settings**: Globally change the behaviour of how AllTalk responds to TTS generation requests.
 - **RVC Pipeline**: Enable in the "RVC Settings" tab if you need this feature and it will download the required models and set up the folders.
 
