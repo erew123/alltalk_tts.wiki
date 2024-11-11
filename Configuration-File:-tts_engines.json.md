@@ -70,24 +70,24 @@ flowchart TD
     Start[Program Start] --> ConfigCheck{Check Config Files}
     
     %% Config Update Process
-    ConfigCheck --> LoadConfigs[Load main_config, update_config,\nand downgrade_config]
-    LoadConfigs --> NeedChanges{Changes\nNeeded?}
-    NeedChanges -->|Yes| BackupConfig[Create Timestamped Backup\n.YYYYMMDDHHMMSS.bak]
-    BackupConfig --> UpdateConfig[Apply Updates/Downgrades\nto confignew.json]
+    ConfigCheck --> LoadConfigs[Load main_config, update_config, and downgrade_config]
+    LoadConfigs --> NeedChanges{Changes Needed?}
+    NeedChanges -->|Yes| BackupConfig[Create Timestamped Backup.YYYYMMDDHHMMSS.bak]
+    BackupConfig --> UpdateConfig[Apply Updates/Downgrades to confignew.json]
     NeedChanges -->|No| SkipConfig[Skip Config Update]
     
     %% TTS Engines Process
-    ConfigCheck --> LoadTTSEngines{Load TTS\nEngines Config}
+    ConfigCheck --> LoadTTSEngines{Load TTS Engines Config}
     
-    LoadTTSEngines -->|Success| CheckNew[Check new_engines.json\nfor new engines]
-    LoadTTSEngines -->|Fail| TryBackup{Backup\nExists?}
+    LoadTTSEngines -->|Success| CheckNew[Check new_engines.json for new engines]
+    LoadTTSEngines -->|Fail| TryBackup{Backup Exists?}
     
-    TryBackup -->|Yes| RestoreBackup[Restore from\n.backup file]
-    TryBackup -->|No| CreateDefault[Create Default\nConfiguration]
+    TryBackup -->|Yes| RestoreBackup[Restore from .backup file]
+    TryBackup -->|No| CreateDefault[Create Default Configuration]
     
-    CheckNew --> NewFound{New Engine\nFound?}
-    NewFound -->|Yes| BackupTTS[Create .backup of\ntts_engines.json]
-    BackupTTS --> AddEngine[Add New Engine\nto Configuration]
+    CheckNew --> NewFound{New Engine Found?}
+    NewFound -->|Yes| BackupTTS[Create .backup of tts_engines.json]
+    BackupTTS --> AddEngine[Add New Engine to Configuration]
     NewFound -->|No| Complete
     
     RestoreBackup --> CheckNew
