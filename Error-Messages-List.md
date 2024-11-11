@@ -1035,3 +1035,66 @@ To resolve this issue:
    MKL_THREADING_LAYER=GNU ./start_alltalk.sh
    ```
 </details>
+
+#### 🟦 `curl` Certificate Validation Error: `CRYPT_E_NO_REVOCATION_CHECK`
+
+<details>
+<summary>Explanation and Fix</summary>
+
+This error occurs when `curl` cannot validate an SSL/TLS certificate, often due to issues with your machine’s root certificates, internet connection, or network restrictions preventing contact with a Certificate Authority (CA). This issue is unrelated to AllTalk or its installer—it’s specific to `curl`'s handling of certificates when downloading files from GitHub. This error is **out of scope** for support on here, so the below is only a general guide on the issue.
+
+### Example Error:
+```bash
+curl: (35) schannel: next InitializeSecurityContext failed: CRYPT_E_NO_REVOCATION_CHECK
+```
+
+### Explanation:
+The error `CRYPT_E_NO_REVOCATION_CHECK` typically means:
+1. **System Clock Issues**: An incorrect time or timezone on your machine can prevent certificate validation.
+2. **Outdated Root Certificates**: Your machine’s root certificates may need updating.
+3. **Network or Firewall Restrictions**: If the system cannot contact the Certificate Authority (CA) to confirm the certificate’s validity, the check may fail.
+4. **Internet Connection Problems**: Temporary internet issues or restricted network settings can also prevent successful communication with the CA.
+
+### Troubleshooting Steps
+1. **Ensure Correct System Time and Date**  
+   Make sure your system time, date, and timezone are accurate. Certificates depend on correct timestamps to verify their validity.
+
+2. **Check Internet Connection and Firewall Settings**  
+   - **Internet Connection**: Ensure you’re connected to the internet and that the connection is stable.
+   - **Firewall or Network Restrictions**: Sometimes firewalls or security software may block the certificate validation process. If possible, temporarily disable or adjust firewall settings to see if it resolves the issue.
+
+3. **Update Your System**  
+   An outdated system can sometimes have missing certificates or certificate management tools. Run a system update:
+   - **Windows**: Use Windows Update to get the latest updates.
+   - **Linux/macOS**: Run your package manager’s update commands.
+
+4. **Reinstall or Update `curl`**  
+   Sometimes newer versions of `curl` handle certificates differently. Consider updating to the latest version from [curl's website](https://curl.se/windows/).
+
+5. **Update Root Certificates**  
+   ⚠️ **Proceed with caution**: Updating certificates can involve advanced system changes.  
+   - **On Windows**: Run `certutil -generateSSTFromWU roots.sst` in PowerShell or Command Prompt to update root certificates.
+   - **On Linux/macOS**:
+     ```bash
+     sudo apt update && sudo apt install --reinstall ca-certificates   # Debian/Ubuntu
+     sudo update-ca-certificates                                       # Update cert store
+     ```
+
+### Additional Context on Certificate Validation
+Certificate validation checks occur locally on your machine, but they may also involve communication with a Certificate Authority (CA). Here’s a simplified explanation:
+
+1. **Local Certificate Verification**: Your machine first checks its local certificates to confirm the chain of trust.
+2. **Certificate Authority (CA) Communication**: If network access is available, the system may connect to the CA to confirm that the certificate hasn’t been revoked. This can happen through:
+   - **CRL (Certificate Revocation List)**: A list of revoked certificates provided by the CA.
+   - **OCSP (Online Certificate Status Protocol)**: A real-time check with the CA to verify the certificate’s status.
+
+If your internet connection is unstable, if network access is restricted by a firewall, or if your machine’s certificates are outdated, this process may fail, resulting in errors like `CRYPT_E_NO_REVOCATION_CHECK`.
+
+**Summary**  
+Most validation happens locally, but a final revocation check (CRL or OCSP) often requires internet access. If internet access is restricted or there are issues with local certificate configurations, this check may fail.
+
+**Relevant Links**:
+- **AllTalk Installer Line**: [Installer Command](https://github.com/erew123/alltalk_tts/blob/alltalkbeta/atsetup.bat#L519)
+- **Manual DeepSpeed Download**: [Download Here](https://github.com/erew123/alltalk_tts/releases/tag/DeepSpeed-14.0)
+
+</details>
