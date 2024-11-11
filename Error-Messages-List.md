@@ -227,7 +227,7 @@ The `CUDA out of memory` error signifies that:
 
 #### 1. Free Up VRAM Before Running the Application
    - Restart the application or your computer to clear any unused GPU memory.
-   - Close other GPU-intensive programs that may be using VRAM, such as games, graphics software, or other AI applications.
+   - Close other GPU-intensive programs that may be using VRAM, such as games, graphics software, web pages with lots of images or other AI applications.
 
 #### 2. Adjust Batch Size or Model Parameters
    - If applicable, reduce the batch size or modify parameters that may increase VRAM usage.
