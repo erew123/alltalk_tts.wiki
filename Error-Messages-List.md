@@ -1,137 +1,203 @@
 This is a work in progress list and therefore some instructions need detail adding e.g. the requirements file locations etc.
 
-#### 🟦 XTTS/Coqui TTS - Streaming - ERROR:Exception in ASGI application
+---
+
+## AllTalk Installation issues
+
+#### 🟨 `curl` Certificate Validation Error: `CRYPT_E_NO_REVOCATION_CHECK`
 
 <details>
 <summary>Explanation and Fix</summary>
 
-You can get an error message similar to the one shown below when you are using the Coqui TTS engine, with XTTS and you are trying to stream audio. This will therefore affect Kobold as it currently only uses streaming. It will affect any other application where you are using streaming with XTTS.
+This error occurs when `curl` cannot validate an SSL/TLS certificate, often due to issues with your machine’s root certificates, internet connection, or network restrictions preventing contact with a Certificate Authority (CA). This issue is unrelated to AllTalk or its installer—it’s specific to `curl`'s handling of certificates when downloading files from GitHub. This error is **out of scope** for support on here, so the below is only a general guide on the issue.
 
-This issue is caused by the fact that the Coqui TTS engine (at time of writing) requires transformers version 4.42.4 to support streaming. Other TTS engines or software like Text-generation-webui **may** install a different version of transformers. Parler for example, installs version 4.43.X and you are given the option when installing AllTalk to downgrade transformers. The fix is listed down below the example error message.
-
-```
-ERROR:    Exception in ASGI application
-Traceback (most recent call last):
-  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 257, in __call__
-    await wrap(partial(self.listen_for_disconnect, receive))
-  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 253, in wrap
-    await func()
-  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 230, in listen_for_disconnect
-    message = await receive()
-              ^^^^^^^^^^^^^^^
-  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 534, in receive
-    await self.message_event.wait()
-  File "C:\AI\text-generation-webui\installer_files\env\Lib\asyncio\locks.py", line 213, in wait
-    await fut
-asyncio.exceptions.CancelledError: Cancelled by cancel scope 2564324bb90
-
-During handling of the above exception, another exception occurred:
-
-  + Exception Group Traceback (most recent call last):
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 406, in run_asgi
-  |     result = await app(  # type: ignore[func-returns-value]
-  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
-  |     return await self.app(scope, receive, send)
-  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
-  |     await super().__call__(scope, receive, send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\applications.py", line 113, in __call__
-  |     await self.middleware_stack(scope, receive, send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\errors.py", line 187, in __call__
-  |     raise exc
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\errors.py", line 165, in __call__
-  |     await self.app(scope, receive, _send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
-  |     await self.app(scope, receive, send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
-  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 62, in wrapped_app
-  |     raise exc
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 51, in wrapped_app
-  |     await app(scope, receive, sender)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 715, in __call__
-  |     await self.middleware_stack(scope, receive, send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 735, in app
-  |     await route.handle(scope, receive, send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 288, in handle
-  |     await self.app(scope, receive, send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 76, in app
-  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 62, in wrapped_app
-  |     raise exc
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 51, in wrapped_app
-  |     await app(scope, receive, sender)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 74, in app
-  |     await response(scope, receive, send)
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 250, in __call__
-  |     async with anyio.create_task_group() as task_group:
-  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\anyio\_backends\_asyncio.py", line 763, in __aexit__
-  |     raise BaseExceptionGroup(
-  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
-  +-+---------------- 1 ----------------
-    | Traceback (most recent call last):
-    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 253, in wrap
-    |     await func()
-    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 242, in stream_response
-    |     async for chunk in self.body_iterator:
-    |   File "C:\AI\text-generation-webui\extensions\alltalk_tts\tts_server.py", line 708, in stream_response
-    |     async for chunk in response:
-    |   File "C:\AI\text-generation-webui\extensions\alltalk_tts\system\tts_engines\xtts\model_engine.py", line 556, in generate_tts
-    |     for i, chunk in enumerate(output):
-    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\torch\utils\_contextlib.py", line 36, in generator_context
-    |     response = gen.send(None)
-    |                ^^^^^^^^^^^^^^
-    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\TTS\tts\models\xtts.py", line 658, in inference_stream
-    |     gpt_generator = self.gpt.get_generator(
-    |                     ^^^^^^^^^^^^^^^^^^^^^^^
-    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\TTS\tts\layers\xtts\gpt.py", line 602, in get_generator
-    |     return self.gpt_inference.generate_stream(
-    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
-    |     return func(*args, **kwargs)
-    |            ^^^^^^^^^^^^^^^^^^^^^
-    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\TTS\tts\layers\xtts\stream_generator.py", line 179, in generate
-    |     model_kwargs["attention_mask"] = self._prepare_attention_mask_for_generation(
-    |                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\transformers\generation\utils.py", line 498, in _prepare_attention_mask_for_generation
-    |     torch.isin(elements=inputs, test_elements=pad_token_id).any()
-    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    | TypeError: isin() received an invalid combination of arguments - got (elements=Tensor, test_elements=int, ), but expected one of:
-    |  * (Tensor elements, Tensor test_elements, *, bool assume_unique = False, bool invert = False, Tensor out = None)
-    |  * (Number element, Tensor test_elements, *, bool assume_unique = False, bool invert = False, Tensor out = None)
-    |  * (Tensor elements, Number test_element, *, bool assume_unique = False, bool invert = False, Tensor out = None)
-    |
-    +------------------------------------
+### Example Error:
+```bash
+curl: (35) schannel: next InitializeSecurityContext failed: CRYPT_E_NO_REVOCATION_CHECK
 ```
 
-To fix this:
-1. Ensure you're using the correct Python environment:
-   - On Windows: Run `start_environment.bat`
-   - On Linux: Run `./start_environment.sh`
+### Explanation:
+The error `CRYPT_E_NO_REVOCATION_CHECK` typically means:
+1. **System Clock Issues**: An incorrect time or timezone on your machine can prevent certificate validation.
+2. **Outdated Root Certificates**: Your machine’s root certificates may need updating.
+3. **Network or Firewall Restrictions**: If the system cannot contact the Certificate Authority (CA) to confirm the certificate’s validity, the check may fail.
+4. **Internet Connection Problems**: Temporary internet issues or restricted network settings can also prevent successful communication with the CA.
 
-Obviously if you are running within Text-generation-webui's Python environment (not installing AllTalk as a Standalone install) you would use Text-generation-webui's files to start its Python environment e.g. cmd_windows.bat. If you don't feel you quite understand Python environments, please go read [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified) which should help explain things.
+### Troubleshooting Steps
+1. **Ensure Correct System Time and Date**  
+   Make sure your system time, date, and timezone are accurate. Certificates depend on correct timestamps to verify their validity.
 
-2. Install transformers version 4.42.4:
-   ```
-   pip install transformers==4.42.4
-   ```
+2. **Check Internet Connection and Firewall Settings**  
+   - **Internet Connection**: Ensure you’re connected to the internet and that the connection is stable.
+   - **Firewall or Network Restrictions**: Sometimes firewalls or security software may block the certificate validation process. If possible, temporarily disable or adjust firewall settings to see if it resolves the issue.
 
-When this installs, you will see a message showing the version of transformers it is replacing, `Successfully uninstalled transformers-X.XX.X`, so you may want to make a note of that in case you want to revert back at a later stage. The message would look something like:
+3. **Update Your System**  
+   An outdated system can sometimes have missing certificates or certificate management tools. Run a system update:
+   - **Windows**: Use Windows Update to get the latest updates.
+   - **Linux/macOS**: Run your package manager’s update commands.
 
-    ```
-    Installing collected packages: transformers
-      Attempting uninstall: transformers
-        Found existing installation: transformers 4.43.3
-        Uninstalling transformers-4.43.3:
-          Successfully uninstalled transformers-4.43.3
-    ```
+4. **Reinstall or Update `curl`**  
+   Sometimes newer versions of `curl` handle certificates differently. Consider updating to the latest version from [curl's website](https://curl.se/windows/).
 
-You WILL get a message about PIP not being able to confirm all version are correct and it may say there COULD be issues with other packages (the PIP dependency resolver will report this, typically in RED text). This should get you back to working with XTTS, though it may cause issues with Parler TTS as Parler's dev's have not tested Parler with an earlier version of transformers (though it appears to be working absolutely fine). I cannot speak as to any other software it may impact e.g. it **may** impact Text-generation-webui's model loaders (possibly). You can always upgrade transformers with the above method and changing the version installed. 
+5. **Update Root Certificates**  
+   ⚠️ **Proceed with caution**: Updating certificates can involve advanced system changes.  
+   - **On Windows**: Run `certutil -generateSSTFromWU roots.sst` in PowerShell or Command Prompt to update root certificates.
+   - **On Linux/macOS**:
+     ```bash
+     sudo apt update && sudo apt install --reinstall ca-certificates   # Debian/Ubuntu
+     sudo update-ca-certificates                                       # Update cert store
+     ```
 
-If for any reason you have an issue where AllTalk is failing to load because it cant find the model file or something like that, you can always reset the model it is trying to load, to something like Piper, which should at least allow AllTalk to load in. Instructions to do this are below on `Dealing with a TTS engine not loading e.g. model file is missing etc.`.
+### Additional Context on Certificate Validation
+Certificate validation checks occur locally on your machine, but they may also involve communication with a Certificate Authority (CA). Here’s a simplified explanation:
+
+1. **Local Certificate Verification**: Your machine first checks its local certificates to confirm the chain of trust.
+2. **Certificate Authority (CA) Communication**: If network access is available, the system may connect to the CA to confirm that the certificate hasn’t been revoked. This can happen through:
+   - **CRL (Certificate Revocation List)**: A list of revoked certificates provided by the CA.
+   - **OCSP (Online Certificate Status Protocol)**: A real-time check with the CA to verify the certificate’s status.
+
+If your internet connection is unstable, if network access is restricted by a firewall, or if your machine’s certificates are outdated, this process may fail, resulting in errors like `CRYPT_E_NO_REVOCATION_CHECK`.
+
+**Summary**  
+Most validation happens locally, but a final revocation check (CRL or OCSP) often requires internet access. If internet access is restricted or there are issues with local certificate configurations, this check may fail.
+
+**Relevant Links**:
+- **AllTalk Installer Line**: [Installer Command](https://github.com/erew123/alltalk_tts/blob/alltalkbeta/atsetup.bat#L519)
+- **Manual DeepSpeed Download**: [Download Here](https://github.com/erew123/alltalk_tts/releases/tag/DeepSpeed-14.0)
 
 </details>
+
+#### 🟨 Pip Dependency Resolver Warning: Coqui-TTS and Transformers Version Conflict
+
+<details>
+<summary>Explanation and Resolution</summary>
+
+During the installation of requirements, you may encounter the following warning:
+
+```
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+coqui-tts 0.24.1 requires transformers<4.41.0,>=4.33.0, but you have transformers 4.43.3 which is incompatible.
+```
+
+### Explanation:
+
+This warning is related to a version conflict between Coqui-TTS and the Transformers library. It's connected to the "TypeError in Transformers Library with Coqui XTTS TTS Engine" issue discussed earlier.
+
+Key points to understand:
+
+1. Coqui-TTS and the XTTS engine currently require Transformers version 4.40.2 for generating streaming audio.
+2. Other TTS engines (like Parler-TTS) may attempt to install a later version of Transformers.
+3. This conflict primarily affects streaming audio generation with the Coqui XTTS engine.
+4. Non-streaming audio generation is not affected by this issue.
+
+### Impact:
+
+- Streaming audio with XTTS: Affected (requires Transformers 4.40.2)
+- Non-streaming audio with XTTS: Not affected (works with any Transformers version)
+- Other uses (e.g., Kobold): May be affected if using XTTS with streaming audio
+
+### Resolution:
+
+To resolve this issue and enable streaming audio with XTTS:
+
+1. Downgrade Transformers to version 4.40.2:
+   ```
+   pip install transformers==4.40.2
+   ```
+
+2. Be aware that this may generate a dependency warning for Parler-TTS, but it should still function correctly.
+
+### Important Notes:
+
+- This is a temporary solution until the Coqui-TTS engine is updated to support newer versions of Transformers for streaming audio.
+- AllTalk is not responsible for the maintenance or upkeep of the Coqui-TTS engine.
+- You can re-run the setup process and reapply requirements in the future if you need to change this configuration.
+
+### Future Updates:
+
+The Coqui-TTS team is working on updating their engine to support newer versions of Transformers. Once this update is released, it should resolve the conflict without requiring a specific version downgrade.
+
+### Recommendation:
+
+If you primarily use XTTS for streaming audio, it's recommended to downgrade Transformers to 4.40.2. If you don't use XTTS streaming or can work without it temporarily, you may keep the latest version of Transformers installed.
+
+</details>
+
+#### 🟨 LibMambaUnsatisfiableError: Encountered problems while solving: package xxxxxxx is excluded by strict repo priority
+
+<details>  
+<summary>Explanation and Fix</summary>
+
+This error occurs due to **strict channel priority** in Conda, which prevents packages from lower-priority channels (like `conda-forge`) from being installed, even if explicitly requested. It typically happens when Conda is configured to prefer packages from higher-priority channels (e.g., `defaults`) over others, causing certain packages to be excluded.
+
+### To fix this:
+1. **Ensure you're using the correct Conda environment**:
+   - **On Windows**: Run your environment setup script or locate `conda.exe` in your system.  
+     You can often find it in the **Miniconda** or **Anaconda** installation directory:
+     ```bash
+     C:\Users\<YourUsername>\Miniconda3\Scripts\conda.exe
+     ```
+     or
+     ```bash
+     C:\ProgramData\Anaconda3\Scripts\conda.exe
+     ```
+   - **On Linux/Mac**: Locate `conda` by running:
+     ```bash
+     which conda
+     ```
+
+2. **Check if there is a system-wide Conda installation**:
+   There may be a **global Conda installation** on your system, separate from the environment currently being set up. To confirm, search for other installations of Conda:
+   - On Windows: Look in `C:\Program Files` or `C:\ProgramData` directories for global installations.
+   - On Linux/Mac: Check common global installation paths like `/opt/anaconda3/` or `/usr/local/miniconda3/`.
+
+3. **Change the channel priority to flexible**:
+   Run the following command to allow Conda to consider packages from lower-priority channels like `conda-forge`:
+   ```bash
+   conda config --set channel_priority flexible
+
+
+4. **Install the required package:** After changing the priority, you can now install the package without encountering the error:
+    ```
+    conda install -y conda-forge::ffmpeg
+    ```
+
+By setting channel priority to flexible, Conda can use packages from any listed channel as long as they fulfill the dependencies, rather than strictly preferring packages from high-priority channels.
+
+Conda's documentation on channels can be found here https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-channels.html
+
+</details>
+
+#### 🟨 error: command 'gcc' failed: No such file or directory
+
+<details>
+<summary>Explanation and Fix</summary>
+
+This error occurs on Linux systems when trying to install Python packages that require compilation of C extensions. It happens because the GNU Compiler Collection (GCC) is not installed on the system.
+
+Python often relies on C extensions for performance-critical parts of packages. When installing such packages, Python uses the system's C compiler (typically gcc) to build these extensions. If gcc is not available, the installation fails.
+
+To fix this:
+
+1. Install the necessary compilers using the following command:
+   ```
+   sudo apt install gcc g++
+   ```
+
+2. After installation, retry the Python package installation.
+
+Note: You may need to install additional development libraries depending on the package you're trying to install. For example, Python development files might be required:
+```
+sudo apt install python3-dev
+```
+
+After installing gcc and any necessary development libraries, remember to rerun your package installation command.
+
+</details>
+
+---
+
+## AllTalk Start-up Issues
 
 #### 🟦 Dealing with a TTS engine not loading e.g. model file is missing etc.
 
@@ -178,51 +244,6 @@ If you're still experiencing issues, ensure you're using the correct version of 
 
 </details>
 
-
-#### 🟦 LibMambaUnsatisfiableError: Encountered problems while solving: package xxxxxxx is excluded by strict repo priority
-
-<details>  
-<summary>Explanation and Fix</summary>
-
-This error occurs due to **strict channel priority** in Conda, which prevents packages from lower-priority channels (like `conda-forge`) from being installed, even if explicitly requested. It typically happens when Conda is configured to prefer packages from higher-priority channels (e.g., `defaults`) over others, causing certain packages to be excluded.
-
-### To fix this:
-1. **Ensure you're using the correct Conda environment**:
-   - **On Windows**: Run your environment setup script or locate `conda.exe` in your system.  
-     You can often find it in the **Miniconda** or **Anaconda** installation directory:
-     ```bash
-     C:\Users\<YourUsername>\Miniconda3\Scripts\conda.exe
-     ```
-     or
-     ```bash
-     C:\ProgramData\Anaconda3\Scripts\conda.exe
-     ```
-   - **On Linux/Mac**: Locate `conda` by running:
-     ```bash
-     which conda
-     ```
-
-2. **Check if there is a system-wide Conda installation**:
-   There may be a **global Conda installation** on your system, separate from the environment currently being set up. To confirm, search for other installations of Conda:
-   - On Windows: Look in `C:\Program Files` or `C:\ProgramData` directories for global installations.
-   - On Linux/Mac: Check common global installation paths like `/opt/anaconda3/` or `/usr/local/miniconda3/`.
-
-3. **Change the channel priority to flexible**:
-   Run the following command to allow Conda to consider packages from lower-priority channels like `conda-forge`:
-   ```bash
-   conda config --set channel_priority flexible
-
-
-4. **Install the required package:** After changing the priority, you can now install the package without encountering the error:
-    ```
-    conda install -y conda-forge::ffmpeg
-    ```
-
-By setting channel priority to flexible, Conda can use packages from any listed channel as long as they fulfill the dependencies, rather than strictly preferring packages from high-priority channels.
-
-Conda's documentation on channels can be found here https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-channels.html
-
-</details>
 
 #### 🟦 ModuleNotFoundError: No module named 'ffmpeg.asyncio'
 
@@ -522,32 +543,6 @@ If the problem continues, you may need to investigate which specific DLL is fail
 
 </details>
 
-#### 🟦 error: command 'gcc' failed: No such file or directory
-
-<details>
-<summary>Explanation and Fix</summary>
-
-This error occurs on Linux systems when trying to install Python packages that require compilation of C extensions. It happens because the GNU Compiler Collection (GCC) is not installed on the system.
-
-Python often relies on C extensions for performance-critical parts of packages. When installing such packages, Python uses the system's C compiler (typically gcc) to build these extensions. If gcc is not available, the installation fails.
-
-To fix this:
-
-1. Install the necessary compilers using the following command:
-   ```
-   sudo apt install gcc g++
-   ```
-
-2. After installation, retry the Python package installation.
-
-Note: You may need to install additional development libraries depending on the package you're trying to install. For example, Python development files might be required:
-```
-sudo apt install python3-dev
-```
-
-After installing gcc and any necessary development libraries, remember to rerun your package installation command.
-
-</details>
 
 #### 🟦 RuntimeError: PyTorch version mismatch with DeepSpeed
 
@@ -578,48 +573,6 @@ For detailed instructions on installing the correct versions and resolving this 
 - For Windows: [Windows - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Windows-%E2%80%90-Requirements-&-DeepSpeed)
 
 These guides provide step-by-step instructions for setting up the correct environment and resolving version conflicts.
-
-</details>
-
-#### 🟦 Warning: The text length exceeds the character limit of XXX for language 'XX'
-
-<details>
-<summary>Explanation and Potential Solutions</summary>
-
-This warning appears when using Coqui TTS models and indicates that the input text exceeds the character limit for the specified language. The warning typically looks like this:
-
-```
-Warning: The text length exceeds the character limit of XXX for language 'XX', this might cause truncated audio.
-```
-
-### Explanation:
-- Coqui TTS models have predefined character limits for each supported language.
-- These limits are set in the tokenizer and are based on the model's training data.
-- Exceeding this limit may result in degraded audio quality or truncation of the generated speech.
-
-### Important Notes:
-1. This is a warning, not an error. The system will still attempt to process the text, but the results may not be optimal.
-2. The actual impact on audio quality can vary depending on the specific model and the extent to which the limit is exceeded.
-
-### Potential Solutions:
-1. **Reduce Input Text**: The most straightforward solution is to shorten your input text to fall within the character limit for the chosen language.
-
-2. **Split Text**: For longer passages, consider splitting the text into smaller segments that fall within the limit and process them separately.
-
-3. **Adjust Tokenizer Limits**: While it's possible to modify the character limits in the tokenizer, this won't actually improve the model's performance or remove the underlying limitation. It will only suppress the warning.
-
-   To adjust the limit (not recommended):
-   ```python
-   tokenizer = TTSTokenizer.from_pretrained(model_name)
-   tokenizer.max_input_tokens = new_limit  # e.g., 1000
-   tokenizer.save_pretrained(output_dir)
-   ```
-
-   Note: This modification only affects the warning threshold, not the model's actual capabilities.
-
-For more detailed discussions on this topic, you can refer to:
-- [Coqui-AI TTS Discussion on Character Limits](https://github.com/coqui-ai/TTS/discussions/3320)
-- [GitHub Issue Comment on Tokenizer Limits](https://github.com/coqui-ai/TTS/issues/1680#issuecomment-1812220966)
 
 </details>
 
@@ -796,110 +749,6 @@ This error indicates that port 7851 is already in use by another process. In net
 
 </details>
 
-#### 🟦 Pip Dependency Resolver Warning: Coqui-TTS and Transformers Version Conflict
-
-<details>
-<summary>Explanation and Resolution</summary>
-
-During the installation of requirements, you may encounter the following warning:
-
-```
-ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
-coqui-tts 0.24.1 requires transformers<4.41.0,>=4.33.0, but you have transformers 4.43.3 which is incompatible.
-```
-
-### Explanation:
-
-This warning is related to a version conflict between Coqui-TTS and the Transformers library. It's connected to the "TypeError in Transformers Library with Coqui XTTS TTS Engine" issue discussed earlier.
-
-Key points to understand:
-
-1. Coqui-TTS and the XTTS engine currently require Transformers version 4.40.2 for generating streaming audio.
-2. Other TTS engines (like Parler-TTS) may attempt to install a later version of Transformers.
-3. This conflict primarily affects streaming audio generation with the Coqui XTTS engine.
-4. Non-streaming audio generation is not affected by this issue.
-
-### Impact:
-
-- Streaming audio with XTTS: Affected (requires Transformers 4.40.2)
-- Non-streaming audio with XTTS: Not affected (works with any Transformers version)
-- Other uses (e.g., Kobold): May be affected if using XTTS with streaming audio
-
-### Resolution:
-
-To resolve this issue and enable streaming audio with XTTS:
-
-1. Downgrade Transformers to version 4.40.2:
-   ```
-   pip install transformers==4.40.2
-   ```
-
-2. Be aware that this may generate a dependency warning for Parler-TTS, but it should still function correctly.
-
-### Important Notes:
-
-- This is a temporary solution until the Coqui-TTS engine is updated to support newer versions of Transformers for streaming audio.
-- AllTalk is not responsible for the maintenance or upkeep of the Coqui-TTS engine.
-- You can re-run the setup process and reapply requirements in the future if you need to change this configuration.
-
-### Future Updates:
-
-The Coqui-TTS team is working on updating their engine to support newer versions of Transformers. Once this update is released, it should resolve the conflict without requiring a specific version downgrade.
-
-### Recommendation:
-
-If you primarily use XTTS for streaming audio, it's recommended to downgrade Transformers to 4.40.2. If you don't use XTTS streaming or can work without it temporarily, you may keep the latest version of Transformers installed.
-
-</details>
-
-
-#### 🟦 SillyTavern Error: HTTP 404: Failed to fetch audio data
-
-<details>
-<summary>Explanation and Resolution</summary>
-
-When using SillyTavern with AllTalk, you may encounter the following error:
-
-```
-HTTP 404: Failed to fetch audio data
-```
-
-### Explanation:
-
-This error typically occurs due to a version mismatch between the AllTalk extension in SillyTavern and the version of AllTalk you're running.
-
-Key points to understand:
-
-1. SillyTavern currently comes bundled with the AllTalk version 1 extension by default.
-2. If you're running AllTalk version 2, the bundled extension will be incompatible, leading to this error.
-3. The extension needs to be manually updated to match your AllTalk version.
-
-### Resolution:
-
-To resolve this issue, you need to update the AllTalk extension in SillyTavern to match your AllTalk version. Here's what to do:
-
-1. Determine which version of AllTalk you're running (likely version 2 if you're seeing this error).
-2. Follow the instructions provided in the AllTalk wiki to update the SillyTavern extension.
-
-Detailed instructions for updating the extension can be found here:
-[SillyTavern Extension Update Instructions](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
-
-### Important Notes:
-
-- Always ensure that your SillyTavern AllTalk extension version matches the version of AllTalk you're running.
-- Keep an eye on both AllTalk and SillyTavern updates, as you may need to manually update the extension after upgrading either component.
-
-### Future Updates:
-
-In the future, the extension will be updated in SillyTavern. Until then, manual updates are necessary to ensure compatibility.
-
-### Recommendation:
-
-Before reporting issues with AllTalk integration in SillyTavern, always verify that you have the correct extension version installed. If you're unsure, refer to the AllTalk documentation or the SillyTavern Extension wiki page linked above.
-
-</details>
-
-
 #### 🟦 UserWarning: Torch was not compiled with flash attention
 
 <details>
@@ -1036,65 +885,231 @@ To resolve this issue:
    ```
 </details>
 
-#### 🟦 `curl` Certificate Validation Error: `CRYPT_E_NO_REVOCATION_CHECK`
+---
+
+## 3rd Party Apps Issues
+
+#### 🟧 SillyTavern Error: HTTP 404: Failed to fetch audio data
+
+<details>
+<summary>Explanation and Resolution</summary>
+
+When using SillyTavern with AllTalk, you may encounter the following error:
+
+```
+HTTP 404: Failed to fetch audio data
+```
+
+### Explanation:
+
+This error typically occurs due to a version mismatch between the AllTalk extension in SillyTavern and the version of AllTalk you're running.
+
+Key points to understand:
+
+1. SillyTavern currently comes bundled with the AllTalk version 1 extension by default.
+2. If you're running AllTalk version 2, the bundled extension will be incompatible, leading to this error.
+3. The extension needs to be manually updated to match your AllTalk version.
+
+### Resolution:
+
+To resolve this issue, you need to update the AllTalk extension in SillyTavern to match your AllTalk version. Here's what to do:
+
+1. Determine which version of AllTalk you're running (likely version 2 if you're seeing this error).
+2. Follow the instructions provided in the AllTalk wiki to update the SillyTavern extension.
+
+Detailed instructions for updating the extension can be found here:
+[SillyTavern Extension Update Instructions](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
+
+### Important Notes:
+
+- Always ensure that your SillyTavern AllTalk extension version matches the version of AllTalk you're running.
+- Keep an eye on both AllTalk and SillyTavern updates, as you may need to manually update the extension after upgrading either component.
+
+### Future Updates:
+
+In the future, the extension will be updated in SillyTavern. Until then, manual updates are necessary to ensure compatibility.
+
+### Recommendation:
+
+Before reporting issues with AllTalk integration in SillyTavern, always verify that you have the correct extension version installed. If you're unsure, refer to the AllTalk documentation or the SillyTavern Extension wiki page linked above.
+
+</details>
+
+---
+
+## TTS Generation Issues
+
+#### 🟩 XTTS/Coqui TTS - Streaming - ERROR:Exception in ASGI application
 
 <details>
 <summary>Explanation and Fix</summary>
 
-This error occurs when `curl` cannot validate an SSL/TLS certificate, often due to issues with your machine’s root certificates, internet connection, or network restrictions preventing contact with a Certificate Authority (CA). This issue is unrelated to AllTalk or its installer—it’s specific to `curl`'s handling of certificates when downloading files from GitHub. This error is **out of scope** for support on here, so the below is only a general guide on the issue.
+You can get an error message similar to the one shown below when you are using the Coqui TTS engine, with XTTS and you are trying to stream audio. This will therefore affect Kobold as it currently only uses streaming. It will affect any other application where you are using streaming with XTTS.
 
-### Example Error:
-```bash
-curl: (35) schannel: next InitializeSecurityContext failed: CRYPT_E_NO_REVOCATION_CHECK
+This issue is caused by the fact that the Coqui TTS engine (at time of writing) requires transformers version 4.42.4 to support streaming. Other TTS engines or software like Text-generation-webui **may** install a different version of transformers. Parler for example, installs version 4.43.X and you are given the option when installing AllTalk to downgrade transformers. The fix is listed down below the example error message.
+
+```
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 257, in __call__
+    await wrap(partial(self.listen_for_disconnect, receive))
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 253, in wrap
+    await func()
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 230, in listen_for_disconnect
+    message = await receive()
+              ^^^^^^^^^^^^^^^
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 534, in receive
+    await self.message_event.wait()
+  File "C:\AI\text-generation-webui\installer_files\env\Lib\asyncio\locks.py", line 213, in wait
+    await fut
+asyncio.exceptions.CancelledError: Cancelled by cancel scope 2564324bb90
+
+During handling of the above exception, another exception occurred:
+
+  + Exception Group Traceback (most recent call last):
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 406, in run_asgi
+  |     result = await app(  # type: ignore[func-returns-value]
+  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+  |     return await self.app(scope, receive, send)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+  |     await super().__call__(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\applications.py", line 113, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\errors.py", line 187, in __call__
+  |     raise exc
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\errors.py", line 165, in __call__
+  |     await self.app(scope, receive, _send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
+  |     await self.app(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\middleware\exceptions.py", line 62, in __call__
+  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 715, in __call__
+  |     await self.middleware_stack(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 735, in app
+  |     await route.handle(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 288, in handle
+  |     await self.app(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 76, in app
+  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 62, in wrapped_app
+  |     raise exc
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\_exception_handler.py", line 51, in wrapped_app
+  |     await app(scope, receive, sender)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\routing.py", line 74, in app
+  |     await response(scope, receive, send)
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 250, in __call__
+  |     async with anyio.create_task_group() as task_group:
+  |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\anyio\_backends\_asyncio.py", line 763, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 253, in wrap
+    |     await func()
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\starlette\responses.py", line 242, in stream_response
+    |     async for chunk in self.body_iterator:
+    |   File "C:\AI\text-generation-webui\extensions\alltalk_tts\tts_server.py", line 708, in stream_response
+    |     async for chunk in response:
+    |   File "C:\AI\text-generation-webui\extensions\alltalk_tts\system\tts_engines\xtts\model_engine.py", line 556, in generate_tts
+    |     for i, chunk in enumerate(output):
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\torch\utils\_contextlib.py", line 36, in generator_context
+    |     response = gen.send(None)
+    |                ^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\TTS\tts\models\xtts.py", line 658, in inference_stream
+    |     gpt_generator = self.gpt.get_generator(
+    |                     ^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\TTS\tts\layers\xtts\gpt.py", line 602, in get_generator
+    |     return self.gpt_inference.generate_stream(
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+    |     return func(*args, **kwargs)
+    |            ^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\TTS\tts\layers\xtts\stream_generator.py", line 179, in generate
+    |     model_kwargs["attention_mask"] = self._prepare_attention_mask_for_generation(
+    |                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\AI\text-generation-webui\installer_files\env\Lib\site-packages\transformers\generation\utils.py", line 498, in _prepare_attention_mask_for_generation
+    |     torch.isin(elements=inputs, test_elements=pad_token_id).any()
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | TypeError: isin() received an invalid combination of arguments - got (elements=Tensor, test_elements=int, ), but expected one of:
+    |  * (Tensor elements, Tensor test_elements, *, bool assume_unique = False, bool invert = False, Tensor out = None)
+    |  * (Number element, Tensor test_elements, *, bool assume_unique = False, bool invert = False, Tensor out = None)
+    |  * (Tensor elements, Number test_element, *, bool assume_unique = False, bool invert = False, Tensor out = None)
+    |
+    +------------------------------------
+```
+
+To fix this:
+1. Ensure you're using the correct Python environment:
+   - On Windows: Run `start_environment.bat`
+   - On Linux: Run `./start_environment.sh`
+
+Obviously if you are running within Text-generation-webui's Python environment (not installing AllTalk as a Standalone install) you would use Text-generation-webui's files to start its Python environment e.g. cmd_windows.bat. If you don't feel you quite understand Python environments, please go read [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified) which should help explain things.
+
+2. Install transformers version 4.42.4:
+   ```
+   pip install transformers==4.42.4
+   ```
+
+When this installs, you will see a message showing the version of transformers it is replacing, `Successfully uninstalled transformers-X.XX.X`, so you may want to make a note of that in case you want to revert back at a later stage. The message would look something like:
+
+    ```
+    Installing collected packages: transformers
+      Attempting uninstall: transformers
+        Found existing installation: transformers 4.43.3
+        Uninstalling transformers-4.43.3:
+          Successfully uninstalled transformers-4.43.3
+    ```
+
+You WILL get a message about PIP not being able to confirm all version are correct and it may say there COULD be issues with other packages (the PIP dependency resolver will report this, typically in RED text). This should get you back to working with XTTS, though it may cause issues with Parler TTS as Parler's dev's have not tested Parler with an earlier version of transformers (though it appears to be working absolutely fine). I cannot speak as to any other software it may impact e.g. it **may** impact Text-generation-webui's model loaders (possibly). You can always upgrade transformers with the above method and changing the version installed. 
+
+If for any reason you have an issue where AllTalk is failing to load because it cant find the model file or something like that, you can always reset the model it is trying to load, to something like Piper, which should at least allow AllTalk to load in. Instructions to do this are below on `Dealing with a TTS engine not loading e.g. model file is missing etc.`.
+
+</details>
+
+#### 🟩 Warning: The text length exceeds the character limit of XXX for language 'XX'
+
+<details>
+<summary>Explanation and Potential Solutions</summary>
+
+This warning appears when using Coqui TTS models and indicates that the input text exceeds the character limit for the specified language. The warning typically looks like this:
+
+```
+Warning: The text length exceeds the character limit of XXX for language 'XX', this might cause truncated audio.
 ```
 
 ### Explanation:
-The error `CRYPT_E_NO_REVOCATION_CHECK` typically means:
-1. **System Clock Issues**: An incorrect time or timezone on your machine can prevent certificate validation.
-2. **Outdated Root Certificates**: Your machine’s root certificates may need updating.
-3. **Network or Firewall Restrictions**: If the system cannot contact the Certificate Authority (CA) to confirm the certificate’s validity, the check may fail.
-4. **Internet Connection Problems**: Temporary internet issues or restricted network settings can also prevent successful communication with the CA.
+- Coqui TTS models have predefined character limits for each supported language.
+- These limits are set in the tokenizer and are based on the model's training data.
+- Exceeding this limit may result in degraded audio quality or truncation of the generated speech.
 
-### Troubleshooting Steps
-1. **Ensure Correct System Time and Date**  
-   Make sure your system time, date, and timezone are accurate. Certificates depend on correct timestamps to verify their validity.
+### Important Notes:
+1. This is a warning, not an error. The system will still attempt to process the text, but the results may not be optimal.
+2. The actual impact on audio quality can vary depending on the specific model and the extent to which the limit is exceeded.
 
-2. **Check Internet Connection and Firewall Settings**  
-   - **Internet Connection**: Ensure you’re connected to the internet and that the connection is stable.
-   - **Firewall or Network Restrictions**: Sometimes firewalls or security software may block the certificate validation process. If possible, temporarily disable or adjust firewall settings to see if it resolves the issue.
+### Potential Solutions:
+1. **Reduce Input Text**: The most straightforward solution is to shorten your input text to fall within the character limit for the chosen language.
 
-3. **Update Your System**  
-   An outdated system can sometimes have missing certificates or certificate management tools. Run a system update:
-   - **Windows**: Use Windows Update to get the latest updates.
-   - **Linux/macOS**: Run your package manager’s update commands.
+2. **Split Text**: For longer passages, consider splitting the text into smaller segments that fall within the limit and process them separately.
 
-4. **Reinstall or Update `curl`**  
-   Sometimes newer versions of `curl` handle certificates differently. Consider updating to the latest version from [curl's website](https://curl.se/windows/).
+3. **Adjust Tokenizer Limits**: While it's possible to modify the character limits in the tokenizer, this won't actually improve the model's performance or remove the underlying limitation. It will only suppress the warning.
 
-5. **Update Root Certificates**  
-   ⚠️ **Proceed with caution**: Updating certificates can involve advanced system changes.  
-   - **On Windows**: Run `certutil -generateSSTFromWU roots.sst` in PowerShell or Command Prompt to update root certificates.
-   - **On Linux/macOS**:
-     ```bash
-     sudo apt update && sudo apt install --reinstall ca-certificates   # Debian/Ubuntu
-     sudo update-ca-certificates                                       # Update cert store
-     ```
+   To adjust the limit (not recommended):
+   ```python
+   tokenizer = TTSTokenizer.from_pretrained(model_name)
+   tokenizer.max_input_tokens = new_limit  # e.g., 1000
+   tokenizer.save_pretrained(output_dir)
+   ```
 
-### Additional Context on Certificate Validation
-Certificate validation checks occur locally on your machine, but they may also involve communication with a Certificate Authority (CA). Here’s a simplified explanation:
+   Note: This modification only affects the warning threshold, not the model's actual capabilities.
 
-1. **Local Certificate Verification**: Your machine first checks its local certificates to confirm the chain of trust.
-2. **Certificate Authority (CA) Communication**: If network access is available, the system may connect to the CA to confirm that the certificate hasn’t been revoked. This can happen through:
-   - **CRL (Certificate Revocation List)**: A list of revoked certificates provided by the CA.
-   - **OCSP (Online Certificate Status Protocol)**: A real-time check with the CA to verify the certificate’s status.
-
-If your internet connection is unstable, if network access is restricted by a firewall, or if your machine’s certificates are outdated, this process may fail, resulting in errors like `CRYPT_E_NO_REVOCATION_CHECK`.
-
-**Summary**  
-Most validation happens locally, but a final revocation check (CRL or OCSP) often requires internet access. If internet access is restricted or there are issues with local certificate configurations, this check may fail.
-
-**Relevant Links**:
-- **AllTalk Installer Line**: [Installer Command](https://github.com/erew123/alltalk_tts/blob/alltalkbeta/atsetup.bat#L519)
-- **Manual DeepSpeed Download**: [Download Here](https://github.com/erew123/alltalk_tts/releases/tag/DeepSpeed-14.0)
+For more detailed discussions on this topic, you can refer to:
+- [Coqui-AI TTS Discussion on Character Limits](https://github.com/coqui-ai/TTS/discussions/3320)
+- [GitHub Issue Comment on Tokenizer Limits](https://github.com/coqui-ai/TTS/issues/1680#issuecomment-1812220966)
 
 </details>
