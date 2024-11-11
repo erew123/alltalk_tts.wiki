@@ -15,6 +15,10 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
   - [Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
   - [Python C & SDK Requirements](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Python-C-&-SDK-Requirements)
 
+## 📖 Quick Start User Guide
+
+- [AllTalk V2 QuickStart Guide](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-QuickStart-Guide)
+
 ## 📖 Features
 - [Low VRAM Option](https://github.com/erew123/alltalk_tts/wiki/Low-VRAM-Option)
 - [Multi Engine Manager](https://github.com/erew123/alltalk_tts/wiki/Multi-Engine-Manager) (Simultaneous TTS requests & Queue system)
