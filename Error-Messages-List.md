@@ -204,6 +204,69 @@ After installing gcc and any necessary development libraries, remember to rerun 
 
 ---
 
+## General Issues
+
+#### 🟪 `torch.cuda.OutOfMemoryError`: CUDA out of memory error. Tried to allocate XXX MiB. GPU 0 has a total capacity of XXX GiB of which 0 bytes is free.
+
+<details>
+<summary>Explanation and Troubleshooting Steps</summary>
+
+This error occurs when your GPU’s VRAM (Video RAM) is fully allocated, and PyTorch is unable to reserve the additional memory required for a task. This may happen with demanding tasks, such as TTS generation or model fine-tuning, which can quickly exhaust VRAM, especially on GPUs with lower memory capacity (e.g., 6GB or less).
+
+### Example Error:
+```plaintext
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free.
+```
+
+### Explanation:
+The `CUDA out of memory` error signifies that:
+1. The GPU is at its VRAM capacity, preventing the allocation of additional memory for the current process.
+2. The specific memory requested and the GPU’s total VRAM may vary, but the error indicates an inability to free up sufficient VRAM for the next operation.
+
+### Troubleshooting Steps
+
+#### 1. Free Up VRAM Before Running the Application
+   - Restart the application or your computer to clear any unused GPU memory.
+   - Close other GPU-intensive programs that may be using VRAM, such as games, graphics software, or other AI applications.
+
+#### 2. Adjust Batch Size or Model Parameters
+   - If applicable, reduce the batch size or modify parameters that may increase VRAM usage.
+   - When finetuning you can adjust a few settings to potentially improve the situation, [Finetuning Memory Management Link](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version)#3-technical-deep-dives)
+
+#### 3. **For Windows Users with NVIDIA GPUs**: Enable or Disable Shared Memory Fallback (Optional)
+   In NVIDIA drivers version 536.40 and above, a “shared memory fallback” feature allows applications to use system RAM if the GPU runs out of VRAM, which can prevent crashes but may reduce performance. Disabling this setting may help maintain performance stability but could cause the application to crash if VRAM maxes out. **Enabling** it will allow your Windows system to use System Ram as GPU VRAM, but will slow things down and can still result in out of memory issues.
+
+   **Steps to Disable Shared Memory Fallback**:
+   1. Open **Task Manager** and locate the path of the `python.exe` process running your application. (For example: `"C:\path\to\python.exe"`)
+   2. Open the **NVIDIA Control Panel** (right-click on the desktop and select “NVIDIA Control Panel”).
+   3. Go to **Manage 3D Settings** and navigate to the **Program Settings** tab.
+   4. Click **Add** to select a program, then browse and select the `python.exe` file noted in Step 1.
+   5. Under **CUDA - Sysmem Fallback Policy**, set the value to **Prefer No Sysmem Fallback**.
+   6. Click **Apply** to save the changes, and then restart the application.
+   
+   **Re-enabling Shared Memory Fallback**:
+   - Return to the **NVIDIA Control Panel** > **Manage 3D Settings** > **Program Settings** tab.
+   - Select the relevant `python.exe` file and set **CUDA - Sysmem Fallback Policy** to **Driver Default**.
+   - Click **Apply**, and restart your application.
+
+   **Note**: This feature is available only on Windows. Linux currently does not support shared memory fallback.
+
+#### 4. **Linux Systems**: Check System RAM and GPU VRAM Limitations
+   - Linux does not support shared memory fallback for VRAM, so VRAM constraints are stricter. Ensure your system has sufficient VRAM and system RAM to meet your application’s requirements. Consider upgrading your GPU if you regularly encounter this limitation.
+
+#### 5. Consider Reducing Model Complexity
+   - If feasible, use a smaller model or reduce the complexity of the task to require less memory.
+   - Certain applications or model versions may require significantly less VRAM and could provide a solution without compromising too much performance.
+
+### Summary
+Running out of VRAM is a common limitation, especially for demanding AI tasks. On Windows, shared memory fallback may alleviate the issue by offloading to system RAM, although this can impact performance. Disabling this fallback can stabilize performance, but it may lead to crashes if VRAM is exceeded. Linux users will need to rely on VRAM optimization techniques since shared memory fallback is not supported.
+
+For more information, see NVIDIA’s official documentation: [NVIDIA System Memory Fallback Guide](https://nvidia.custhelp.com/app/answers/detail/a_id/5490/~/system-memory-fallback-for-stable-diffusion)
+
+</details>
+
+---
+
 ## AllTalk Start-up Issues
 
 #### 🟦 Dealing with a TTS engine not loading e.g. model file is missing etc.
