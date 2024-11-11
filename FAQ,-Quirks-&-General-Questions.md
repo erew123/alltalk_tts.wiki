@@ -59,6 +59,18 @@ A: You can change the TTS Engine in the Gradio interface:
 
 **Note**: There is also a "Generate Help" tab that provides detailed explanations for this portion of the interface.
 
+**Q: What are the basic differences between the TTS Engines?**
+
+| Engine | Type | Voice Cloning | Resource Usage | Generation Speed | Key Features |
+|--------|------|---------------|----------------|------------------|--------------|
+| Coqui XTTS | Neural TTS (VITS-based) | Yes | High | Medium-Fast | - Zero-shot voice cloning with just 3s audio<br>- Supports 17 languages<br>- Streaming capable (<200ms latency)<br>- Cross-language voice cloning |
+| Piper | Neural TTS (VITS-based) | No* | Low | Fast | - Optimized for Raspberry Pi<br>- ONNX runtime for efficiency<br>- Wide language support (30+ languages)<br>- Local/offline use<br>- Streaming capable |
+| Parler | Neural TTS | No | Medium | Medium | - Natural language controlled voice style<br>- 34 built-in voices<br>- High quality audiobook-style speech<br>- Strong prosody control via punctuation |
+| VITS | Neural TTS | No* | Medium-High | Fast | - End-to-end architecture<br>- Multi-speaker capabilities (with training)<br>- Can use external speaker embeddings<br>- HiFiGAN vocoder based |
+| F5-TTS | Neural TTS (Flow Matching) | Yes | Medium | Medium-Fast | - Flow matching technique<br>- Multi-style/Multi-speaker<br>- Chunk inference support<br>- Voice chat capabilities |
+
+**Note**: VITS &  Piper can support multiple speakers but requires full training/fine-tuning rather than zero-shot voice cloning. Please see the developers websites for details on doing this.
+
 ## Language Support
 
 **Q: Can AllTalk TTS support Hindi?**
