@@ -36,7 +36,7 @@ Depending on your Linux distribution, you'll need to install some packages for A
 </details>
 
 **Important**: Avoid using dashes or spaces in your folder path (e.g., avoid `my folder-is-this/alltalk_tts-main`) as this causes issues with Python.<br>
-**Important**: Installation will need about **24GB** of free disk space **while running the setup routine**. This will reduce to 10GB at the end of installation.
+**Important**: Installation will need about **24GB** of free disk space **while running the setup routine**. This will reduce to **10GB** at the end of installation.
 
 ## Quick Setup - Standalone installations
 
