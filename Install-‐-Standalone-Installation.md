@@ -67,6 +67,7 @@ Depending on your Linux distribution, you'll need to install some packages for A
 5. Follow the on-screen prompts:
    - Select Standalone Installation and then Option 1.
    - Follow any additional instructions to install required files.
+   - Known installation Errors & fixes are in the [Error-Messages-List Wiki](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
 <br><br>
 </details>
 
@@ -97,6 +98,7 @@ Depending on your Linux distribution, you'll need to install some packages for A
 5. Follow the on-screen prompts:
    - Select Standalone Installation and then Option 1.
    - Follow any additional instructions to install required files.
+   - Known installation Errors & fixes are in the [Error-Messages-List Wiki](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
 <br><br>
 </details>
 
