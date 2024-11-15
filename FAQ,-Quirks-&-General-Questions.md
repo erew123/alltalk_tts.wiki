@@ -59,7 +59,7 @@ This will create a fresh Python environment and new startup scripts tailored to 
 | [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | ***   |
 | [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | ****  |
 
-### Notes
+#### Notes
 * **F5-TTS**: Supports only Chinese and English.
 * **Parler-TTS**: Likely English only.
 * **Piper** and **Coqui VITS**: Language support depends on the model file loaded.
