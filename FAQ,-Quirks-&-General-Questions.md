@@ -49,6 +49,16 @@ This will create a fresh Python environment and new startup scripts tailored to 
 
 ## TTS Engines and Models
 
+**Q: What are the base features of each TTS engine?**
+
+| Model                                     | DeepSpeed | Pitch | Generation Speed | Repetition Penalty | Multi Languages | Streaming | Low VRAM | Temperature | Multi Model Engine | Notes                                                                                           |
+|-------------------------------------------|-----------|-------|------------------|---------------------|------------------|-----------|-----------|-------------|--------------------|-------------------------------------------------------------------------------------------------|
+| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes              | No                  | Yes             | No        | Yes       | No          | Yes                | Supports only Chinese and English                                                               |
+| [Parler-TTS](https://github.com/huggingface/parler-tts) | No        | No    | No               | No                  | No              | No        | Yes       | No          | Yes                | Likely English only                                                                             |
+| [Piper](https://github.com/rhasspy/piper) | No        | No    | Yes              | No                  | No              | No        | No        | No          | Yes                | Language support depends on model file loaded                                                   |
+| [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No               | No                  | No              | No        | Yes       | No          | Yes                | Language support depends on model file loaded                                                   |
+| [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes              | Yes                 | Yes             | Yes       | Yes       | Yes         | Yes                | Multi-language and voice cloning capability                                                     |
+
 **Q: How do I change/set the TTS Engine to XTTS, Piper, VITS, etc.?**
 
 A: You can change the TTS Engine in the Gradio interface:
