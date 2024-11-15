@@ -35,8 +35,7 @@
 1. **Prepare Environment**:
    - Install and launch AllTalk.
    - Download at least 1x XTTS model from Gradio page `TTS Engine Settings` > `XTTS TTS` > `Model/Voices Download`.
-   - Ensure CUDA toolkit is correctly installed (requirements should be installed by the atsetup setup process).
-   - Close any GPU-intensive applications.
+   - Close any GPU-intensive applications, including anything that may have lots of images open (if you have 10GB or less VRAM).
 
 2. **Prepare Audio**:
    - Place audio files in `/finetune/put-voice-samples-in-here/`.
