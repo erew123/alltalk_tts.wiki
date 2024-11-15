@@ -51,13 +51,19 @@ This will create a fresh Python environment and new startup scripts tailored to 
 
 **Q: What are the base features of each TTS engine?**
 
-| Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Notes                                                                                           |
-|-------------------------------------------|-----------|-------|------------------|---------------------|------------------|-----------|-----------|-------------|--------------------|-------------------------------------------------------------------------------------------------|
-| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes              | No                  | Yes             | No        | Yes       | No          | Yes                | Supports only Chinese and English                                                               |
-| [Parler-TTS](https://github.com/huggingface/parler-tts) | No        | No    | No               | No                  | No              | No        | Yes       | No          | Yes                | Likely English only                                                                             |
-| [Piper](https://github.com/rhasspy/piper) | No        | No    | Yes              | No                  | No              | No        | No        | No          | Yes                | Language support depends on model file loaded                                                   |
-| [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No               | No                  | No              | No        | Yes       | No          | Yes                | Language support depends on model file loaded                                                   |
-| [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes              | Yes                 | Yes             | Yes       | Yes       | Yes         | Yes                | Multi-language and voice cloning capability                                                     |
+| Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Notes |
+|-------------------------------------------|-----------|-------|-------|--------|-----------|-----------|----------|------|-------------|-------|
+| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes   | No     | Yes       | No        | Yes      | No   | Yes         | *     |
+| [Parler-TTS](https://github.com/huggingface/parler-tts) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | **    |
+| [Piper](https://github.com/rhasspy/piper) | No        | No    | Yes   | No     | No        | No        | No       | No   | Yes         | ***   |
+| [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | ***   |
+| [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | ****  |
+
+### Notes
+* **F5-TTS**: Supports only Chinese and English.
+* **Parler-TTS**: Likely English only.
+* **Piper** and **Coqui VITS**: Language support depends on the model file loaded.
+* **Coqui XTTS**: Multi-language and voice cloning capability.
 
 **Q: How do I change/set the TTS Engine to XTTS, Piper, VITS, etc.?**
 
