@@ -24,10 +24,12 @@
 ## 1. Quick Start Guide
 
 ### Requirements
-- **Hardware**: Nvidia GPU with at least 12GB VRAM (Windows) or 16GB VRAM (Linux)
-- **Software**: CUDA 11.8 toolkit (requirements should be installed by the atsetup setup process)
-- **Data**: Minimum 2 minutes of clean voice samples (MP3, WAV, or FLAC)
-- **Storage**: 18GB of free disk space
+
+- **GPU Hardware**: Nvidia GPU with (preferably) at least 12GB VRAM (Windows) or 16GB VRAM (Linux). 8GB VRAM is possible, but only on Windows.
+- **System RAM**: 16GB absolute minimum, but small VRAM GPU's will struggle/fail. 24GB+ preferred.
+- **Data**: Minimum 2 minutes of clean voice samples (MP3, WAV, or FLAC) but really should be 5+ minutes to build a dataset.
+- **Storage**: 21GB of free disk space (mostly used as a temporary work area & new model storage).
+- **Internet Access**: Required for downloading a Whisper STT transcription model for building your dataset files.
 
 ### Step-by-Step Process
 1. **Prepare Environment**:
