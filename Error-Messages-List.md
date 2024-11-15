@@ -130,8 +130,7 @@ If you primarily use XTTS for streaming audio, it's recommended to downgrade Tra
 
 </details>
 
-#### 🟨 LibMambaUnsatisfiableError: Encountered problems while solving: package xxxxxxx is excluded by strict repo priority
-#### 🟨 OR {something} Encountered problems while solving: package {something} is excluded by strict repo priority
+#### 🟨 {something} Encountered problems while solving: package {something} is excluded by strict repo priority
 
 <details>  
 <summary>Explanation and Fix</summary>
