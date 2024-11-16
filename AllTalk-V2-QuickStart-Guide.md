@@ -83,6 +83,20 @@ This section lets you configure each TTS engine individually:
   <img src="https://github.com/user-attachments/assets/6a882894-6cd1-4cb2-a614-191a35e6c285" alt="image" width="1000">
 </p>
 
+| Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Notes |
+|-------------------------------------------|-----------|-------|-------|--------|-----------|-----------|----------|------|-------------|-------|
+| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes   | No     | Yes       | No        | Yes      | No   | Yes         | *     |
+| [Parler-TTS](https://github.com/huggingface/parler-tts) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | **    |
+| [Piper](https://github.com/rhasspy/piper) | No        | No    | Yes   | No     | No        | No        | No       | No   | Yes         | ***   |
+| [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | ***   |
+| [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | ****  |
+
+#### Notes
+* **F5-TTS**: Supports only Chinese and English.
+* **Parler-TTS**: Likely English only.
+* **Piper** and **Coqui VITS**: Language support depends on the model file loaded.
+* **Coqui XTTS**: Multi-language and voice cloning capability.
+
 ---
 
 ## 6. Folder Structure
