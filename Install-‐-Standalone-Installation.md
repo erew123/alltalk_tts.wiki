@@ -104,12 +104,12 @@ Depending on your Linux distribution, you'll need to install some packages for A
 
 ## Additional Notes
 
+- Known installation Errors & fixes are in the [Error-Messages-List Wiki](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
+- Some extra voices for F5-TTS & XTTS can be found [here](https://drive.google.com/file/d/1bYdZdr3L69kmzUN3vSiqZmLRD7-A3M47/view?usp=drive_link) and [here](https://drive.google.com/file/d/1CPnx1rpkuKvVj5fGr9OiUJHZ_e8DfTzP/view)
 - DeepSpeed is automatically installed but will only work on Nvidia GPUs & XTTS engine.
 - Always activate the appropriate Python environment before making adjustments or using features like Fine-tuning.
 - For more detailed instructions on Fine-tuning and DeepSpeed, refer to the setup utility and the full documentation.
 - If you're new to Python environments, consider reviewing the [Understanding Python Environments Simplified](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified) section in the Help documentation.
-- Known installation Errors & fixes are in the [Error-Messages-List Wiki](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
-- Some extra voices for F5-TTS & XTTS can be found [here](https://drive.google.com/file/d/1bYdZdr3L69kmzUN3vSiqZmLRD7-A3M47/view?usp=drive_link) and [here](https://drive.google.com/file/d/1CPnx1rpkuKvVj5fGr9OiUJHZ_e8DfTzP/view)
 
 ## Quick Setup - Video Guide
 
