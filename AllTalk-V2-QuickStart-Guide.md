@@ -92,8 +92,8 @@ This section lets you configure each TTS engine individually:
 | [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | ****  |
 
 #### Notes
-* **F5-TTS**: Supports only Chinese and English.
-* **Parler-TTS**: Likely English only.
+* **F5-TTS**: Supports only Chinese and English voice cloning.
+* **Parler-TTS**: Likely English TTS generation only.
 * **Piper** and **Coqui VITS**: Language support depends on the model file loaded.
 * **Coqui XTTS**: Multi-language and voice cloning capability.
 
