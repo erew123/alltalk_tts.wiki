@@ -85,10 +85,10 @@ This section lets you configure each TTS engine individually:
 
 | Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Notes |
 |-------------------------------------------|-----------|-------|-------|--------|-----------|-----------|----------|------|-------------|-------|
-| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes   | No     | Yes       | No        | Yes      | No   | Yes         | *     |
+| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes   | No     | *Yes       | No        | Yes      | No   | Yes         | *     |
 | [Parler-TTS](https://github.com/huggingface/parler-tts) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | **    |
-| [Piper](https://github.com/rhasspy/piper) | No        | No    | Yes   | No     | No        | No        | No       | No   | Yes         | ***   |
-| [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | ***   |
+| [Piper](https://github.com/rhasspy/piper) | No        | No    | Yes   | No     | *No        | No        | No       | No   | Yes         | ***   |
+| [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No    | No     | *No        | No        | Yes      | No   | Yes         | ***   |
 | [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | ****  |
 
 #### Notes
