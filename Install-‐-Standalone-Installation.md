@@ -104,7 +104,7 @@ Depending on your Linux distribution, you'll need to install some packages for A
 
 ## Additional Notes
 
-- DeepSpeed is automatically installed but will only work on Nvidia GPUs.
+- DeepSpeed is automatically installed but will only work on Nvidia GPUs & XTTS engine.
 - Always activate the appropriate Python environment before making adjustments or using features like Fine-tuning.
 - For more detailed instructions on Fine-tuning and DeepSpeed, refer to the setup utility and the full documentation.
 - If you're new to Python environments, consider reviewing the [Understanding Python Environments Simplified](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified) section in the Help documentation.
