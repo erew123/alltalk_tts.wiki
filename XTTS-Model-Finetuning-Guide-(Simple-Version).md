@@ -23,51 +23,173 @@
 
 ## 1. Quick Start Guide
 
+
 ### Requirements
 
-- **GPU Hardware**: Nvidia GPU with (preferably) at least 12GB VRAM (Windows) or 16GB VRAM (Linux). 8GB VRAM is possible, but only on Windows.
-- **System RAM**: 16GB absolute minimum, but small VRAM GPU's will struggle/fail. 24GB+ preferred.
-- **Data**: Minimum 2 minutes of clean voice samples (MP3, WAV, or FLAC) but really should be 5+ minutes to build a dataset.
-- **Storage**: 21GB of free disk space (mostly used as a temporary work area & new model storage).
-- **Internet Access**: Required for downloading a Whisper STT transcription model for building your dataset files.
+* **GPU Hardware**: 
+  - Windows: NVIDIA GPU with 12GB+ VRAM (8GB possible but requires 24GB+ system RAM)
+  - Linux: NVIDIA GPU with 16GB+ VRAM recommended
+* **System RAM**: 16GB absolute minimum, 24GB+ recommended
+* **Storage**: 21GB free space (used for temporary work area & model storage)
+* **Audio Data**: 2-3 minutes minimum of clean voice samples (5+ minutes recommended)
+* **Internet**: Required for downloading Whisper transcription model
 
-### Step-by-Step Process
-1. **Prepare Environment**:
-   - Install and launch AllTalk.
-   - Download at least 1x XTTS model from Gradio page `TTS Engine Settings` > `XTTS TTS` > `Model/Voices Download`.
-   - Close any GPU-intensive applications, including anything that may have lots of images open (if you have 10GB or less VRAM).
+### Initial Setup
 
-2. **Prepare Audio**:
-   - Place audio files in `/finetune/put-voice-samples-in-here/`.
-   - Ensure audio is clear, free of background noise, and contains a variety of phrases.
-   - **Note**: During training, temporary files are stored in `finetune/tmp-trn`, and Gradio (if used) manages temporary files in `finetune/gradio_temp`.
+1. Install and launch AllTalk
+2. Download at least one XTTS model:
+   - Open AllTalk's main interface
+   - Navigate to: `TTS Engine Settings` > `XTTS TTS` > `Model/Voices Download`
+   - Download XTTS v2.0.2 or v2.0.3
+3. Close any GPU-intensive applications (especially important with 10GB or less VRAM)
 
-3. **Run Finetuning**:
-   - Launch the finetuning script:
-     ```bash
-     # For standalone AllTalk:
-     cd alltalk_tts
-     ./start_finetune.sh  # (Linux)
-     start_finetune.bat   # (Windows)
-     ```
-   - Follow the interface steps:
-     - Step 1: Generate dataset
-          - Use Dataset Validation Tab (if needed)
-     - Step 2: Train model
-     - Step 3: Test results
-     - Step 4: Export model
+### Audio Preparation
 
-4. **After Training**:
-   - Save your model.
-   - Optionally delete training data to free up space.
-   - Select the wav files to using for voice cloning [Details here](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version)#5-deploying-your-model).
+Place your audio files in `/finetune/put-voice-samples-in-here/`
 
-### Common Issues & Quick Solutions
-- **Out of Memory**: Reduce batch size or use gradient accumulation.
-- **Poor Quality Output**: Verify audio quality and consider increasing training epochs.
-- **Training Errors**: Ensure CUDA is installed and GPU is available.
-- **Slow Training**: Adjust batch size and worker threads for efficiency.
-- **Model Detection Issues**: Ensure all required files (`config.json`, `model.pth`, `mel_stats.pth`, `speakers_xtts.pth`, `vocab.json`, `dvae.pth`) are present in the `models/xtts/{base-model}` folder.
+**Tips for good results:**
+- Use clear recordings without background noise or music
+- Single speaker only
+- Mix of different sentence lengths
+- Natural speaking pace
+- Consistent audio volume
+- Supported formats: MP3, WAV, or FLAC
+- Large files will be broken down into smaller files
+
+## Launch Finetuning
+
+```bash
+# For standalone AllTalk:
+cd alltalk_tts
+./start_finetune.sh    # (Linux)
+start_finetune.bat     # (Windows)
+```
+
+## Step-by-Step Process
+
+### Step 1: Dataset Creation
+**Remember:** Each tab in the interface contains comprehensive help
+
+After uploading your audio files.
+
+1. **Basic Settings:**
+   - Project Name: Enter a unique name (e.g., speaker's name)
+   - Language: Select your audio's language
+   
+2. **Processing Options:**
+   - Whisper Model:
+     * `large-v3`: Best quality, slower processing (recommended)
+     * `medium`: Faster processing, good quality
+     * `small`: Quick testing, lower quality
+   
+3. **Advanced Settings (defaults usually work best):**
+   - Min Audio Length: Controls min segment length (default: 2s)
+   - Max Audio Length: Controls max segment length (default: 10s)
+   - Evaluation Split: How much data for testing (default: 15%)
+   - VAD: Voice detection (typically leave this enabled)
+   - BPE Tokenizer: Custom tokenizer for unique speech patterns or languages
+     * Enable for non-English or unique speaking styles
+     * Disabled by default - only needed for special cases
+   - Model Precision: 
+     * Mixed: Best for modern GPUs (default)
+     * FP32: For older GPUs
+     * FP16: Maximum efficiency, newer GPUs only
+
+4. Click "Step 1 - Create dataset"
+
+5. **Optional but Recommended:**
+   - Go to Dataset Validation tab
+   - Click "Run Validation"
+   - Review and correct any transcription errors
+   - Better transcriptions = better training results
+
+### Step 2: Training
+
+1. **Basic Settings:**
+   - Project Name: Same as Step 1
+   - Model Selection: Choose your base XTTS model or model you want to further train
+
+2. **Training Parameters:**
+   - Epochs: How many training cycles
+     * Start with 10 (default)
+     * More epochs = better results but longer training
+   - Batch Size: Samples processed at once
+     * Start with 4 (default)
+     * Reduce to 2 if out of memory
+   - Learning Rate: How fast the model learns
+     * Start with 5e-6 (default)
+     * Lower = more stable but slower
+   - Optimizer: How the model updates
+     * AdamW (default) works best
+
+3. Click "Step 2 - Run the training"
+
+4. **Monitor Progress:**
+   - Watch the graphs for training progress
+   - Loss values should generally decrease
+   - Check the estimated completion time
+   - Built-in help explains all graphs in detail and the wiki contains more information
+
+### Step 3: Testing
+
+1. Click "Refresh Dropdowns" to load available files
+
+2. **Test Settings:**
+   - Select your trained model files
+   - Choose reference audio (6+ seconds long, but you can change this)
+   - Select language
+   - Enter test text
+
+3. Click "Generate TTS" to test
+
+4. **Testing Tips:**
+   - Try different reference files
+   - Test with various text lengths
+   - Check pronunciation and tone
+   - If quality is poor, try training longer
+
+### Step 4: Export
+
+1. **Export Settings:**
+   - Click "Refresh Dropdowns"
+   - Choose a folder name for your model
+   - Select overwrite options
+
+2. **Export Process:**
+   - Click "Compact and move model"
+   - Model exports to `/models/xtts/{your-folder-name}/`
+   - Voice samples organized by length in `wavs` folder
+   - Check `audio_report.txt` for sample guidance
+
+3. **Cleanup:**
+   - After successful export, use "Delete generated training data"
+   - Optionally delete original voice samples
+
+## Using Your Model
+
+1. Find your exported model in `/models/xtts/{your-folder-name}/`
+2. Select voice samples from the `wavs/suitable` folder
+3. Copy preferred samples to AllTalk's 'voices' folder
+4. Use in main AllTalk interface
+
+## Common Issues
+
+- **Out of Memory?** 
+  - Reduce batch size to 2
+  - Enable gradient accumulation
+  - Close other applications
+
+- **Poor Quality?**
+  - Check audio sample quality
+  - Try more training epochs
+  - Validate transcriptions
+  - Try different reference files
+
+- **Need More Help?**
+  - Check built-in documentation in each tab
+  - Reference the detailed [Wiki Guide](link)
+
+Remember: Each tab in the interface contains comprehensive help - click the dropdown arrows to access detailed information about every setting and process.
 
 ---
 
@@ -82,7 +204,7 @@ Finetuning is the process of adjusting a pre-trained model using new, specific v
 - Custom voices for particular applications.
 
 ### Preparing Audio Data
-- **Duration**: Minimum of 2 minutes, 5–10 minutes recommended.
+- **Duration**: Minimum of 3 minutes, 5–10 minutes recommended.
 - **Content**: Clear, noise-free, and consistent volume. Avoid background sounds or music.
 - **Format**: MP3, WAV, or FLAC. Any sample rate works, and stereo or mono is supported.
 
