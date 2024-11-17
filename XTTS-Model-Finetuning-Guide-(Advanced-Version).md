@@ -46,6 +46,11 @@ Please refer to Coqui's Documentation & Forums for anything not covered here htt
    - [Impact on Model Training](#2-impact-on-model-training)
    - [Strategies for Managing Minima](#3-strategies-for-managing-minima)
 
+8. [Understanding Debug Output](#understanding-debug-output)
+   - [Dataset Creation Debug Output](#dataset-creation-debug-output)
+   - [Training Debug Output](#training-debug-output)
+
+9. [Finetune Flowchart](#finetune-flowchart)
 ---
 
 # Preparing High-Quality Audio Data
@@ -759,6 +764,338 @@ A technique that resets the learning rate at intervals, allowing the model to re
 - Useful in longer training runs to avoid the model settling in sharp, potentially overfitted minima.
 
 ---
+
+# Understanding Debug Output
+
+## Dataset Creation Debug Output
+
+### Initial Setup Information
+```
+[INFO] Initializing output directory: E:\finetune\testproject
+[MODEL] Using device: cuda
+[MODEL] Loading Whisper model: large-v3
+[MODEL] Using mixed precision
+```
+**What This Tells You:**
+- Where your files will be saved
+- If CUDA (GPU) is being used correctly
+- Which Whisper model is processing your audio
+- What precision mode is active (affects memory usage and speed)
+
+### GPU Memory Tracking
+```
+[GPU] GPU Memory Status:
+Total: 12282.00 MB
+Used:  10541.60 MB
+Free:  1740.40 MB
+```
+**What This Tells You:**
+- Your total available VRAM
+- How much is being used during each stage
+- If you're close to running out of memory
+- When memory is freed after operations
+
+**When to Be Concerned:**
+- Free memory drops below 500MB
+- Used memory keeps increasing without dropping
+- Sudden large increases in used memory
+
+### Audio Processing Information
+```
+[AUDIO] Found 1 audio files to process
+[AUDIO] Original audio duration: 138.55s
+[AUDIO] Processing with VAD
+```
+**What This Tells You:**
+- Number of files being processed
+- Total duration of your audio
+- Confirmation that Voice Activity Detection is running
+
+### Segment Processing Details
+```
+[SEG] Merged 0 segments into 21 segments with mid-range preference
+[SEG] VAD processing: 21 original segments, 21 after merging
+[WARNING] [SEG] Segment too short (1.08s), attempting to extend
+[SEG] Extended segment from 1.08s to 2.69s
+```
+**What This Tells You:**
+- How many segments were created from your audio
+- If segments needed merging or extending
+- Length of each processed segment
+- Any segments that needed adjustment
+
+**When to Be Concerned:**
+- Many segments need extending
+- Large number of warnings about segment lengths
+- Significant difference between original and merged segment counts
+
+### Audio Statistics Summary
+```
+[AUDIO] Audio Processing Statistics:
+Total segments: 21
+Average duration: 7.55s
+Segments under minimum: 0
+Segments over maximum: 4
+```
+**What This Tells You:**
+- Final number of usable segments
+- Average length of your training samples
+- How many segments might be problematic
+- If your dataset has good segment distribution
+
+**When to Be Concerned:**
+- High number of segments under minimum
+- Many segments over maximum
+- Very low average duration
+- Small total segment count
+
+### Duplicate Detection and Handling
+```
+[DUP] Found 9 files with multiple transcriptions
+[DUP] wavs/file.wav: 3 occurrences
+[DUP] Re-transcribing duplicate files
+[DUP] Updated transcription for wavs/file.wav
+```
+**What This Tells You:**
+- Files that got multiple different transcriptions
+- Which files needed re-transcription
+- Confirmation of transcription updates
+- Overall transcription quality issues
+
+**When to Be Concerned:**
+- Large number of duplicates (might indicate transcription issues)
+- Same file getting many different transcriptions
+- Failed re-transcription attempts
+
+### Dataset Creation Summary
+```
+[DATA] Creating train/eval split
+[DATA] Writing 20 training and 3 eval samples
+[WARNING] [DATA] Very small training dataset
+[WARNING] [DATA] Very small evaluation dataset
+```
+**What This Tells You:**
+- Size of your training and evaluation sets
+- If your dataset is large enough
+- Distribution of data between training/evaluation
+- Potential issues with dataset size
+
+**When to Be Concerned:**
+- Very small number of samples
+- Highly uneven split between training/evaluation
+- Warnings about dataset size
+
+### Training Configuration Display
+```
+[MODEL] Training Configuration:
+- Language: en
+- Epochs: 4
+- Batch Size: 4
+- Learning Rate: 5e-06
+- Learning Rate Scheduler: CosineAnnealingWarmRestarts
+```
+**What This Tells You:**
+- Confirmation of your training settings
+- Language being used
+- Key parameters affecting training quality
+- Scheduler and optimization settings
+
+### System Resource Information
+```
+[GPU] GPU Information:
+- Device: NVIDIA GeForce RTX 4070
+- CUDA Version: 12.1
+- Total VRAM: 11.99GB
+- Free VRAM: 11.99GB
+```
+**What This Tells You:**
+- Your GPU model and capabilities
+- CUDA version compatibility
+- Available VRAM for training
+- Current memory usage state
+
+**When to Be Concerned:**
+- VRAM below recommended levels
+- CUDA version mismatches
+- Low available memory before training starts
+
+### Warning Messages
+```
+[WARNING] [GPU] Your available VRAM is below the recommended 12GB threshold.
+[WARNING] [DATA] Very small training dataset
+```
+**What These Mean:**
+- Potential issues that need attention
+- System limitations that might affect training
+- Recommendations for improving conditions
+- Areas requiring monitoring during training
+
+## Best Practices for Using Debug Output
+
+1. **Regular Monitoring:**
+   - Watch GPU memory throughout processing
+   - Monitor segment lengths and distributions
+   - Check for unusual numbers of warnings
+
+2. **Quality Checks:**
+   - Look for balanced segment durations
+   - Monitor duplicate transcription rates
+   - Verify dataset size warnings
+
+3. **Resource Management:**
+   - Track memory usage patterns
+   - Watch for memory leaks
+   - Monitor system resource warnings
+
+4. **Problem Identification:**
+   - Use warnings to identify potential issues early
+   - Check error patterns in transcriptions
+   - Monitor segment processing patterns
+
+## Training Debug Output
+
+### Training Initialization
+```
+[MODEL] ✓ All required files found for model: xttsv2_2.0.3
+[MODEL] Training Configuration:
+- Language: en
+- Epochs: 4
+- Batch Size: 4
+- Gradient Accumulation: 1
+- Learning Rate: 5e-06
+- Learning Rate Scheduler: CosineAnnealingWarmRestarts
+- Optimizer: AdamW
+```
+**What This Tells You:**
+- Confirmation of model file availability
+- Your chosen training parameters
+- Learning rate and scheduler setup
+- Batch size and gradient settings
+
+### Resource Allocation
+```
+[GPU] GPU Information:
+- Device: NVIDIA GeForce RTX 4070
+- CUDA Version: 12.1
+- Total VRAM: 11.99GB
+- Free VRAM: 11.99GB
+
+> Training Environment:
+| > Backend: Torch
+| > Mixed precision: False
+| > Precision: float32
+| > Num. of GPUs: 1
+| > Num. of CPUs: 16
+| > Num. of Torch Threads: 1
+```
+**What This Tells You:**
+- Available hardware resources
+- Precision mode being used
+- Threading configuration
+- Memory availability before training
+
+### Dataset Loading
+```
+[MODEL] Loading training samples...
+Found 20 files in E:\path\to\project
+[MODEL] Loaded 20 training and 3 eval samples
+
+> Model has 517360175 parameters
+```
+**What This Tells You:**
+- Number of training samples loaded
+- Verification of dataset size
+- Model complexity (parameter count)
+- Training/evaluation split
+
+### Training Progress
+```
+> EPOCH: 0/4
+text_ce: 0.020 | mel_ce: 4.5 | avg_loss: 4.0
+``` 
+**What This Tells You:**
+- Current epoch progress
+- Loss values for text understanding (text_ce)
+- Loss values for audio generation (mel_ce)
+- Overall training progress (avg_loss)
+
+**When to Be Concerned:**
+- Loss values not decreasing
+- Sudden spikes in any loss value
+- Very slow decrease in losses
+- Fluctuating loss values
+
+### Memory Usage During Training
+```
+[GPU] GPU Memory Status:
+Total: 12282.00 MB
+Used:  10541.60 MB
+Free:  1740.40 MB
+```
+**What This Tells You:**
+- Real-time memory usage
+- Available memory during training
+- Memory pressure points
+- Potential memory issues
+
+### Learning Rate Changes
+```
+[INFO] Learning Scheduler CosineAnnealingWarmRestarts Parameters
+[INFO] {'T_0': 1, 'T_mult': 1, 'eta_min': 1e-06, 'last_epoch': -1}
+```
+**What This Tells You:**
+- Learning rate scheduler configuration
+- Warm restart cycles
+- Minimum learning rate
+- Scheduler progression
+
+### Common Warning Messages
+```
+[WARNING] [GPU] Your available VRAM is below the recommended 12GB threshold.
+[WARNING] [DATA] Very small training dataset
+```
+**What These Mean:**
+- Potential hardware limitations
+- Dataset size concerns
+- Performance impact warnings
+- Recommended actions
+
+## Best Practices for Training Monitoring
+
+1. **Loss Value Monitoring:**
+   - Text loss (text_ce) should decrease steadily
+   - Mel loss (mel_ce) should show consistent improvement
+   - Average loss should trend downward
+   - Watch for plateaus or increases
+
+2. **Memory Management:**
+   - Monitor VRAM usage throughout training
+   - Watch for memory leaks between epochs
+   - Check free memory after each epoch
+   - Note any unusual memory patterns
+
+3. **Progress Indicators:**
+   - Track epoch completion times
+   - Monitor loss value trends
+   - Check for consistent improvements
+   - Look for training stability
+
+4. **Warning Signs to Watch For:**
+   - Increasing loss values
+   - Unstable or fluctuating losses
+   - Memory usage growing unusually
+   - Very slow epoch times
+   - Sudden spikes in resource usage
+
+5. **Optimal Progress Patterns:**
+   - Steady decrease in all loss values
+   - Stable memory usage
+   - Consistent epoch times
+   - Regular model saves
+
+---
+
+### Finetune Flowchart
 
 ```mermaid
 flowchart TB
