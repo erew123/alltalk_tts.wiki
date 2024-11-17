@@ -172,7 +172,7 @@ After uploading your audio files.
 3. Copy preferred samples to AllTalk's 'voices' folder
 4. Use in main AllTalk interface
 
-## Common Issues
+### Common Issues
 
 - **Out of Memory?** 
   - Reduce batch size to 2
