@@ -5,7 +5,7 @@
 1. [Quick Start Guide](#quick-start-guide)
    - [Requirements](#requirements)
    - [Step-by-Step Process](#step-by-step-process)
-   - [Common Issues & Quick Solutions](#common-issues--quick-solutions)
+   - [Common Issues](#common-issues)
 2. [Core Concepts](#core-concepts)
    - [Understanding Finetuning](#understanding-finetuning)
    - [Preparing Audio Data](#preparing-audio-data)
@@ -165,7 +165,7 @@ After uploading your audio files.
    - After successful export, use "Delete generated training data"
    - Optionally delete original voice samples
 
-## Using Your Model
+### Using Your Model
 
 1. Find your exported model in `/models/xtts/{your-folder-name}/`
 2. Select voice samples from the `wavs/suitable` folder
