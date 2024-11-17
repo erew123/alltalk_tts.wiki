@@ -753,3 +753,90 @@ A technique that resets the learning rate at intervals, allowing the model to re
 - Useful in longer training runs to avoid the model settling in sharp, potentially overfitted minima.
 
 ---
+
+```mermaid
+flowchart TB
+    Start([Start Fine-tuning Process]) --> PFC
+
+    subgraph PFC[1. Pre-flight System Checks]
+        direction TB
+        check_disk{Disk Space ≥18GB?} --> check_ram{RAM ≥16GB?}
+        check_ram --> check_gpu{GPU VRAM ≥12GB?}
+        check_gpu --> check_cuda{CUDA Available?}
+        check_cuda --> check_model{Base Model?}
+        check_model --> |Valid| PFC_Pass[Checks Passed]
+        
+        check_disk --> |No| PFC_Fail[System Requirements Not Met]
+        check_ram --> |No| PFC_Fail
+        check_gpu --> |No| PFC_Warn[Limited VRAM Warning]
+        check_cuda --> |No| PFC_Fail
+        check_model --> |No| PFC_Fail
+    end
+
+    PFC --> |Passed| Dataset
+
+    subgraph Dataset[2. Dataset Creation]
+        direction TB
+        input[Load Audio Files] --> vad[Silero VAD Processing]
+        vad --> segments[Merge/Split Segments]
+        segments --> transcribe1[Initial Whisper Transcription]
+        transcribe1 --> validate{Validate Segments}
+        validate --> |Duplicates| transcribe2[Re-transcribe Duplicates]
+        validate --> |Clean| length_check{Length Check}
+        transcribe2 --> length_check
+        length_check --> |Pass| split[Create Train/Eval Split]
+        length_check --> |Fail| filter[Filter Bad Segments]
+        filter --> split
+    end
+
+    Dataset --> Validation
+
+    subgraph Validation[3. Dataset Validation]
+        direction TB
+        meta[Load Metadata] --> check_audio{Verify Audio Files}
+        check_audio --> |Files OK| check_text{Check Transcriptions}
+        check_audio --> |Missing| fix_files[Fix Missing Files]
+        check_text --> |Mismatches| review[Manual Review]
+        check_text --> |Match| val_done[Validation Complete]
+        review --> save[Save Corrections]
+        save --> val_done
+    end
+
+    Validation --> Training
+
+    subgraph Training[4. Model Training]
+        direction TB
+        init[Initialize Training] --> params[Set Parameters]
+        params --> train_start[Start Training Loop]
+        train_start --> epoch[Process Epoch]
+        epoch --> save_check[Save Checkpoint]
+        save_check --> evaluate[Evaluate Model]
+        evaluate --> |Next Epoch| epoch
+        evaluate --> |Done| train_done[Training Complete]
+    end
+
+    Training --> Export
+
+    subgraph Export[5. Model Export]
+        direction TB
+        verify[Verify Model Files] --> organize[Organize WAV Files]
+        organize --> categorize[Categorize by Length]
+        categorize --> report[Generate Report]
+        report --> package[Package Model]
+        package --> export_done[Export Complete]
+    end
+
+    Export --> End([Fine-tuning Complete])
+
+    %% Styling
+    classDef success fill:#90EE90
+    classDef warning fill:#FFD700
+    classDef error fill:#FFB6C1
+    classDef process fill:#87CEEB
+
+    class PFC_Pass success
+    class PFC_Warn warning
+    class PFC_Fail error
+    class train_done,export_done success
+    class Dataset,Training,Export process
+```
