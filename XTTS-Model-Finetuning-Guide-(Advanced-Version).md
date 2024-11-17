@@ -65,7 +65,7 @@ Preparing high-quality audio data is essential for creating a clear and accurate
 High-quality audio ensures the model learns to produce clear, natural-sounding speech. Low-quality audio with noise, inconsistencies, or distortion can negatively impact model performance.
 
 **Recommended Audio Quality**:
-- **Minimum Length**: 2 minutes total; however, 5–10 minutes is recommended for better accuracy.
+- **Minimum Length**: 2 minutes total; however, 5+ minutes is recommended for better accuracy.
 - **Clear Speech**: Ensure the audio has minimal background noise and consistent volume levels.
 - **Room Characteristics**: Minimize reverb or echo, as these can interfere with model training.
 
@@ -115,11 +115,11 @@ Content selection is crucial for capturing the full range of vocal characteristi
 Pre-processing audio data ensures consistent quality across the dataset, reducing noise and improving clarity for finetuning. Here are some steps to prepare audio files effectively:
 
 1. **Remove Background Noise**:
-   - Use audio editing software (e.g., Audacity or Adobe Audition) to remove any consistent background sounds.
+   - Use audio editing software (e.g., Audacity or Adobe Audition) to remove any consistent background sounds & other speakers.
    - Focus on eliminating hums, hisses, or any static that could interfere with the model's ability to distinguish voice characteristics.
 
 2. **Split Long Files**:
-   - If you have long recordings (e.g., interviews or lectures), consider splitting them into shorter segments. This helps the model process each segment more efficiently and reduces memory usage.
+   - If you have long recordings (e.g., interviews or lectures), consider splitting them into shorter segments. This helps the model process each segment more efficiently and reduces memory usage, though the dataset generation process will split the audio down.
    - The finetuning script can handle segmentation automatically, but manually splitting files may provide better control over segment quality.
 
 3. **Remove Non-Speaker Sounds**:
