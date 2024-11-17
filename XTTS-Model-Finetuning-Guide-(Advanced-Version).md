@@ -65,7 +65,7 @@ Preparing high-quality audio data is essential for creating a clear and accurate
 High-quality audio ensures the model learns to produce clear, natural-sounding speech. Low-quality audio with noise, inconsistencies, or distortion can negatively impact model performance.
 
 **Recommended Audio Quality**:
-- **Minimum Length**: 2 minutes total; however, 5+ minutes is recommended for better accuracy.
+- **Minimum Length**: 3 minutes total; however, 5+ minutes is recommended for better accuracy.
 - **Clear Speech**: Ensure the audio has minimal background noise and consistent volume levels.
 - **Room Characteristics**: Minimize reverb or echo, as these can interfere with model training.
 
@@ -241,9 +241,14 @@ This page provides a deep dive into the parameters that control the training pro
 An **epoch** represents one complete pass through your entire dataset. The number of epochs affects how thoroughly the model learns from the data. Generally, more epochs improve accuracy, but excessive training can lead to overfitting.
 
 **Recommended Epoch Settings**:
-- **Standard Voices**: 10–20 epochs
-- **Highly Unique Voices or Accents**: 40+ epochs
-- **New Languages or Stylized Voices**: May require 100+ epochs for adequate training
+- **Standard Voices**: 10-15 epochs
+- **Accents/Dialects**: 15-20 epochs
+- **Stylized/Cartoon Voices**: 20-30 epochs
+   * These voices often need more training to capture unique characteristics
+   * Monitor training graphs - continue if loss is still decreasing
+   * Consider using gradient accumulation to simulate larger batch sizes
+   * May benefit from lower learning rates (1e-6 to 5e-6) for fine detail
+- **New Languages or Stylized Voices**: May require 100+ epochs for adequate training (according to Coqui's forum discussions)
 
 **Choosing the Right Epoch Count**:
 - **Dataset Size**: Smaller datasets may require more epochs, while large datasets may reach accuracy faster.
@@ -259,8 +264,9 @@ An **epoch** represents one complete pass through your entire dataset. The numbe
 **Batch Size** controls the number of samples processed simultaneously during training. Larger batch sizes make efficient use of hardware but require more memory. Smaller batches use less memory but may produce noisier updates.
 
 **Batch Size Recommendations**:
-- **Small Batch Size (4–8)**: Requires less memory, may help models escape local minima by adding training noise.
-- **Large Batch Size (32–64)**: Efficient for hardware but requires more memory and can make models converge on sharper minima, which may impact generalization.
+- **Small Batch Size (5-10)**: Requires less memory, may help models escape local minima by adding training noise. Best for limited VRAM.
+- **Medium Batch Size (10-20)**: Good balance of efficiency and memory usage. Recommended for most setups.
+- **Large Batch Size (20-??)**: Maximum efficiency for hardware with sufficient VRAM, but requires more memory and can make models converge on sharper minima, which may impact generalization.
 
 **Gradient Accumulation**:
 If VRAM is limited, gradient accumulation allows you to simulate a larger batch size by dividing the effective batch into smaller portions. Each subset accumulates gradients until the effective batch size is reached, allowing updates without exceeding VRAM.
