@@ -758,7 +758,7 @@ A technique that resets the learning rate at intervals, allowing the model to re
 flowchart TB
     Start([Start Fine-tuning Process]) --> PFC
 
-    subgraph PFC[1. Pre-flight System Checks]
+    subgraph "1. Pre-flight System Checks"
         direction TB
         check_disk{Disk Space ≥18GB?} --> check_ram{RAM ≥16GB?}
         check_ram --> check_gpu{GPU VRAM ≥12GB?}
