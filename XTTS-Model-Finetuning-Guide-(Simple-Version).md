@@ -189,7 +189,7 @@ After uploading your audio files.
 
 - **Need More Help?**
   - Check built-in documentation in each tab
-  - Reference the Finetune [Advanced Version](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version))
+  - Reference the Finetune [XTTS Model Finetuning Guide (Advanced Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version))
 
 Remember: Each tab in the interface contains comprehensive help - click the dropdown arrows to access detailed information about every setting and process.
 
