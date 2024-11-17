@@ -49,12 +49,14 @@ Place your audio files in `/finetune/put-voice-samples-in-here/`
 
 **Tips for good results:**
 - Use clear recordings without background noise or music
-- Single speaker only
 - Mix of different sentence lengths
 - Natural speaking pace
 - Consistent audio volume
 - Supported formats: MP3, WAV, or FLAC
-- Large files will be broken down into smaller files
+- The system will automatically split long audio files into smaller segments
+- Ensure your audio only contains the target speaker's voice
+- Remove any sections containing other speakers before training
+- Clean, single-speaker audio produces the best results
 
 ## Launch Finetuning
 
