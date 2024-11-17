@@ -40,7 +40,7 @@
 2. Download at least one XTTS model:
    - Open AllTalk's main interface
    - Navigate to: `TTS Engine Settings` > `XTTS TTS` > `Model/Voices Download`
-   - Download XTTS v2.0.2 or v2.0.3
+   - Download XTTS v2.0.3 model (or v2.0.3)
 3. Close any GPU-intensive applications (especially important with 10GB or less VRAM)
 
 ### Audio Preparation
