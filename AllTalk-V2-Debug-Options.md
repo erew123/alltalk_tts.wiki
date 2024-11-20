@@ -59,6 +59,12 @@ Here, while the error appears in `generate_audio`, the root cause might be in ho
 - Useful when troubleshooting long text processing
 - Example: `[AllTalk GEN] Debug debug_fullttstext Full text: [entire text content]`
 
+### `debug_gradio_IP`
+- Monitors URL/IP configuration used by Gradio and environment status
+- Shows runtime environment (Docker/Colab) and active AllTalk API endpoint set
+- Helps diagnose connection issues between Gradio UI and AllTalk's API server
+- Example: `[AllTalk TTS] Debug debug_gradio_IP Base URL is set as : http://127.0.0.1:7851/api/voices`
+
 ## Audio Processing Debug Options
 
 ### `debug_transcode`
