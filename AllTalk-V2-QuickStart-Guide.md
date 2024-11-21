@@ -119,6 +119,7 @@ alltalk_tts/
     │   ├── TGWUI Extension/     # TGWUI remote extension
     │   └── tts_engines/         # TTS engines setup scripts
     │       ├── tts_engines.json # TTS engine configuration file
+    │       ├── new_engines.json # New TTS engine configuration file
     │       ├── f5tts/
     │       ├── parler/
     │       ├── piper/
