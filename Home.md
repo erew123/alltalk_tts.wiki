@@ -55,5 +55,6 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [Debug Options List](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-Debug-Options)
 - [AllTalk Diagnostics Tool](https://github.com/erew123/alltalk_tts/wiki/AllTalk-Diagnostics-Tool)
 - [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified)
+- [Configuration System Documentation](https://github.com/erew123/alltalk_tts/wiki/AllTalk-Configuration-System-Documentation)
 - [Configuration File: `confignew.json`](https://github.com/erew123/alltalk_tts/wiki/Configuration-File:-confignew.json)
 - [Configuration File: `tts_engines.json`](https://github.com/erew123/alltalk_tts/wiki/Configuration-File:-tts_engines.json)
