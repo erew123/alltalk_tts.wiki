@@ -92,6 +92,22 @@ Here, while the error appears in `generate_audio`, the root cause might be in ho
 - Useful for troubleshooting OpenAI voice generation
 - Example: `[AllTalk TTS] Debug debug_openai Using voice: alloy`
 
+### `debug_transcribe`
+- Monitors Whisper transcription processes and audio processing
+- Shows model loading, audio levels, processing states
+- Tracks silence detection and audio preprocessing
+- Indicates file saving operations and GPU memory cleanup
+- Example: `[AllTalk TTS] Debug debug_transcribe Model loaded on cuda: large-v3`<br>
+**Key monitoring areas:**
+    - Model loading/unloading
+    - Audio energy levels
+    - Resampling operations
+    - Memory cleanup
+    - File save operations
+    - Audio processing parameters
+    - Silent segment detection
+    - GPU memory usage
+
 ## Usage Tips
 - Enable multiple debug options together for comprehensive logging
 - Use `debug_func` with other options to track execution flow
