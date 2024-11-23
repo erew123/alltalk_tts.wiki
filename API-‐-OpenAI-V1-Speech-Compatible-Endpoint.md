@@ -1,5 +1,10 @@
 AllTalk provides an endpoint compatible with the OpenAI Speech v1 API. This allows for easy integration with existing systems designed to work with OpenAI's text-to-speech service.
 
+- [Endpoint Details](#endpoint-details)  
+
+- [Voice Remapping](#voice-remapping)  
+- [Code Examples](#code-examples)  
+
 ## Endpoint Details
 
 - **URL**: `http://{ipaddress}:{port}/v1/audio/speech`
