@@ -56,7 +56,9 @@ The endpoint returns the generated audio data directly in the response body.
 
 ## Voice Remapping
 
-You can remap the 6 OpenAI voices to any voices supported by the currently loaded TTS engine using the following endpoint:
+Voices can be re-mapped in the Gradio Interface  > TTS Engine Settings > {Chosen TTS Engine} > **OpenAI Voice Mappings**.
+
+You can also remap the 6 OpenAI voices to any voices supported by the currently loaded TTS engine using the following endpoint:
 
 - **URL**: `http://{ipaddress}:{port}/api/openai-voicemap`
 - **Method**: `POST`
