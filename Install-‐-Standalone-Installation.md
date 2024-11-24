@@ -1,8 +1,5 @@
-This guide provides quick setup instructions for a standalone installation of AllTalk TTS version 2 on **Windows** and **Linux** platforms.
-
-**Note for Existing AllTalk V1 Users** - If you have an existing AllTalk installation, you'll need to rename your old `alltalk_tts` folder or install this version in a different location. A fresh install is currently required due to necessary Python environment rebuilding.
-
-**OCTOBER 13th 2024** There are current issues around requirements files, [explained here](https://github.com/erew123/alltalk_tts/issues/377). Please read that first before installing AllTalk. 
+## 🚨 Important 🚨
+### 🚨 Please read this statement on support & my availability [here](https://github.com/erew123/alltalk_tts/issues/377) before installing AllTalk & thankyou for your understanding. 🚨
 
 ## Prerequisites
 
@@ -37,6 +34,8 @@ Depending on your Linux distribution, you'll need to install some packages for A
 
 **Important**: Avoid using dashes or spaces in your folder path (e.g., avoid `my folder-is-this/alltalk_tts-main`) as this causes issues with Python.<br>
 **Important**: Installation will need about **24GB** of free disk space **while running the setup routine**. This will reduce to **10GB** at the end of installation.
+
+**Mac/Intel/AMD** This guide provides quick setup instructions for a standalone installation of AllTalk TTS version 2 on **Windows** and **Linux** platforms. Mac I am unable to test as I don't have a mac, so the manual instructions can be used, but they are theoretical. AMD/Intel support is limited, please see the Discussion forums for anyone's experience with this. I also don't own an AMD or Intel card, so its hard to code/test. If someone wants to work on coding/testing, I would be more than happy for this. Thanks
 
 ## Quick Setup - Standalone installations
 
@@ -104,6 +103,7 @@ Depending on your Linux distribution, you'll need to install some packages for A
 
 ## Additional Notes
 
+- **AllTalk V1 Users** A fresh install is required to move to AllTalk v2.
 - Known installation Errors & fixes are in the [Error-Messages-List Wiki](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
 - Some extra voices for F5-TTS & XTTS can be found [here](https://drive.google.com/file/d/1bYdZdr3L69kmzUN3vSiqZmLRD7-A3M47/view?usp=drive_link) and [here](https://drive.google.com/file/d/1CPnx1rpkuKvVj5fGr9OiUJHZ_e8DfTzP/view)
 - DeepSpeed is automatically installed but will only work on Nvidia GPUs & XTTS engine.
