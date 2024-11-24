@@ -27,6 +27,13 @@ These limitations are inherent to the TTS engines themselves and are beyond the 
 Users attempting to install and run AllTalk TTS on Mac systems should proceed with caution and be prepared for potential compatibility issues or reduced functionality.
 </details>
 
+---
+
+### Python & Pytorch
+This is currently targeted at Python 3.11.x and PyTorch 2.2.1 & may well error or fail on anything other than these versions.
+
+---
+
 ## Prerequisites
 
 <details>
