@@ -7,8 +7,9 @@ This guide provides detailed manual installation instructions for AllTalk TTS ve
    - [Quick Setup - For TGWUI - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Text%E2%80%90generation%E2%80%90webui-Installation)
 
 **⚡ I do not test AllTalk in custom built Python environments and due to the complexity of different ⚡**<br>
-**⚡ Python environments I cannot support them to any great extent, as there are far too many moving parts. ⚡**<br>
-**⚡ AKA, I will not support custom Python environments. The information below is an "if you know what you are doing, then you can....." ⚡**
+**⚡ Python environments I cannot support them to any great extent, as there are far too many moving parts. ⚡**<br><br>
+**🚨 AKA, I will not support custom Python environments. The information below this point is a "if you know 🚨**<br>
+**🚨 what you are doing, then you can, technically speaking, install AllTalk into a custom Python environment" 🚨**<br>
 
 ---
 
