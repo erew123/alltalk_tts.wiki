@@ -7,12 +7,10 @@ This guide provides detailed manual installation instructions for AllTalk TTS ve
    - [Quick Setup - For TGWUI - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Text%E2%80%90generation%E2%80%90webui-Installation)
 
 **⚡ I do not test AllTalk in custom built Python environments and due to the complexity of different ⚡**<br>
-**⚡ Python environments I cannot support them to any great extent, as there are far too many moving parts. ⚡**
+**⚡ Python environments I cannot support them to any great extent, as there are far too many moving parts. ⚡**<br>
+**⚡ AKA, I will not support custom Python environments. The information below is an "if you know what you are doing, then you can....." ⚡**
 
 ---
-
-
-**Note for Existing AllTalk V1 Users** - If you have an existing AllTalk installation, you'll need to rename your old `alltalk_tts` folder or install this version in a different location. A fresh install is currently required due to necessary Python environment rebuilding.
 
 <details>
 <summary><b>Mac Support Disclaimer</b></summary>
