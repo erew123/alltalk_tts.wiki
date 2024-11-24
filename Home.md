@@ -52,6 +52,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 ## 📖 Support & Help
 - [FAQ, Quirks & General Questions](https://github.com/erew123/alltalk_tts/wiki/FAQ,-Quirks-&-General-Questions)
 - [Error Messages Help/Support](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
+- [Steps to Revert AllTalk v2 back to BETA](https://github.com/erew123/alltalk_tts/wiki/Steps-to-Revert-AllTalk-v2-back-to-BETA)
 - [Debug Options List](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-Debug-Options)
 - [AllTalk Diagnostics Tool](https://github.com/erew123/alltalk_tts/wiki/AllTalk-Diagnostics-Tool)
 - [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified)
