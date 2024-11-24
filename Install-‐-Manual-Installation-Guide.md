@@ -1,11 +1,13 @@
 This guide provides detailed manual installation instructions for AllTalk TTS version 2 on **Windows**, **Linux**, and **Mac** (theoretical) platforms.
 
-**It is preferable to use `Atsetup.bat` or `Atsetup.sh` as detailed in the Quick Setup Guides as this will perform all the below steps automatically:**
+**⚡ It is preferable to use `Atsetup.bat` or `Atsetup.sh` as detailed in the Quick Setup Guides ⚡**<br>
+**⚡ as this will perform all the below steps automatically & build a correct Python environment. ⚡**
 
    - [Quick Setup - Standalone - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Standalone-Installation)<br>
    - [Quick Setup - For TGWUI - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Text%E2%80%90generation%E2%80%90webui-Installation)
 
-**I do not test AllTalk in custom built Python environments and due to the complexity of different Python environments I cannot support them to any great extent, as there are far too many moving parts.**
+**⚡ I do not test AllTalk in custom built Python environments and due to the complexity of different ⚡**<br>
+**⚡ Python environments I cannot support them to any great extent, as there are far too many moving parts. ⚡**
 
 ---
 
