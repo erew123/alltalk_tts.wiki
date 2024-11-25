@@ -14,6 +14,11 @@ This guide will help you set up and run AllTalk TTS on Google Colab without need
    - Once the notebook is open in Colab, go to "File" > "Save a copy in Drive".
    - This creates a copy of the notebook in your Google Drive, allowing you to run and modify it.
 
+4. **Pick your "runtime" type (server type)**
+    - On the free tier, you will want to pick a Python3 environment with a T4 GPU. CPU works too, but will be very slow with some TTS engines.
+![image](https://github.com/user-attachments/assets/b06e9539-a994-4e4d-8214-b14775eed22e)
+
+
 ## Running AllTalk TTS
 
 1. **Install Server Requirements**
@@ -44,3 +49,16 @@ This guide will help you set up and run AllTalk TTS on Google Colab without need
 - For long-running tasks, consider using Colab Pro or a local installation for more stability.
 - Always check the [AllTalk TTS GitHub repository](https://github.com/erew123/alltalk_tts) for the most up-to-date version of the Colab notebook and any additional instructions.
 - This notebook requires a GPU runtime. If you're not allocated a GPU, you may need to try again later or consider using Colab Pro for more consistent GPU access.
+
+## Known Errors
+- For some some reason the 1st TTS generation in the Gradio interface will stutter the first second of the playback.
+- There will be a message as the server loads up about Trition. This is ignorable and looks like the following:
+```
+2024-11-25 01:49:46.199892: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:485] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2024-11-25 01:49:46.220859: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:8454] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2024-11-25 01:49:46.226850: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1452] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2024-11-25 01:49:46.242405: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2024-11-25 01:49:47.930435: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+```
+
