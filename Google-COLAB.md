@@ -16,6 +16,7 @@ This guide will help you set up and run AllTalk TTS on Google Colab without need
 
 4. **Pick your "runtime" type (server type)**
     - On the free tier, you will want to pick a Python3 environment with a T4 GPU. CPU works too, but will be very slow with some TTS engines.
+
 ![image](https://github.com/user-attachments/assets/b06e9539-a994-4e4d-8214-b14775eed22e)
 
 
