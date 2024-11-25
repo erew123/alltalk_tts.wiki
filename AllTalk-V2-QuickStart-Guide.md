@@ -50,6 +50,7 @@ This is where you control TTS engine selection and model loading:
 
 > **Tip**: This is the interface where you can control which TTS Engine or which of its models is loaded, however you will need to download some models for each TTS engine. To do this, head into the TTS Engine Settings tab (Number 5 down below) and select the TTS Engine you want to work with. In there you can look over the details of each TTS engine, how it works, setup specific settings and also download the known model files for it.
 
+> **Tip**: Each page has help information on it. Expand the accordions at the bottom of each page for help on that page. 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ca493d52-1446-4026-b8e8-4c8816e57258" alt="image" width="1000">
