@@ -1,4 +1,4 @@
-This guide will help you set up and run AllTalk TTS on Google Colab without needing to install anything on your local machine.
+This guide will help you set up and run AllTalk TTS on Google Colab without needing to install anything on your local machine. Please note that Google Colab setup's will just download Piper as a base model and you will need to download other TTS Engine's model files in the Gradio interface as needed.
 
 ## Setup Instructions
 
