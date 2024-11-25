@@ -47,6 +47,7 @@ This is where you control TTS engine selection and model loading:
 5. **General**: In "Generate TTS" tab you can generate text-to-speech with all the available settings for the loaded TTS engine. Some TTS engines dont support all features, so some may be greyed out/unavailable for use.
 
 > **Note**: Loading an engine without downloading a compatible model/voice will result in an error at the console. 
+
 > **Tip**: This is the interface where you can control which TTS Engine or which of its models is loaded, however you will need to download some models for each TTS engine. To do this, head into the TTS Engine Settings tab and select the TTS Engine you want to work with. In there you can look over the details of each TTS engine, how it works, setup specific settings and also download the known model files for it.
 
 
