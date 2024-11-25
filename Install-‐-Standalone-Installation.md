@@ -47,6 +47,8 @@ Depending on your Linux distribution, you'll need to install some packages for A
 <summary><b>Windows Instructions</b></summary>
 <br>
 
+Do not install this inside another existing Python environments folder. 
+
 1. Open Command Prompt and navigate to your preferred directory:
    ```
    cd /d C:\path\to\your\preferred\directory
