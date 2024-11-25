@@ -204,6 +204,33 @@ After installing gcc and any necessary development libraries, remember to rerun 
 
 ---
 
+## Finetuning Issues
+
+#### 🟥 `The OrderedVocab you are attempting to save contains holes for indices [XXXX, XXXX], your vocabulary could be corrupted!`
+
+<details>
+<summary>Explanation and Fix</summary>
+
+This error typically occurs when something has been corrupted or interpreted incorrectly by the Transformers library (Huggingface) during dataset processing or within the model's `config.json` file.
+
+### Example Error:
+```
+The OrderedVocab you are attempting to save contains holes for indices [XXXX, XXXX], your vocabulary could be corrupted!
+```
+
+### Likely Cause:
+This is most likely due to an upstream issue in Coqui's scripts or Huggingface's Transformers library, where the dataset or vocabulary becomes misaligned.
+
+### Suggested Fix:
+The simplest solution is to **rebuild your training dataset** and try again. This usually resolves the issue.
+
+### Future Considerations:
+If this error becomes frequent, I will add extra validation checks into the finetuning process to inspect datasets for potential issues. However, since this is likely an upstream issue (involving third-party libraries), it may not be fully resolvable within AllTalk.
+
+</details>
+
+---
+
 ## General Issues
 
 #### 🟪 `torch.cuda.OutOfMemoryError`: CUDA out of memory error. Tried to allocate XXX MiB. GPU 0 has a total capacity of XXX GiB of which 0 bytes is free.
