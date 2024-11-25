@@ -1,5 +1,5 @@
 ## 🚨 Important 🚨
-### 🚨 Please read this statement on support & my availability [here](https://github.com/erew123/alltalk_tts/issues/377) before installing AllTalk🚨
+### 🚨Please read this statement on support & my availability [here](https://github.com/erew123/alltalk_tts/issues/377) before installing AllTalk🚨
 
 ## Prerequisites
 
