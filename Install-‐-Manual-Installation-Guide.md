@@ -139,7 +139,8 @@ xcode-select --install
 9. Install Faiss and FFmpeg:
    ```
    .\Scripts\conda install -y pytorch::faiss-cpu
-   .\Scripts\conds install -y conda-forge::ffmpeg=*=*gpl*
+   .\Scripts\conda install -y conda-forge::ffmpeg=*=*gpl*
+   .\Scripts\conda install -y -c conda-forge "ffmpeg=*=h*_*" --no-deps
    ```
 
 10. Navigate back to the alltalk_tts folder and install requirements:
@@ -229,6 +230,7 @@ xcode-select --install
    ```
    conda install -y pytorch::faiss-cpu
    conda install -y -c conda-forge "ffmpeg=*=*gpl*"
+   conda install -y -c conda-forge "ffmpeg=*=h*_*" --no-deps
    ```
 
 10. Navigate back to the alltalk_tts folder and install requirements:
