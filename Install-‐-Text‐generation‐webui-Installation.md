@@ -1,4 +1,4 @@
-This guide provides quick setup instructions for installing AllTalk TTS version 2 as an extension for Text-generation-webui (TGWUI) on **Windows** and **Linux** platforms.
+This guide provides quick setup instructions for installing AllTalk TTS version 2 **INTO** Text-generation-webui (TGWUI) on **Windows** and **Linux** platforms. If you are not using TGWUI, not wanting to install AllTalk into TGWUI's Python environment or don't know what TGWUI even is, then you are on the wrong installation guide.
 
 **Note for Existing AllTalk V1 Users** - If you have an existing AllTalk installation, you'll need to rename your old `alltalk_tts` folder or install this version in a different location. A fresh install is currently required due to necessary Python environment rebuilding.
 
