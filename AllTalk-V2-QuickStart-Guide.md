@@ -11,7 +11,7 @@ For more in depth information, check out the [AllTalk Wiki](https://github.com/e
 - **`start_finetune`** - Starts the finetuning process.
 - **`start_diagnostics`** - Generates a diagnostics file for troubleshooting.
 
-After running `start_alltalk`, the application will display key details in the console, including update status, API address, and Gradio links.
+After running `start_alltalk`, the application will display key details in the console, including update status, API address, and Gradio links to open up the main web user interface.
 
 ---
 
