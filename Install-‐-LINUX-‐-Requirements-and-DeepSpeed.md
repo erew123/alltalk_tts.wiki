@@ -2,12 +2,12 @@ Depending on your Linux distribution, you'll need to install some packages for A
 
 - **Debian-based systems (e.g., Ubuntu):**
   ```
-  sudo apt install libaio-dev espeak-ng ffmpeg gcc g++
+  sudo apt install libaio-dev espeak-ng gcc g++
   ```
 
 - **RPM-based systems (e.g., CentOS, Fedora):**
   ```
-  sudo yum install libaio-devel espeak-ng ffmpeg gcc g++
+  sudo yum install libaio-devel espeak-ng gcc g++
   ```
 
 ## DeepSpeed Installation
