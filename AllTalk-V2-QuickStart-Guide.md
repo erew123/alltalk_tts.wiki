@@ -19,7 +19,7 @@ After running `start_alltalk`, the application will display key details in the c
 
 ### Key Console/Terminal Details:
 
-- **GitHub Updated**: Shows the last update date. Pull new changes by running `git pull`.
+- **GitHub Updated**: Shows the last update date. Pull new changes by running `git pull` & use `atsetup` to update the installation requirements as things may have changed and new versions of things needed.
 - **API Address**: `127.0.0.1:7851` - the API endpoint for TTS calls and a basic web interface.
 - **Gradio Interface**: 
   - **Light Mode**: [127.0.0.1:7852](http://127.0.0.1:7852)
