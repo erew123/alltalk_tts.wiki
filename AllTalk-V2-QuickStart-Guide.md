@@ -142,7 +142,7 @@ In here you can set the custom settings for each TTS engine that AllTalk works w
 * **Coqui VITS**: **Individual single voice model files**. Multi-language (depends on the voice model file).
 
 > 💡 **Tip**: Information on each TTS engine is available in the Gradio Interface for each model.<br>
-> 💡 **Tip**: Links to the original TTS engine developers is on the chart above, if you want more detailed information on their TTS engine.<br>
+> 💡 **Tip**: For more detailed information, links to the TTS engine developers websites are on the chart above.<br>
 
 ---
 
