@@ -18,8 +18,6 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [Google Colab](https://github.com/erew123/alltalk_tts/wiki/Google-COLAB)
 - [Manual Installation - Windows, Linux & Mac](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide)
 
----
-
 ## 📖 Quick Start User Guide - Getting Started 101
 
 - [AllTalk V2 QuickStart Guide](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-QuickStart-Guide)
