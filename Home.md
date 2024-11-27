@@ -31,10 +31,6 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [TTS Generator](https://github.com/erew123/alltalk_tts/wiki/TTS-Generator) (Bulk TTS generation)
 - [SSL Proxy/HTTPS Certificates](https://github.com/erew123/alltalk_tts/wiki/AllTalk-SSL-Proxy-System-%E2%80%90-Technical-Guide)
 
-## 📖 XTTS Finetuning Guides (Coqui TTS XTTS)
-- [XTTS Model Finetuning Guide (Simple Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version))
-- [XTTS Model Finetuning Guide (Advanced Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version))
-
 ## 📖 3rd Party integrations
 - [Amica with AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/Amica-with-AllTalk-V2)
 - [Home Assistant](https://github.com/erew123/alltalk_tts/wiki/Home-Assistant-Integration)
@@ -43,15 +39,9 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [SillyTavern Extension](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
 - [Text-generation-webui Remote Extension](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension)
 
-## 📖 API Documentation
-- [Best Practices AllTalk API Integration](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Best-Practices-AllTalk-API-Integration)
-- [Global Settings > API Defaults Explanation](https://github.com/erew123/alltalk_tts/wiki/Global-Settings---API-Defaults-Explanation)
-- [Control and Configuration API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Control-and-Configuration-API)
-- [OpenAI V1 Speech Compatible Endpoint](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
-- [Server & TTS Engine Status API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Server-&-TTS-Engine-Status-API)
-- [Standard TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Standard-TTS-Generation-API)
-  - [TTS Request Flowchart](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-TTS-Request-Flowchart)
-- [Streaming TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Streaming-TTS-Generation-API)
+## 📖 XTTS Finetuning Guides (Coqui TTS XTTS)
+- [XTTS Model Finetuning Guide (Simple Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version))
+- [XTTS Model Finetuning Guide (Advanced Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version))
 
 ## 📖 Support & Help
 - [FAQ, Quirks & General Questions](https://github.com/erew123/alltalk_tts/wiki/FAQ,-Quirks-&-General-Questions)
@@ -63,3 +53,13 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
     - [Configuration File: `confignew.json`](https://github.com/erew123/alltalk_tts/wiki/Configuration-File:-confignew.json)
     - [Configuration File: `tts_engines.json`](https://github.com/erew123/alltalk_tts/wiki/Configuration-File:-tts_engines.json)
 - [Understanding Python Environments](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified)
+
+## 📖 API Documentation
+- [Best Practices AllTalk API Integration](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Best-Practices-AllTalk-API-Integration)
+- [Global Settings > API Defaults Explanation](https://github.com/erew123/alltalk_tts/wiki/Global-Settings---API-Defaults-Explanation)
+- [Control and Configuration API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Control-and-Configuration-API)
+- [OpenAI V1 Speech Compatible Endpoint](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
+- [Server & TTS Engine Status API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Server-&-TTS-Engine-Status-API)
+- [Standard TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Standard-TTS-Generation-API)
+  - [TTS Request Flowchart](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-TTS-Request-Flowchart)
+- [Streaming TTS Generation API](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Streaming-TTS-Generation-API)
