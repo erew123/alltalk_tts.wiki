@@ -26,9 +26,10 @@ curl: (35) schannel: next InitializeSecurityContext failed: CRYPT_E_NO_REVOCATIO
 ### Explanation:
 The error `CRYPT_E_NO_REVOCATION_CHECK` typically means:
 1. **System Clock Issues**: An incorrect time or timezone on your machine can prevent certificate validation.
-2. **Outdated Root Certificates**: Your machine’s root certificates may need updating.
-3. **Network or Firewall Restrictions**: If the system cannot contact the Certificate Authority (CA) to confirm the certificate’s validity, the check may fail.
-4. **Internet Connection Problems**: Temporary internet issues or restricted network settings can also prevent successful communication with the CA.
+2. **Outdated version of CURL**: Some older versions of CURL need updating,
+3. **Outdated Root Certificates**: Your machine’s root certificates may need updating.
+4. **Network or Firewall Restrictions**: If the system cannot contact the Certificate Authority (CA) to confirm the certificate’s validity, the check may fail.
+5. **Internet Connection Problems**: Temporary internet issues or restricted network settings can also prevent successful communication with the CA.
 
 ### Troubleshooting Steps
 1. **Ensure Correct System Time and Date**  
