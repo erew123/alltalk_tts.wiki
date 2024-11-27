@@ -151,7 +151,7 @@ In here you can set the custom settings for each TTS engine that AllTalk works w
 AllTalk organizes files in the following structure:
 
 ```
-alltalk_tts/
+📁 alltalk_tts/
     ├── 📁 .GitHub/                 # Git's version management tracking folder
     ├── 📁 alltalk_environment/     # AllTalk's Python environment folder
     ├── 📁 finetune/                # Coqui XTTS finetuning dataset files
