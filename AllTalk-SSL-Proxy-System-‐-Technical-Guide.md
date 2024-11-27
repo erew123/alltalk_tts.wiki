@@ -106,9 +106,7 @@ For production use, obtain certificates from trusted Certificate Authorities:
 ## Advanced Configuration
 The proxy system allows separate configuration for API and Gradio endpoints:
 - Independent port selection
-- Separate SSL certificate assignments
 - Individual enable/disable controls
-- Different IP binding options
 
 ## Security Considerations
 - SSL termination happens at proxy level
@@ -180,10 +178,10 @@ Remember: This proxy system is a technical tool for specific use cases. If you'r
 1. Click "Save Configuration" to apply settings
 2. Click "Start Service"
 3. Check "Status" output for:
+
    ```
-   Proxy Server: Running
-   API Endpoint: Active
-   Gradio Endpoint: Active
+   [AllTalk PRX] Gradio HTTP Proxy : From 0.0.0.0:444 -> 127.0.0.1:7852 is now active.
+   [AllTalk PRX] API HTTP Proxy    : From 0.0.0.0:443 -> 127.0.0.1:7851 is now active.
    ```
 
 ## Verifying Operation
