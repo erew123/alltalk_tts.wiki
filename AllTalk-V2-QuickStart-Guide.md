@@ -190,6 +190,8 @@ AllTalk organizes files in the following structure:
 
 ```
 
+> 💡 **Tip**: Pay attention to the folders marked with 🚨 as these will be important for using the TTS engines.<br>
+
 ---
 
 ## 7. Additional Information
