@@ -32,7 +32,7 @@ Depending on your Linux distribution, you'll need to install some packages for A
 <br><br>
 </details>
 
-⚠️ **Warning**: Don't use dashes or spaces in your folder path (e.g. avoid `my folder-is-this/alltalk_tts-main`)<br>
+⚠️ **Warning**: Don't use dashes or spaces in your folder path (e.g. avoid `my folder-is-this/alltalk_tts-main`<br>
 ⚠️ **Warning**: During installation **24GB** of free disk space is need. This will reduce to **10GB** at the end of installation.
 
 ---
