@@ -37,16 +37,24 @@ After running **`start_alltalk`**, the application will display key details in t
 There are multiple areas to AllTalks Gradio web user interface. The primary areas of interest are:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a43b600c-424d-4521-ba5c-cd5d5b0aec2f" alt="image" width="1000">
+  <img src="https://github.com/user-attachments/assets/1b0605fc-878f-4d1e-92fa-3a48b40aea24" alt="image" width="1000">
 </p>
 
 > - **Generation Tab** - In here you can generate TTS and choose which TTS Engine is loaded/Set along with the model its using
 >   - Some TTS Engines do **not** have multiple model files, as their actual voice files are the models.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bff01e68-85ce-4a81-a806-47b195ad9abb" alt="image" width="1000">
+</p>
+
 > - **Global Settings** - In here you can configure/manage many features that are core to AllTalk. 
 >   - Some feature/settings will be only for advanced users or specific use cases.
 >   - You can tweak lots of settings to change the behaviour or AllTalk.
 >   - If you wish to use RVC voices, you need to Enable it in the `RVC Settings Tab`.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/db195427-a13b-4010-bac1-db4530cae64b" alt="image" width="1000">
+</p>
 
 > - **TTS Engine Settings** - In here you can make changes to each TTS engine, download its model files & find help about that TTS engine.
 >   - Typically you will want to download/setup your chosen TTS engine when you have freshly installed AllTalk.
@@ -54,7 +62,7 @@ There are multiple areas to AllTalks Gradio web user interface. The primary area
 >   - An overview page for each TTS engine can also be found here, along with links to the Developer of that TTS engine.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b4bf7aa8-a8ad-4610-acb5-a141f5fadb4b" alt="image" width="1000">
+  <img src="https://github.com/user-attachments/assets/762d6dea-89c4-43ce-92f1-2651aec6f980" alt="image" width="1000">
 </p>
 
 > - **Help Accordions** - Throughout the AllTalk interface are expandable help accordions with information about the page you are on and its settings.
