@@ -43,6 +43,8 @@ There are multiple areas to AllTalks Gradio web user interface. The primary area
 > - **Generation Tab** - In here you can generate TTS and choose which TTS Engine is loaded/Set along with the model its using
 >   - Some TTS Engines do **not** have multiple model files, as their actual voice files are the models.
 
+---
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/bff01e68-85ce-4a81-a806-47b195ad9abb" alt="image" width="1000">
 </p>
@@ -52,6 +54,8 @@ There are multiple areas to AllTalks Gradio web user interface. The primary area
 >   - You can tweak lots of settings to change the behaviour or AllTalk.
 >   - If you wish to use RVC voices, you need to Enable it in the `RVC Settings Tab`.
 
+---
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/db195427-a13b-4010-bac1-db4530cae64b" alt="image" width="1000">
 </p>
@@ -60,6 +64,8 @@ There are multiple areas to AllTalks Gradio web user interface. The primary area
 >   - Typically you will want to download/setup your chosen TTS engine when you have freshly installed AllTalk.
 >   - If you wish to install your own models/voices for a TTS engine, you can read that engines documentation here.
 >   - An overview page for each TTS engine can also be found here, along with links to the Developer of that TTS engine.
+
+---
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/762d6dea-89c4-43ce-92f1-2651aec6f980" alt="image" width="1000">
