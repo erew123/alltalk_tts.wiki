@@ -1,12 +1,12 @@
 The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not be applicable to **AllTalk V1**
 
-## 📖 Installation
+## 📖 General Installation Options
 
 **Installation Options**
-- [Quick Setup - Standalone - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Standalone-Installation)
-- [Quick Setup - For TGWUI - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Text%E2%80%90generation%E2%80%90webui-Installation)
-- [Google Colab](https://github.com/erew123/alltalk_tts/wiki/Google-COLAB)
-- [Manual Installation - Windows, Linux & Mac](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide)
+- [Quick Setup - Standalone For Most Users - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Standalone-Installation)
+- [Quick Setup - For Users of Text Generation Webui - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Text%E2%80%90generation%E2%80%90webui-Installation)
+
+---
 
 **General System Requirements Guides**
 - [Linux - Requirements & DeepSpeed](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-LINUX-%E2%80%90-Requirements-and-DeepSpeed)
@@ -14,6 +14,15 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
   - [Git](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Git)
   - [Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
   - [Python C & SDK Requirements](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Python-C-&-SDK-Requirements)
+
+---
+
+**Other/Alternative Installation Options**
+
+- [Google Colab](https://github.com/erew123/alltalk_tts/wiki/Google-COLAB)
+- [Manual Installation - Windows, Linux & Mac](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide)
+
+---
 
 ## 📖 Quick Start User Guide - Getting Started 101
 
