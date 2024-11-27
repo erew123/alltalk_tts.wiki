@@ -126,7 +126,7 @@ In here you can set the custom settings for each TTS engine that AllTalk works w
 
 ### Currently Available TTS Engines
 
-| Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Clone |
+| Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Voice Clone |
 |-------------------------------------------|-----------|-------|-------|--------|-----------|-----------|----------|------|-------------|-------|
 | [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes   | No     | *Yes       | No        | Yes      | No   | Yes         | Yes     |
 | [Parler-TTS](https://github.com/huggingface/parler-tts) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | No    |
