@@ -128,11 +128,11 @@ In here you can set the custom settings for each TTS engine that AllTalk works w
 
 | Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Voice Clone |
 |-------------------------------------------|-----------|-------|-------|--------|-----------|-----------|----------|------|-------------|-------|
-| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes   | No     | *Yes       | No        | Yes      | No   | Yes         | Yes     |
+| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes   | No     | *Yes       | No        | Yes      | No   | Yes         | **Yes**     |
 | [Parler-TTS](https://github.com/huggingface/parler-tts) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | No    |
 | [Piper](https://github.com/rhasspy/piper) | No        | No    | Yes   | No     | *No        | No        | No       | No   | Yes         | No   |
 | [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No    | No     | *No        | No        | Yes      | No   | Yes         | No   |
-| [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | Yes  |
+| [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | **Yes**  |
 
 #### Notes
 * **F5-TTS**: **Voice Cloning from an audio sample**. Supports only Chinese and English language.
