@@ -126,13 +126,13 @@ In here you can set the custom settings for each TTS engine that AllTalk works w
 
 ### Currently Available TTS Engines
 
-| Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Notes |
+| Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Clone |
 |-------------------------------------------|-----------|-------|-------|--------|-----------|-----------|----------|------|-------------|-------|
-| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes   | No     | *Yes       | No        | Yes      | No   | Yes         | *     |
-| [Parler-TTS](https://github.com/huggingface/parler-tts) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | **    |
-| [Piper](https://github.com/rhasspy/piper) | No        | No    | Yes   | No     | *No        | No        | No       | No   | Yes         | ***   |
-| [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No    | No     | *No        | No        | Yes      | No   | Yes         | ***   |
-| [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | ****  |
+| [F5-TTS](https://github.com/SWivid/F5-TTS) | No        | No    | Yes   | No     | *Yes       | No        | Yes      | No   | Yes         | Yes     |
+| [Parler-TTS](https://github.com/huggingface/parler-tts) | No        | No    | No    | No     | No        | No        | Yes      | No   | Yes         | No    |
+| [Piper](https://github.com/rhasspy/piper) | No        | No    | Yes   | No     | *No        | No        | No       | No   | Yes         | No   |
+| [Coqui VITS](https://github.com/coqui-ai/TTS) | No        | No    | No    | No     | *No        | No        | Yes      | No   | Yes         | No   |
+| [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | Yes  |
 
 #### Notes
 * **F5-TTS**: **Voice Cloning from an audio sample**. Supports only Chinese and English language.
