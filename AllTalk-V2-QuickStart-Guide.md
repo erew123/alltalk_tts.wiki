@@ -71,16 +71,15 @@ This is where you control which TTS engine AllTalk has loaded for generating TTS
 
 > - **Change TTS Engine**: To switch between different TTS engines, go to "Generate TTS" > "Generate" tab.
 >   - **Swap TTS Engine**: Use the "Swap TTS Engine" button to select different TTS engines (e.g. XTTS, Piper, VITS).
->   - **Load Different Model**: Click "Load Different Model" to change the model for the chosen TTS engine.
-
-> 💡 **Tip**: To download models for each TTS Engine and manage each TTS Engines settings, go to the TTS Engine Settings tab/<br>
-> 💡 **Tip**: Voice cloning TTS engines store wav/mp3 files to be used for cloning in the `alltalk_tts/voices/` folder.<br>
-> 💡 **Tip**: RVC will not be enabled until you Enable it in the `Global Settings > RVC Settings` area.<br>
+>   - **Load Different Model**: Click "Load Different Model" to change the model for the chosen TTS engine
 
 > - **Advanced Engine/Model settings**: This is where you can control/change other settings like TTS speed, language etc.
 >   - The settings here will change depending on what the currently loaded TTS engine supports. Some features may be greyed out.
 
-> 💡 **Tip**: Click the **Refresh Server Settings** button to update all the voice lists etc.
+> 💡 **Tip**: Click the **Refresh Server Settings** button to update all the voice lists etc.<br>
+> 💡 **Tip**: Download models for each TTS Engine and manage each TTS Engines settings, go to the TTS Engine Settings tab/<br>
+> 💡 **Tip**: Voice cloning TTS engines store wav/mp3 files to be used for cloning in the `alltalk_tts/voices/` folder.<br>
+> 💡 **Tip**: RVC will not be enabled until you Enable it in the `Global Settings > RVC Settings` area.<br>
 
 ---
 
