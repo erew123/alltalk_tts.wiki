@@ -124,6 +124,7 @@ In here you can set the custom settings for each TTS engine that AllTalk works w
 3. **Default Settings**: Set default parameters, including temperature, pitch, and repetition.
 4. **Engine Help**: Instructions on using each engine, managing models, and troubleshooting.
 
+### Currently Available TTS Engines
 
 | Model                                     | DeepSpeed | Pitch | Speed | RepPen | MultiLang | Streaming | Low VRAM | Temp | Multi Model | Notes |
 |-------------------------------------------|-----------|-------|-------|--------|-----------|-----------|----------|------|-------------|-------|
