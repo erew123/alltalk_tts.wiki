@@ -155,7 +155,7 @@ alltalk_tts/
     ├── 📁 .GitHub/                 # Git's version management tracking folder
     ├── 📁 alltalk_environment/     # AllTalk's Python environment folder
     ├── 📁 finetune/                # Coqui XTTS finetuning dataset files
-    ├── 📁 models/                  # Engines model files are stored in here
+    ├── 📁 models/                  # 🚨 TTS Engines model files are stored in here
     │   ├── 📁 f5tts/               # F5-TTS's TTS' model files/folders
     │   ├── 📁 piper/               # Piper TTS's voice files/folders
     │   ├── 📁 xtts/                # Parler's model files/folders
@@ -170,8 +170,8 @@ alltalk_tts/
     │   ├── 📁 requirements/        # Requirement files
     │   ├── 📁 TGWUI Extension/     # TGWUI remote extension
     │   └── 📁 tts_engines/         # Individual TTS engine's core code
-    │       ├── tts_engines.json # TTS engine configuration file
-    │       ├── new_engines.json # New TTS engine configuration file
+    │       ├── 🗎 tts_engines.json  # TTS engine configuration file
+    │       ├── 🗎 new_engines.json  # New TTS engine configuration file
     │       ├── 📁 f5tts/
     │       ├── 📁 parler/
     │       ├── 📁 piper/
@@ -179,14 +179,14 @@ alltalk_tts/
     │       ├── 📁 template-tts-engine/ # Template code for adding a new TTS engine
     │       ├── 📁 vits/
     │       └── 📁 xtts/
-    ├── 📁 voices/                  # Audio samples for voice cloning engines are stored in here.
-    ├── 📁 outputs/                 # TTS output audio files
-    ├── confignew.json           # AllTalk's central configuration file
-    ├── atsetup.bat              # Windows setup file
-    ├── atsetup.sh               # Linux setup file
-    ├── Other Files...
-    ├── script.py                # Main start-up script
-    └── tts_server.py            # Engine management script
+    ├── 📁 voices/                  # 🚨 Audio samples for voice cloning engines are stored in here.
+    ├── 📁 outputs/                 # 🚨 TTS output audio files
+    ├── 🗎 confignew.json            # AllTalk's central configuration file
+    ├── 🗎 atsetup.bat               # Windows setup file
+    ├── 🗎 atsetup.sh                # Linux setup file
+    ├── 🗎 etc...
+    ├── 🗎 script.py                 # Main start-up script
+    └── 🗎 tts_server.py             # Engine management script
 
 ```
 
