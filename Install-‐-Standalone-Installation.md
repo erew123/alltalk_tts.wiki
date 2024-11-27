@@ -32,8 +32,8 @@ Depending on your Linux distribution, you'll need to install some packages for A
 <br><br>
 </details>
 
-**Important**: Avoid using dashes or spaces in your folder path (e.g., avoid `my folder-is-this/alltalk_tts-main`) as this causes issues with Python.<br>
-**Important**: Installation will need about **24GB** of free disk space **while running the setup routine**. This will reduce to **10GB** at the end of installation.
+⚠️ **Warning**: Don't use dashes or spaces in your folder path (e.g. avoid `my folder-is-this/alltalk_tts-main`)<br>
+⚠️ **Warning**: During installation **24GB** of free disk space is need. This will reduce to **10GB** at the end of installation.
 
 ---
 
@@ -109,6 +109,7 @@ Do not install this inside another existing Python environments folder.
 
 ## Additional Notes
 
+- AllTalk QuickStart user guide is [Here](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-QuickStart-Guide)
 - **AllTalk V1 Users** A fresh install is required to move to AllTalk v2.
 - Known installation Errors & fixes are in the [Error-Messages-List Wiki](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
 - Some extra voices for F5-TTS & XTTS can be found [here](https://drive.google.com/file/d/1bYdZdr3L69kmzUN3vSiqZmLRD7-A3M47/view?usp=drive_link) and [here](https://drive.google.com/file/d/1CPnx1rpkuKvVj5fGr9OiUJHZ_e8DfTzP/view)
