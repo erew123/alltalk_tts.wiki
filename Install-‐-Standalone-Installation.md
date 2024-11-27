@@ -1,7 +1,7 @@
 ## 🚨 Important 🚨
 ### 🚨Please read this statement on [support & my availability](https://github.com/erew123/alltalk_tts/issues/377) before installing AllTalk🚨
 
-## Prerequisites
+## Prerequisites (Check You Have These)
 
 <details>
 <summary><b>Windows Prerequisites</b></summary>
