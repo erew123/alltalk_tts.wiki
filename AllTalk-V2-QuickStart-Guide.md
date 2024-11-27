@@ -61,7 +61,9 @@ There are multiple areas to AllTalks Gradio web user interface. The primary area
 >   - Some help/information isn't in the interface but on the [GitHub Wiki](https://github.com/erew123/alltalk_tts/wiki/) which you are on right now.
 >   - A Known errors and issues list is maintained on the GitHub Wiki [here](https://github.com/erew123/alltalk_tts/wiki/Error-Messages-List)
 
-### Generate TTS Tab
+---
+
+## 4. Generate TTS Tab
 
 This is where you control which TTS engine AllTalk has loaded for generating TTS & can generate basic TTS.
 
@@ -77,7 +79,7 @@ This is where you control which TTS engine AllTalk has loaded for generating TTS
 >   - The settings here will change depending on what the currently loaded TTS engine supports. Some features may be greyed out.
 
 > 💡 **Tip**: Click the **Refresh Server Settings** button to update all the voice lists etc.<br>
-> 💡 **Tip**: Download models for each TTS Engine and manage each TTS Engines settings, go to the TTS Engine Settings tab/<br>
+> 💡 **Tip**: Download models for each TTS Engine and manage each TTS Engines settings, go to the TTS Engine Settings tab<br>
 > 💡 **Tip**: Voice cloning TTS engines store wav/mp3 files to be used for cloning in the `alltalk_tts/voices/` folder.<br>
 > 💡 **Tip**: RVC will not be enabled until you Enable it in the `Global Settings > RVC Settings` area.<br>
 
@@ -85,16 +87,19 @@ This is where you control which TTS engine AllTalk has loaded for generating TTS
 
 ## 4. Global Settings
 
-Adjust global settings here. Examples include:
-
-- **Enable/Disable** audio transcoding to different file formats e.g MP3.
-- **Delete Old WAVs**: Automatically delete output TTS files older than a specified period on start-up.
-- **Adjust API settings**: Globally change the behaviour of how AllTalk responds to TTS generation requests.
-- **RVC Pipeline**: Enable in the "RVC Settings" tab if you need this feature and it will download the required models and set up the folders.
+Adjust AllTalk's central default behaviour and settings. Examples include:
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3befc9a9-bb0f-4fc4-93c5-c4a022d77b75" alt="image" width="1000">
 </p>
+
+> - **Audio Transcoding** Convert output audio to different file formats as TTS is generated e.g MP3, Ogg, Flac
+> - **Delete Old WAVs**: Automatically delete old generated TTS files on start-up.
+> - **Disk Space Use**: Find out how much disk space is being used and where it is being used.
+> - **RVC Pipeline**: Enable RVC and set its default settings in the "RVC Settings" tab.
+>   - Enabling RVC will download a few model files that it needs and also setup the `rvc_voices` folder where you can place RVC voice files for use.
+
+> ⚠️ **Warning**: Some features in the Global Settings may be for advanced uses or special cases. Whilst you cannot damage anything, you can affect/impact how AllTalk behaves. As such if you are uncertain what you are doing, please read the help for each section.
 
 ---
 
