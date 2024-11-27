@@ -20,13 +20,13 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [AllTalk V2 QuickStart Guide](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-QuickStart-Guide)
 
 ## 📖 AllTalk Features
+- [Current Features Request List](https://github.com/erew123/alltalk_tts/discussions/74)
 - [Low VRAM Option](https://github.com/erew123/alltalk_tts/wiki/Low-VRAM-Option)
 - [Multi Engine Manager](https://github.com/erew123/alltalk_tts/wiki/Multi-Engine-Manager) (Simultaneous TTS requests & Queue system)
 - [Narrator Function](https://github.com/erew123/alltalk_tts/wiki/Narrator-Function)
 - [RVC (Retrieval-based Voice Conversion)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
 - [TTS Generator](https://github.com/erew123/alltalk_tts/wiki/TTS-Generator) (Bulk TTS generation)
 - [SSL Proxy/HTTPS Certificates](https://github.com/erew123/alltalk_tts/wiki/AllTalk-SSL-Proxy-System-%E2%80%90-Technical-Guide)
-- [Current Features Request List](https://github.com/erew123/alltalk_tts/discussions/74)
 
 ## 📖 XTTS Finetuning Guides (Coqui TTS XTTS)
 - [XTTS Model Finetuning Guide (Simple Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version))
