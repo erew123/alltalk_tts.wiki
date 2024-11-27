@@ -15,7 +15,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
   - [Espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
   - [Python C & SDK Requirements](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Python-C-&-SDK-Requirements)
 
-## 📖 Quick Start User Guide/Getting Started 101
+## 📖 Quick Start User Guide - Getting Started 101
 
 - [AllTalk V2 QuickStart Guide](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-QuickStart-Guide)
 
