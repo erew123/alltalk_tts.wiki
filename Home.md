@@ -2,7 +2,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 
 ## 📖 General Installation Options
 
-**Installation Options**
+**Typical Installation Options**
 - [Quick Setup - Standalone For Most Users - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Standalone-Installation)
 - [Quick Setup - For Users of Text Generation Webui - Windows & Linux](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Text%E2%80%90generation%E2%80%90webui-Installation)
 
