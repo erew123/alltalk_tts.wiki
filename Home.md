@@ -19,7 +19,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 
 - [AllTalk V2 QuickStart Guide](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-QuickStart-Guide)
 
-## 📖 Features
+## 📖 AllTalk Features
 - [Low VRAM Option](https://github.com/erew123/alltalk_tts/wiki/Low-VRAM-Option)
 - [Multi Engine Manager](https://github.com/erew123/alltalk_tts/wiki/Multi-Engine-Manager) (Simultaneous TTS requests & Queue system)
 - [Narrator Function](https://github.com/erew123/alltalk_tts/wiki/Narrator-Function)
@@ -33,12 +33,12 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 - [XTTS Model Finetuning Guide (Advanced Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version))
 
 ## 📖 3rd Party integrations
+- [Amica with AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/Amica-with-AllTalk-V2)
 - [Home Assistant](https://github.com/erew123/alltalk_tts/wiki/Home-Assistant-Integration)
 - [Kobold Support](https://github.com/erew123/alltalk_tts/wiki/Kobold-Support)
 - [OpenAI API V1 Speech endpoint built into AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint)
 - [SillyTavern Extension](https://github.com/erew123/alltalk_tts/wiki/SillyTavern-Extension)
 - [Text-generation-webui Remote Extension](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension)
-- [Amica with AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/Amica-with-AllTalk-V2)
 
 ## 📖 API Documentation
 - [Best Practices AllTalk API Integration](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-Best-Practices-AllTalk-API-Integration)
