@@ -11,7 +11,7 @@
 
 ## 2. Console/Terminal Information & API
 
-After running **start_alltalk**, the application will display key details in the console, including Github update status, the API address that external applications can use to talk to AllTalk, and the Gradio links to open up the main AllTalk web user interface.
+After running **`start_alltalk`**, the application will display key details in the console, including Github update status, the API address that external applications can use to talk to AllTalk, and the Gradio links to open up the main AllTalk web user interface.
 
 ### Key Console/Terminal Details:
 
