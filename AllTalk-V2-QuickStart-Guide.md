@@ -152,35 +152,35 @@ AllTalk organizes files in the following structure:
 
 ```
 alltalk_tts/
-    ├── .GitHub/                 # Git's version management tracking folder
-    ├── alltalk_environment/     # AllTalk's Python environment folder
-    ├── finetune/                # Coqui XTTS finetuning dataset files
-    ├── models/                  # Engines model files are stored in here
-    │   ├── f5tts/               # F5-TTS's TTS' model files/folders
-    │   ├── piper/               # Piper TTS's voice files/folders
-    │   ├── xtts/                # Parler's model files/folders
-    │   ├── rvc_base/            # RVC's core model files
-    │   ├── rvc_voices/          # RVC's voice models (where you can place them)
-    │   ├── xtts/                # Coqui XTTS's model files/folders
-    │   ├── vits/                # Coqui VITS's voice files/folders
+    ├── 📁 .GitHub/                 # Git's version management tracking folder
+    ├── 📁 alltalk_environment/     # AllTalk's Python environment folder
+    ├── 📁 finetune/                # Coqui XTTS finetuning dataset files
+    ├── 📁 models/                  # Engines model files are stored in here
+    │   ├── 📁 f5tts/               # F5-TTS's TTS' model files/folders
+    │   ├── 📁 piper/               # Piper TTS's voice files/folders
+    │   ├── 📁 xtts/                # Parler's model files/folders
+    │   ├── 📁 rvc_base/            # RVC's core model files
+    │   ├── 📁 rvc_voices/          # RVC's voice models (where you can place them)
+    │   ├── 📁 xtts/                # Coqui XTTS's model files/folders
+    │   ├── 📁 vits/                # Coqui VITS's voice files/folders
     │   └── etc.../
-    ├── system/                  
-    │   ├── espeak-ng/           # Windows installer for espeak-ng
-    │   ├── gradio_pages/        
-    │   ├── requirements/        # Requirement files
-    │   ├── TGWUI Extension/     # TGWUI remote extension
-    │   └── tts_engines/         # Individual TTS engine's core code
+    ├── 📁 system/                  
+    │   ├── 📁 espeak-ng/           # Windows installer for espeak-ng
+    │   ├── 📁 gradio_pages/        
+    │   ├── 📁 requirements/        # Requirement files
+    │   ├── 📁 TGWUI Extension/     # TGWUI remote extension
+    │   └── 📁 tts_engines/         # Individual TTS engine's core code
     │       ├── tts_engines.json # TTS engine configuration file
     │       ├── new_engines.json # New TTS engine configuration file
-    │       ├── f5tts/
-    │       ├── parler/
-    │       ├── piper/
-    │       ├── rvc/
-    │       ├── template-tts-engine/ # Template code for adding a new TTS engine
-    │       ├── vits/
-    │       └── xtts/
-    ├── voices/                  # Audio samples for voice cloning engines are stored in here.
-    ├── outputs/                 # TTS output audio files
+    │       ├── 📁 f5tts/
+    │       ├── 📁 parler/
+    │       ├── 📁 piper/
+    │       ├── 📁 rvc/
+    │       ├── 📁 template-tts-engine/ # Template code for adding a new TTS engine
+    │       ├── 📁 vits/
+    │       └── 📁 xtts/
+    ├── 📁 voices/                  # Audio samples for voice cloning engines are stored in here.
+    ├── 📁 outputs/                 # TTS output audio files
     ├── confignew.json           # AllTalk's central configuration file
     ├── atsetup.bat              # Windows setup file
     ├── atsetup.sh               # Linux setup file
