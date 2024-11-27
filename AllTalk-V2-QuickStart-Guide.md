@@ -116,7 +116,7 @@ Adjust AllTalk's central default behaviour and settings. Examples include:
 In here you can set the custom settings for each TTS engine that AllTalk works with. You can also download Models/Voices (some Engines are Voice cloning Model based and some are individual voice models). You can find out about each TTS engine and its settings. If you wish to use the [OpenAI compatible TTS endpoint](https://github.com/erew123/alltalk_tts/wiki/API-%E2%80%90-OpenAI-V1-Speech-Compatible-Endpoint), you can map the voices between what OpenAI's API uses and what the underlying TTS engine will use. 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6a882894-6cd1-4cb2-a614-191a35e6c285" alt="image" width="1000">
+  <img src="https://github.com/user-attachments/assets/09f73bc3-bff2-4fcc-8123-c2be1743e9df" alt="image" width="1000">
 </p>
 
 1. **Engine Information**: Detailed descriptions of each engine (F5-TTS, Piper, XTTS, Parler, etc.) and links to developer sites.
