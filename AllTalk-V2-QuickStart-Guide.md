@@ -85,7 +85,7 @@ This is where you control which TTS engine AllTalk has loaded for generating TTS
 
 ---
 
-## 4. Global Settings
+## 5. Global Settings
 
 Adjust AllTalk's central default behaviour and settings. Examples include:
 
@@ -103,7 +103,7 @@ Adjust AllTalk's central default behaviour and settings. Examples include:
 
 ---
 
-## 5. TTS Engine Settings
+## 6. TTS Engine Settings
 
 This section lets you configure each TTS engine individually:
 
@@ -132,37 +132,42 @@ This section lets you configure each TTS engine individually:
 
 ---
 
-## 6. Folder Structure
+## 7. Folder Structure
 
 AllTalk organizes files in the following structure:
 
 ```
 alltalk_tts/
-    ├── .GitHub/                 # Git's version management tracking
-    ├── alltalk_environment/     # Python packages for AllTalk
-    ├── finetune/                # XTTS finetuning dataset files
+    ├── .GitHub/                 # Git's version management tracking folder
+    ├── alltalk_environment/     # AllTalk's [Python environment folder](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified)
+    ├── finetune/                # Coqui XTTS finetuning dataset files
     ├── models/                  # Engines model files are stored in here
-    │   ├── f5tts/               # F5-TTS's model files/folders
-    │   ├── xtts/                # XTTS's model files/folders
+    │   ├── f5tts/               # F5-TTS's TTS' model files/folders
+    │   ├── piper/               # Piper TTS's voice files/folders
+    │   ├── xtts/                # Parler's model files/folders
+    │   ├── rvc_base/            # RVC's core model files
+    │   ├── rvc_voices/          # RVC's [voice models (where you can place them)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
+    │   ├── xtts/                # Coqui XTTS's model files/folders
+    │   ├── vits/                # Coqui VITS's voice files/folders
     │   └── etc.../
-    ├── system/                  # System components and config
-    │   ├── espeak-ng/           # Windows installer for espeak-ng
-    │   ├── gradio_pages/        # Gradio interface pages
+    ├── system/                  
+    │   ├── espeak-ng/           # Windows installer for [espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
+    │   ├── gradio_pages/        
     │   ├── requirements/        # Requirement files
-    │   ├── TGWUI Extension/     # TGWUI remote extension
-    │   └── tts_engines/         # TTS engines setup scripts
+    │   ├── TGWUI Extension/     # [TGWUI remote extension](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension)
+    │   └── tts_engines/         # Individual TTS engine's core code
     │       ├── tts_engines.json # TTS engine configuration file
     │       ├── new_engines.json # New TTS engine configuration file
     │       ├── f5tts/
     │       ├── parler/
     │       ├── piper/
     │       ├── rvc/
-    │       ├── template-tts-engine/
+    │       ├── template-tts-engine/ # Template code for adding a new TTS engine
     │       ├── vits/
     │       └── xtts/
-    ├── voices/                  # WAV samples for voice cloning
-    ├── outputs/                 # TTS output files
-    ├── confignew.json           # Main configuration file
+    ├── voices/                  # Audio samples for voice cloning engines are stored in here.
+    ├── outputs/                 # TTS output audio files
+    ├── confignew.json           # AllTalk's central configuration file
     ├── atsetup.bat              # Windows setup file
     ├── atsetup.sh               # Linux setup file
     ├── Other Files...
