@@ -135,10 +135,14 @@ In here you can set the custom settings for each TTS engine that AllTalk works w
 | [Coqui XTTS](https://github.com/coqui-ai/TTS) | Yes       | No    | Yes   | Yes    | Yes       | Yes       | Yes      | Yes  | Yes         | ****  |
 
 #### Notes
-* **F5-TTS**: Supports only Chinese and English voice cloning.
-* **Parler-TTS**: Likely English TTS generation only.
-* **Piper** and **Coqui VITS**: Language support depends on the model file loaded.
-* **Coqui XTTS**: Multi-language and voice cloning capability.
+* **F5-TTS**: **Voice Cloning from an audio sample**. Supports only Chinese and English language.
+* **Coqui XTTS**: **Voice Cloning from an audio sample**. Multi-language.
+* **Parler-TTS**: **Voices created by written text instructions**. English language only.
+* **Piper TTS**: **Individual single voice model files**. Multi-language (depends on the voice model file).
+* **Coqui VITS**: **Individual single voice model files**. Multi-language (depends on the voice model file).
+
+> 💡 **Tip**: Information on each TTS engine is available in the Gradio Interface for each model.<br>
+> 💡 **Tip**: Links to the original TTS engine developers is on the chart above, if you want more detailed information on their TTS engine.<br>
 
 ---
 
