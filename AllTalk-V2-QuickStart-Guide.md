@@ -139,22 +139,22 @@ AllTalk organizes files in the following structure:
 ```
 alltalk_tts/
     ├── .GitHub/                 # Git's version management tracking folder
-    ├── alltalk_environment/     # AllTalk's [Python environment folder](https://github.com/erew123/alltalk_tts/wiki/Understanding-Python-Environments-Simplified)
+    ├── alltalk_environment/     # AllTalk's Python environment folder
     ├── finetune/                # Coqui XTTS finetuning dataset files
     ├── models/                  # Engines model files are stored in here
     │   ├── f5tts/               # F5-TTS's TTS' model files/folders
     │   ├── piper/               # Piper TTS's voice files/folders
     │   ├── xtts/                # Parler's model files/folders
     │   ├── rvc_base/            # RVC's core model files
-    │   ├── rvc_voices/          # RVC's [voice models (where you can place them)](https://github.com/erew123/alltalk_tts/wiki/RVC-(Retrieval%E2%80%90based-Voice-Conversion))
+    │   ├── rvc_voices/          # RVC's voice models (where you can place them)
     │   ├── xtts/                # Coqui XTTS's model files/folders
     │   ├── vits/                # Coqui VITS's voice files/folders
     │   └── etc.../
     ├── system/                  
-    │   ├── espeak-ng/           # Windows installer for [espeak-ng](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-WINDOWS-%E2%80%90-Espeak%E2%80%90ng)
+    │   ├── espeak-ng/           # Windows installer for espeak-ng
     │   ├── gradio_pages/        
     │   ├── requirements/        # Requirement files
-    │   ├── TGWUI Extension/     # [TGWUI remote extension](https://github.com/erew123/alltalk_tts/wiki/Text%E2%80%90generation%E2%80%90webui-Remote-Extension)
+    │   ├── TGWUI Extension/     # TGWUI remote extension
     │   └── tts_engines/         # Individual TTS engine's core code
     │       ├── tts_engines.json # TTS engine configuration file
     │       ├── new_engines.json # New TTS engine configuration file
