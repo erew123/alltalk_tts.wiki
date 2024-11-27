@@ -37,7 +37,7 @@ Depending on your Linux distribution, you'll need to install some packages for A
 
 ---
 
-**Mac/Intel/AMD** This guide provides quick setup instructions for a standalone installation of AllTalk TTS version 2 on **Windows** and **Linux** platforms. Mac I am unable to test as I don't have a mac, so the [**manual instructions can be used for mac**](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide), but they are theoretical. AMD/Intel support is limited, please see the Discussion forums for anyone's experience with this. I also don't own an AMD or Intel card, so its hard to code/test. If someone wants to work on coding/testing, I would be more than happy for this. AllTalk/TTS Engines **should** default to CPU if no acceleration is available. Thanks
+**Mac/Intel/AMD** This guide provides quick setup instructions for a standalone installation of AllTalk TTS version 2 on **Windows** and **Linux** platforms. Mac I am unable to test as I don't have a mac, so the [**manual instructions can be attempted for mac**](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide), but they are theoretical. AMD/Intel support is limited, please see the Discussion forums for anyone's experience with this. I also don't own an AMD or Intel card, so its hard to code/test. If someone wants to work on coding/testing, I would be more than happy for this. AllTalk/TTS Engines **should** default to CPU if no acceleration is available. Thanks
 
 ---
 
