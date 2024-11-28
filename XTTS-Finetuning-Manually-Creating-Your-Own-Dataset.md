@@ -51,7 +51,7 @@ wavs/audio5.wav|You'll need about $30 to buy that.|projectname.
 
 ### Example: `metadata_eval.csv`
 
-The `metadata_eval.csv` contains data that will be used for evaluating the model’s performance. It should have the same format as the training CSV file, with three columns separated by pipes (`|`). Below is an example:
+The `metadata_eval.csv` contains data that will be used for evaluating the model’s performance. It should have the same format as the training CSV file, with three columns separated by pipes (`|`). An Eval file will typically list 10-15% of your total amount audio files and you should **not** cross pollinate audio files between the `eval` and the `train` CSV files (do not share the same audio clips between them). Below is an example:
 
 ```
 audio_file|text|speaker_name
