@@ -64,7 +64,7 @@ This guide and the template files may seem overwhelming at first glance, however
    - Loads in the selected TTS engine as a Class
    - Handles routing of TTS requests to the appropriate engine
    - Manages voice generation queues and system settings
-   - You **do not** need to touch or alter this file
+   - You **DO NOT** need to touch or alter this file
    - Location: `/alltalk_tts/`
 
 2. **Engine Layer (`model_engine.py`)**
