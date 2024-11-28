@@ -63,7 +63,7 @@ This guide describes how to integrate a new Text-to-Speech (TTS) engine into the
 
 ```
 
-1. **Core Server (`tts_server.py`)**
+1. **Core AllTalk Server (`tts_server.py`)**
    - Acts as the main interface between the web UI/API and TTS engines
    - Loads in the selected TTS engine as a Class
    - Handles routing of TTS requests to the appropriate engine
