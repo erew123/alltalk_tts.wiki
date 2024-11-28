@@ -37,17 +37,17 @@ The `metadata_train.csv` contains the main training dataset and should have thre
 
 ```
 audio_file|text|speaker_name
-audio1.wav|The quick brown fox jumps over the lazy dog.|The quick brown fox jumps over the lazy dog.
-audio2.wav|She said, "Good morning!" and waved.|She said good morning and waved.
-audio3.wav|It's 5 o'clock somewhere.|It is five o'clock somewhere.
-audio4.wav|The temperature today is 20°C.|The temperature today is twenty degrees Celsius.
-audio5.wav|You'll need about $30 to buy that.|You will need about thirty dollars to buy that.
+wavs/audio1.wav|The quick brown fox jumps over the lazy dog.|projectname.
+wavs/audio2.wav|She said, "Good morning!" and waved.|projectname.
+wavs/audio3.wav|It's 5 o'clock somewhere.|projectname.
+wavs/audio4.wav|The temperature today is 20°C.|projectname.
+wavs/audio5.wav|You'll need about $30 to buy that.|projectname.
 ```
 
 **Explanation of Rows**:
 1. **First Column**: The filename of the audio file located in the `wavs/` folder, e.g., `audio1.wav`.
 2. **Second Column**: The **raw transcription** that matches exactly what is spoken in the audio.
-3. **Third Column**: The **normalized transcription**, where items like numbers, currency, symbols, etc., are converted into their spoken equivalents.
+3. **Third Column**: The **Name of the person/project you wish to train** e.g. projectname
 
 ### Example: `metadata_eval.csv`
 
@@ -55,17 +55,17 @@ The `metadata_eval.csv` contains data that will be used for evaluating the model
 
 ```
 audio_file|text|speaker_name
-audio6.wav|How much is 5 plus 10?|How much is five plus ten.
-audio7.wav|It's 3 PM now.|It is three PM now.
-audio8.wav|They'll arrive at 7 o'clock.|They will arrive at seven o'clock.
-audio9.wav|My favorite year was 1995.|My favorite year was nineteen ninety-five.
-audio10.wav|The cat chased the mouse.|The cat chased the mouse.
+wavs/audio6.wav|How much is 5 plus 10?|projectname
+wavs/audio7.wav|It's 3 PM now.|projectname
+wavs/audio8.wav|They'll arrive at 7 o'clock.|projectname.
+wavs/audio9.wav|My favorite year was 1995.|projectname
+wavs/audio10.wav|The cat chased the mouse.|projectname
 ```
 
 **Explanation of Rows**:
 1. **First Column**: The filename of the audio file, e.g., `audio6.wav`.
 2. **Second Column**: The **raw transcription**, exactly as it is spoken in the audio file.
-3. **Third Column**: The **normalized transcription**, where numerical values and other non-standard speech elements are spelled out clearly.
+3. **Third Column**: The **Name of the person/project you wish to train** e.g. projectname
 
 ## **2. Preparing `metadata_train.csv` and `metadata_eval.csv`**
 
@@ -75,7 +75,7 @@ The two CSV files, `metadata_train.csv` and `metadata_eval.csv`, contain the mai
 - The CSV files should have **three columns** for each audio file. These columns are:
   1. **Audio Filename**: The name of the audio file.
   2. **Raw Transcription**: The exact text spoken in the audio.
-  3. **Normalized Transcription**: A version of the text that may be normalized (for example, numbers spelled out, symbols replaced with words). If you don’t have a special normalized version, use the same transcription as the raw one.
+  3. **Third Column**: The **Name of the person/project you wish to train** e.g. projectname
 
 First row in the CSV file should have the following text:
 ```
@@ -84,7 +84,7 @@ audio_file|text|speaker_name
 
 Ehen in each row in the CSV file should follow the format:
 ```
-<filename>|<raw transcription>|<normalized transcription>
+wavs/<filename>|<raw transcription>|<project name>
 ```
 Here, the **pipe (`|`)** character is used to separate each of these columns.
 
@@ -96,23 +96,20 @@ Here, the **pipe (`|`)** character is used to separate each of these columns.
 
 **Example of CSV Formatting:**
 - Correctly formatted rows:
-  1. `audio1.wav|The quick brown fox jumps over the lazy dog.|The quick brown fox jumps over the lazy dog.`
-  2. `audio2.wav|She said, "Hello there!"|She said hello there.`
-  3. `audio3.wav|It will cost $50.|It will cost fifty dollars.`
+  1. `wavs/audio1.wav|The quick brown fox jumps over the lazy dog.|projectname`
+  2. `wavs/audio2.wav|She said, "Hello there!"|projectname`
+  3. `wavs/audio3.wav|It will cost $50.|projectname`
 
 **Detailed Breakdown:**
 1. **Filename**: 
    - Should exactly match the `.wav` file located in the `wavs/` folder.
-   - Example: `audio1.wav`.
+   - Example: `wavs/audio1.wav`.
    
 2. **Raw Transcription**:
    - Represents exactly what is said in the audio file, including pauses, emphasis, and punctuation.
    - Use **natural punctuation** (commas, periods, dollar signs, etc.) to accurately transcribe the spoken words.
 
-3. **Normalized Transcription**:
-   - Represents the text in a more simplified or normalized way.
-   - For instance, numbers should be **spelled out** in words to ensure consistency.
-   - Example: Instead of "$50", use "fifty dollars". Instead of "2023", use "twenty twenty-three".
+3. **Project Name**:
 
 **Do’s and Don’ts for Preparing the CSV:**
 - **DO**:
@@ -139,13 +136,13 @@ Here, the **pipe (`|`)** character is used to separate each of these columns.
 - **Step 1**: Gather all `.wav` files and place them into the `wavs/` folder in your project directory.
 - **Step 2**: Use a **spreadsheet editor** (like Google Sheets or Excel) or a **text editor** (like Notepad++) to create your CSV files.
 - **Step 3**: Each row should contain:
-  - **Column 1**: The **filename** of the audio file (e.g., `audio1.wav`).
+  - **Column 1**: The **filename** of the audio file (e.g., `wavs/audio1.wav`).
   - **Column 2**: The **exact spoken text** from the audio (e.g., `Hello, how are you?`).
-  - **Column 3**: A **normalized version** of that text (e.g., `Hello how are you` or a similar simplified version).
-- **Step 4**: Save the file as a `.csv`, ensuring that each row follows the `<filename>|<raw transcription>|<normalized transcription>` pattern.
+  - **Column 3**: A **projectname** (e.g., `elonmusk`, `annefrank`, `myproject`).
+- **Step 4**: Save the file as a `.csv`, ensuring that each row follows the `<filename>|<raw transcription>|<project name>` pattern.
 - **Step 5**: If editing manually, make sure there are no extra spaces around the pipes and each row ends correctly without trailing columns or delimiters.
 
 **Example of How a Full Row Should Look:**
-- **Correct**: `audio1.wav|This is an example sentence.|This is an example sentence`
+- **Correct**: `audio1.wav|This is an example sentence.|projectname`
 - **Incorrect**: `audio1.wav|This is an example sentence|` (missing one column), or `audio1.wav, This is an example sentence, This is an example sentence` (incorrect use of commas instead of pipes).
 
