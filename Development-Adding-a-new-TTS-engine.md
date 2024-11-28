@@ -1,4 +1,4 @@
-# Comprehensive Guide to Integrating New TTS Engines into AllTalk
+# Guide to Integrating New TTS Engines into AllTalk
 
 ## Table of Contents
 
