@@ -61,12 +61,12 @@ This guide and the template files may seem overwhelming at first glance, however
 
 ### Simpified workflow
 You will copy the `template-tts-engine` folder to a new folder inside `tts_engines/`
-You will change the [engine_name] of `[engine_name]_settings_page` to match your new TTS engine name
+You will change the `[engine_name]` of `[engine_name]_settings_page` to match your new TTS engine name
 You will update:<br>
-- `model_engine.py` adding code to find models/voices/generate TTS/handle loading of models etc.
+- `model_engine.py` adding code to find models, voices, generate TTS, handle loading of models etc.
 - `model_settings.json` to store the settings about that TTS engine
-- `available_models.json` to store lists of all models or voice models that can be downloaded
-- `[engine_name]_settings_page` & `help_content.py` to present the UI, settings & help to the Gradio UI
+- `available_models.json` to store lists of all models or voice models that can be downloaded from the Gradio UI
+- `[engine_name]_settings_page` & `help_content.py` to present the TTS engines UI settings, model or voice model downloader, help sections etc to the Gradio UI
 - `new_engines.json` to import the engine on the AllTalk's next start-up
 
 💡 **Tip**: Most of the code and setup inside `model_engine.py`, `[engine_name]_settings_page` & `help_content.py` is pre-built and ready to go.
