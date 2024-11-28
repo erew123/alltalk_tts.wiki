@@ -9,7 +9,7 @@ This guide describes how to integrate a new Text-to-Speech (TTS) engine into the
 
 This guide and the template files may seem overwhelming at first glance, however, they have been designed to be as simple as possible to work with. This guide is quite large, but should be used as a reference point if ever needed. Additionally, the template files for adding a new engine contain instructions throughout and indicators where you should or shouldn't change code & also what that code would need to be e.g.
 
-![image](https://github.com/user-attachments/assets/30d3b9e9-b96f-4814-8e06-393f1e9def36)
+![image](https://github.com/user-attachments/assets/d04b1cc0-812f-4fff-9aaf-7c0fc4b674fa)
 
 💡 **Tip**: I highly suspect you will be able to copy/paste this help guide, the files you need to update & the new TTS engine's GitHub page into ChatGPT or similar and it will be able to help you through the entire process from start to finish.
 
