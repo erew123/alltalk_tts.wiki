@@ -22,6 +22,50 @@ This guide describes how to integrate a new Text-to-Speech (TTS) engine into the
 ### System Architecture
 AllTalk operates through several key components:
 
+### Directory Structure
+```
+📁 alltalk_tts/
+    ├── 📁 .GitHub/
+    ├── 📁 alltalk_environment/             # AllTalk's Python environment folder
+    ├── 📁 finetune/
+    ├── 📁 models/                          # 🚨 TTS Engines model files are stored in here
+    │   ├── 📁 f5tts/
+    │   ├── 📁 piper/
+    │   ├── 📁 xtts/
+    │   ├── 📁 rvc_base/
+    │   ├── 📁 rvc_voices/
+    │   ├── 📁 xtts/
+    │   ├── 📁 vits/
+    │   ├── 📁 [engine_name]/               # 🚨 Your new engine name's model files folder
+    │   └── etc.../
+    ├── 📁 system/                  
+    │   ├── 📁 .....        
+    │   ├── 📁 requirements/                # Requirement files
+    │   ├── 📁 TGWUI Extension/
+    │   └── 📁 tts_engines/                 # Individual TTS engine's core code
+    │       ├── 📁 f5tts/
+    │       ├── 📁 parler/
+    │       ├── 📁 piper/
+    │       ├── 📁 rvc/
+    │       ├── 📁 template-tts-engine/     # 🚨Template code for adding a new TTS engine
+    │       │    ├── model_engine.py
+    │       │    ├── model_settings.json
+    │       │    ├── help_content.py
+    │       │    ├── [engine_name]_settings_page.py
+    │       │    └── available_models.json
+    │       ├── 📁 vits/
+    │       ├── 📁 xtts/
+    │       ├── 🗎 tts_engines.json          # TTS engine configuration file
+    │       └── 🗎 new_engines.json          # New TTS engine configuration file
+    ├── 📁 voices/                          # Audio samples for voice cloning engines are stored in here.
+    ├── 📁 outputs/                         # TTS output audio files
+    ├── 🗎 confignew.json
+    ├── 🗎 etc...
+    ├── 🗎 script.py                         # Main start-up script
+    └── 🗎 tts_server.py                     # Engine management script
+
+```
+
 1. **Core Server (`tts_server.py`)**
    - Acts as the main interface between the web UI/API and TTS engines
    - Loads in the selected TTS engine as a Class
@@ -129,49 +173,6 @@ When integrating a new TTS engine, we need to:
    - Manages engine lifecycle
    - Location: `/system/tts_server.py`
 
-### Directory Structure
-```
-📁 alltalk_tts/
-    ├── 📁 .GitHub/
-    ├── 📁 alltalk_environment/             # AllTalk's Python environment folder
-    ├── 📁 finetune/
-    ├── 📁 models/                          # 🚨 TTS Engines model files are stored in here
-    │   ├── 📁 f5tts/
-    │   ├── 📁 piper/
-    │   ├── 📁 xtts/
-    │   ├── 📁 rvc_base/
-    │   ├── 📁 rvc_voices/
-    │   ├── 📁 xtts/
-    │   ├── 📁 vits/
-    │   ├── 📁 [engine_name]/               # 🚨 Your new engine name's model files folder
-    │   └── etc.../
-    ├── 📁 system/                  
-    │   ├── 📁 .....        
-    │   ├── 📁 requirements/                # Requirement files
-    │   ├── 📁 TGWUI Extension/
-    │   └── 📁 tts_engines/                 # Individual TTS engine's core code
-    │       ├── 📁 f5tts/
-    │       ├── 📁 parler/
-    │       ├── 📁 piper/
-    │       ├── 📁 rvc/
-    │       ├── 📁 template-tts-engine/     # 🚨Template code for adding a new TTS engine
-    │       │    ├── model_engine.py
-    │       │    ├── model_settings.json
-    │       │    ├── help_content.py
-    │       │    ├── [engine_name]_settings_page.py
-    │       │    └── available_models.json
-    │       ├── 📁 vits/
-    │       ├── 📁 xtts/
-    │       ├── 🗎 tts_engines.json          # TTS engine configuration file
-    │       └── 🗎 new_engines.json          # New TTS engine configuration file
-    ├── 📁 voices/                          # Audio samples for voice cloning engines are stored in here.
-    ├── 📁 outputs/                         # TTS output audio files
-    ├── 🗎 confignew.json
-    ├── 🗎 etc...
-    ├── 🗎 script.py                         # Main start-up script
-    └── 🗎 tts_server.py                     # Engine management script
-
-```
 
 ## 3. Template Files and Required Modifications
 ### model_engine.py Core Components
