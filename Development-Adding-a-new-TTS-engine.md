@@ -112,11 +112,11 @@ AllTalk operates through several key components:
 
 ### Simpified workflow
 You will update:<br>
-    - `model_engine.py` to find models/voices/generate TTS/handle loading of models etc.<br>
-    - `model_settings.json` to store the settings about that TTS engine<br>
-    - `available_models.json` to store lists of all models or voice models that can be downloaded<br>
-    - `[engine_name]_settings_page` & `help_content.py` to present the UI, settings & help to the Gradio UI<br>
-    - `new_engines.json` to import the engine on the AllTalk's next start-up<br>
+- `model_engine.py` to find models/voices/generate TTS/handle loading of models etc.
+- `model_settings.json` to store the settings about that TTS engine
+- `available_models.json` to store lists of all models or voice models that can be downloaded
+- `[engine_name]_settings_page` & `help_content.py` to present the UI, settings & help to the Gradio UI
+- `new_engines.json` to import the engine on the AllTalk's next start-up
 
 ### Integration Goals
 When integrating a new TTS engine, we need to:
