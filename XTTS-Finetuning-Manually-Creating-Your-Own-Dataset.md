@@ -2,7 +2,7 @@
 
 This guide will help you prepare and format your dataset for training a TTS model, ensuring that all files and folders are set up correctly for easy integration with the training pipeline.
 
-### **1. Directory Structure**
+## **1. Directory Structure**
 
 To start, create a structured directory for your TTS dataset. You will need a folder that contains all necessary files and subdirectories to properly organize your data.
 
@@ -67,7 +67,7 @@ audio10.wav|The cat chased the mouse.|The cat chased the mouse.
 2. **Second Column**: The **raw transcription**, exactly as it is spoken in the audio file.
 3. **Third Column**: The **normalized transcription**, where numerical values and other non-standard speech elements are spelled out clearly.
 
-### **2. Preparing `metadata_train.csv` and `metadata_eval.csv`**
+## **2. Preparing `metadata_train.csv` and `metadata_eval.csv`**
 
 The two CSV files, `metadata_train.csv` and `metadata_eval.csv`, contain the main dataset information, with details about each audio file and its transcription.
 
@@ -126,7 +126,7 @@ Here, the **pipe (`|`)** character is used to separate each of these columns.
   - Do not add any extra columns or data outside the three required columns.
   - Avoid leaving **any column empty**. If there is no specific normalized transcription, just copy the raw transcription.
 
-### **3. Common Formatting Mistakes to Avoid**
+## **3. Common Formatting Mistakes to Avoid**
 
 1. **Incorrect Number of Pipes**: There should be **exactly two pipes (`|`)** in each row—one between each of the three columns. If there are more or fewer pipes, the CSV file will not be parsed correctly.
   
@@ -134,7 +134,7 @@ Here, the **pipe (`|`)** character is used to separate each of these columns.
 
 3. **Excel Issues**: If you are using Excel to edit the CSV, it might not support using `|` as a delimiter by default. You may need to specify this when importing or exporting the data. Alternatively, you can use a plain text editor like **Notepad** or **VS Code** to manually check the format.
 
-### **4. Example Walkthrough for Creating CSV Files**
+## **4. Example Walkthrough for Creating CSV Files**
 
 - **Step 1**: Gather all `.wav` files and place them into the `wavs/` folder in your project directory.
 - **Step 2**: Use a **spreadsheet editor** (like Google Sheets or Excel) or a **text editor** (like Notepad++) to create your CSV files.
