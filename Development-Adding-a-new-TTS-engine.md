@@ -106,7 +106,7 @@ This guide and the template files may seem overwhelming at first glance, however
 
 6. **Auto add a new TTS engine to AllTalk (`new_engines.json`)**
    - When people update (`git pull`) AllTalk, `new_engines.json` is updated along with any new engine code (the files above)
-   - When AllTalk starts, any new TTS engines and its default model file specified are merged into their `tts_engines.json` if it doesn't exist
+   - When AllTalk starts, any new TTS engines and its default model file specified are merged into their `tts_engines.json` from `new_engines.json` if the listed TTS engine & its default specified model doesn't exist yet
    - You **will** be working on this file
    - Location: `/system/tts_engines/new_engines.json`
 
