@@ -13,15 +13,15 @@ To start, create a structured directory for your TTS dataset. You will need a fo
 Inside the project folder, the structure should look like this:
 
 ```
-finetune/
-└── myproject/
-    ├── metadata_train.csv
-    ├── metadata_eval.csv
-    ├── lang.txt
-    └── wavs/
-        ├── audio1.wav
-        ├── audio2.wav
-        └── ...
+📁 finetune/
+└── 📁 myproject/
+    ├── 🗎 metadata_train.csv
+    ├── 🗎 metadata_eval.csv
+    ├── 🗎 lang.txt
+    └── 📁 wavs/
+        ├── 🗣️ audio1.wav
+        ├── 🗣️ audio2.wav
+        └── 🗣️....
 ```
 
 **Explanation:**
