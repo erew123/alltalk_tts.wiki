@@ -84,8 +84,8 @@ This guide and the template files may seem overwhelming at first glance, however
    - Handles model loading, unloading, and voice generation
    - Provides standardized interface for the core server
    - The pre-existing functions/variables within the file need to be there, do not remove them
-   - You can add any helper functions you want into the script to perform tasks e.g. maybe your generate TTS function uses WAV files but needs them to be 22050Hz so you create a helper function to test and down sample the wav file as/when needed.
-   - tts_server.py looks for and works with these pre-existing functions/variables
+   - You can add any helper functions you want into the script to perform tasks e.g. maybe your generate TTS function uses WAV files but needs them to be 22050Hz so you create a helper function to test and down sample 44100hz wav files as/when needed.
+   - `tts_server.py` looks for and works with these pre-existing functions/variables
    - You **will** be working on this file
    - Location: `/system/tts_engines/[engine_name]/model_engine.py`
 
