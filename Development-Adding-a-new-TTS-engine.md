@@ -133,6 +133,63 @@ When integrating a new TTS engine, we need to:
 4. Support features like low VRAM mode when applicable
 5. Provide clear user feedback and debugging information
 
+## 2. Considerations Before Adding a New TTS Engine to AllTalk
+
+Integrating a new TTS engine into AllTalk involves modifying several key components of the system. Before you start, it's important to consider a few key questions to help guide your integration and avoid pitfalls later on. This section will help you think through critical aspects related to naming conventions, file structures, installation methods, dependencies, and more.
+
+### 1. Decide on the Name for `[engine_name]`
+- **Consistency**: Determine a clear, consistent name for the TTS engine that will be used throughout the codebase, folder names, and configuration files. Once chosen, this name must remain consistent in capitalization and format in all code, paths, and settings files.
+- **Uniqueness**: Make sure the name is unique within AllTalk. Avoid using names that may overlap with existing engines or internal system names to avoid confusion and potential conflicts.
+
+### 2. Identify the Type of TTS Engine and Its Model Approach
+- **AI Model vs. Voice Model Files**: Understand how the TTS engine handles models:
+  - Does it use a large AI model that can perform **zero-shot voice cloning** from an audio sample (e.g., many modern AI-driven TTS systems)?
+  - Or does it rely on **individual pre-trained voice model files**, where each model represents a specific voice and language?
+- **Storage Strategy**:
+  - If it uses individual voice model files, decide how you want these models to be structured in the AllTalk system. These voice models need to be stored in the `/alltalk_tts/models/[engine_name]/` folder, and the structure must make it easy for users to navigate/manage. Usually individual folders below the `[engine_name]` folder is the way to go.
+  - In `available_models.json`, how will these models be listed? Perhaps the files naming convention allows you to group files within your code for downloads e.g. maybe all English voice model files are `name_en_file.pth` with the `en` meaning English.
+
+### 3. Determine Voice Model Distribution Options
+- **Single Voice vs. Voice Packs**:
+  - If the engine uses individual voice model files, decide how users will download them.
+  - Consider providing users with **voice packs**, such as "All English Voices," to make the model download process more convenient. This can be especially beneficial if the TTS engine provides multiple models for different languages or accents.
+
+### 4. Installation Method for the TTS Engine
+- **How Will the Engine Be Installed?**
+  - Consider the method by which the TTS engine will be integrated into the current Python environment.
+  - **Installation Options**:
+    - Is there a simple **`pip install`** command available? If so, this is often the easiest and most reliable way to manage dependencies.
+    - Does the TTS engine require **cloning a repository** and installing manually (e.g., using `git+https://github.com/...`)? This approach requires additional checks and version control.
+  - **Location of Installation Files**: Decide whether to install dependencies into your TTS engine directory or into the alltalk shared python environment.
+  - There can be situations, like with Piper TTS where you need 2x different methods for Windows vs Linux. With Piper, Windows uses code under the Engine folder and Linux pip installs to the alltalk Python environment directly.
+  - The above situation for Piper also meant the generation code had to determine the OS it was generating TTS on to use the correct method.
+
+### 5. Decide When to Install Dependencies
+- **On-Demand Installation**:
+  - Consider installing required packages **on first use** of the TTS engine (like F5-TTS's in AllTalk). You can add a try/except block at the top of `model_engine.py` to install any missing dependencies dynamically.
+  - This approach is beneficial because it reduces the initial setup overhead for AllTalk and ensures users only install what they need.
+- **Potential User Experience**: Keep in mind that installing dependencies on the fly might lead to a slight delay when the engine is used for the first time, so it may be helpful to inform users if an installation is taking place.
+
+### 6. Evaluate Dependency Conflicts
+- **Shared vs. Conflicting Dependencies**:
+  - Determine whether adding the new TTS engine **introduces any dependencies** that might conflict with those used by other TTS engines already integrated into AllTalk.
+  - **Does It Really Matter?**: In many cases, differences in requirements can be tolerated without significant impact, but for critical packages, conflicts could cause instability. At least note any dependency conflicts.
+
+### 7. Evaluate the Complexity of UI Integration
+- **UI Customization**:
+  - Consider how much customization is required for the user interface (`[engine_name]_settings_page.py` and `help_content.py`). The complexity of the UI depends on whether you need advanced controls for the engine or if the default UI settings page is sufficient.
+  - **User Experience**: Plan how to present features in a user-friendly way. If the TTS engine has many configurations or advanced options, make sure they are organized logically, possibly using tabs or collapsible sections in Gradio.
+
+### 8. Plan for Error Handling and Debugging
+- **Graceful Failure**: Consider how to handle errors gracefully, particularly during model loading or voice generation.
+  - Providing **descriptive error messages** should your code fail is beneficial. Much of this should already be covered in the template code.
+- **Debug Logging**: Add logging to `model_engine.py` and other relevant files. This will help users troubleshoot and provide meaningful feedback if they encounter issues during the integration or usage of the TTS engine.
+- The debug options list is available [here](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-Debug-Options) and you would typically add `debug_func`, `debug_tts` and `debug_tts_variables` to your engine and use the print_message function.
+
+### Additional Considerations?
+- **Licensing**: In the `model_settings.json` you can link to the original TTS engine developer and also note any licensing information if necessary.
+- **Community Contribution**: If you plan on sharing this integration with the AllTalk community, consider writing clear documentation on how your engine works, any special features it has, and instructions for other users to set it up.
+
 ## 3. Template Files and Required Modifications
 ### model_engine.py Core Components
 #### Essential Imports
