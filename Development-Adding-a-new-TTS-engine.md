@@ -94,7 +94,7 @@ This guide and the template files may seem overwhelming at first glance, however
    - Is automatically found & imported into the Gradio interface as long as the filename matches [engine_name]
    - The built in default engine settings page is controlled/configured by what is found in the `model_settings.json` file
    - You will have to re-name some of the function names in this file to `def [engine_name]_function_name` or Gradio will fail import
-   - You will be building code here to create your `alltalk_tts/models/[engine_name]/ folder
+   - You will be building code here to create your `alltalk_tts/models/[engine_name]/` folder
    - You will be building code here download model files into `alltalk_tts/models/[engine_name]/`
    - The locations you specify in the code, should be the same locations used in `model_engine.py`
    - You may have to create other tabs/code in here for other potential features you want presented to the user
