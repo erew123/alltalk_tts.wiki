@@ -13,6 +13,8 @@ This guide and the template files may seem overwhelming at first glance, however
 
 💡 **Tip**: I highly suspect you will be able to copy/paste this help guide, the files you need to update & the new TTS engine's GitHub page into ChatGPT or similar and it will be able to help you through the entire process from start to finish.
 
+💡 **Tip**: If at any time you are uncertain what data a specific function should be returning, you can always check the API guides on the [GitHub Wiki](https://github.com/erew123/alltalk_tts/wiki#-api-documentation)
+
 ### Directory Structure
 ```
 📁 alltalk_tts/
