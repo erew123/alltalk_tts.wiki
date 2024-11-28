@@ -36,6 +36,7 @@ finetune/
 The `metadata_train.csv` contains the main training dataset and should have three columns, separated by pipes (`|`). Here is a sample of what the training file might look like:
 
 ```
+audio_file|text|speaker_name
 audio1.wav|The quick brown fox jumps over the lazy dog.|The quick brown fox jumps over the lazy dog.
 audio2.wav|She said, "Good morning!" and waved.|She said good morning and waved.
 audio3.wav|It's 5 o'clock somewhere.|It is five o'clock somewhere.
@@ -53,6 +54,7 @@ audio5.wav|You'll need about $30 to buy that.|You will need about thirty dollars
 The `metadata_eval.csv` contains data that will be used for evaluating the model’s performance. It should have the same format as the training CSV file, with three columns separated by pipes (`|`). Below is an example:
 
 ```
+audio_file|text|speaker_name
 audio6.wav|How much is 5 plus 10?|How much is five plus ten.
 audio7.wav|It's 3 PM now.|It is three PM now.
 audio8.wav|They'll arrive at 7 o'clock.|They will arrive at seven o'clock.
@@ -75,7 +77,12 @@ The two CSV files, `metadata_train.csv` and `metadata_eval.csv`, contain the mai
   2. **Raw Transcription**: The exact text spoken in the audio.
   3. **Normalized Transcription**: A version of the text that may be normalized (for example, numbers spelled out, symbols replaced with words). If you don’t have a special normalized version, use the same transcription as the raw one.
 
-Each row in the CSV file should follow the format:
+First row in the CSV file should have the following text:
+```
+audio_file|text|speaker_name
+```
+
+Ehen in each row in the CSV file should follow the format:
 ```
 <filename>|<raw transcription>|<normalized transcription>
 ```
