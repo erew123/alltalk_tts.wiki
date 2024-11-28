@@ -58,7 +58,7 @@ This guide and the template files may seem overwhelming at first glance, however
 ```
 
 ### Simpified workflow
-- You will copy the `template-tts-engine` folder to a new folder inside `tts_engines/`
+- You will copy the `template-tts-engine` folder to a new folder inside `tts_engines/[engine_name]`
 - You will change the `[engine_name]` of `[engine_name]_settings_page` to match your new TTS engine name
 - You will update:
     - `model_engine.py` adding code to find models, voices, generate TTS, handle loading of models etc.
