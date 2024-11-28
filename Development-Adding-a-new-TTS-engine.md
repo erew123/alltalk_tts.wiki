@@ -105,7 +105,7 @@ You will update:<br>
    - Location: `/system/tts_engines/[engine_name]/available_models.json`
 
 5. **Engine's Gradio UI settings page & its help file for the expandable accordians (`[engine_name]_settings_page` & `help_content.py`)**
-   - Is automatically found & imported into the Gradio interface as long as the filename matches [engine_name]
+   - Is automatically found & imported into the Gradio interface as long as the filename matches `[engine_name]` and remember use the same CAPS/Non-Caps spelling throughout
    - The built in default engine settings page is controlled/configured by what is found in the `model_settings.json` file
    - You will have to re-name some of the function names in this file to `def [engine_name]_function_name` or Gradio will fail import
    - You will be building code here to create your `alltalk_tts/models/[engine_name]/` folder
