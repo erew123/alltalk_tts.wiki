@@ -80,7 +80,7 @@ This guide and the template files may seem overwhelming at first glance, however
    - Location: `/alltalk_tts/`
 
 2. **Engine Layer (`model_engine.py`)**
-   - Individual engine implementations, the one that is imported as a Class
+   - Individual engine implementations, the one that is imported as a Class by `tts_server.py`
    - Handles model loading, unloading, and voice generation
    - Provides standardized interface for the core server
    - The pre-existing functions/variables within the file need to be there, do not remove them
