@@ -69,6 +69,7 @@ This guide describes how to integrate a new Text-to-Speech (TTS) engine into the
    - Handles routing of TTS requests to the appropriate engine
    - Manages voice generation queues and system settings
    - You **do not** need to touch or alter this file
+   - Location: `/alltalk_tts/`
 
 2. **Engine Layer (`model_engine.py`)**
    - Individual engine implementations, the one that is imported as a Class
@@ -77,11 +78,13 @@ This guide describes how to integrate a new Text-to-Speech (TTS) engine into the
    - The pre-existing functions/variables within the file need to be there, do not remove them
    - tts_server.py looks for and works with these pre-existing functions/variables
    - You **will** be working on this file
+   - Location: `/system/tts_engines/[engine_name]/model_engine.py`
 
 3. **Engine Settings JSON (`model_settings.json`)**
    - Stores a group of settings that `model_engine.py` & `modelname_settings_page.py` needs to know about the engine
    - You can extend this JSON file if needed, but don't remove the pre-existing settings, just update them as necessary
    - You **will** be working on this file
+   - Location: `/system/tts_engines/[engine_name]/model_settings.json`
 
 4. **Engine's downloadable Models/Voices (`available_models.json`)**
    - Stores a list of all known models or voice models that can be downloaded
@@ -89,6 +92,7 @@ This guide describes how to integrate a new Text-to-Speech (TTS) engine into the
    - Its up to you how you want to structure this file. AI systems can help you design/build it
    - This will be used by [engine_name]_settings_page.py for its Gradio interface downloads section
    - You **will** be working on this file
+   - Location: `/system/tts_engines/[engine_name]/available_models.json`
 
 5. **Engine's Gradio UI settings page & its help file for the expandable accordians (`[engine_name]_settings_page` & `help_content.py`)**
    - Is automatically found & imported into the Gradio interface as long as the filename matches [engine_name]
@@ -101,11 +105,14 @@ This guide describes how to integrate a new Text-to-Speech (TTS) engine into the
    - Some of the existing markdown help in `help_content.py` should remain to build the UI help accordians
    - Add your own markdown sections to `help_content.py` for any engine specific help you want to add
    - You **will** be working on this file
+   - Location: `/system/tts_engines/[engine_name]/[engine_name]_settings_page`
+   - Location: `/system/tts_engines/[engine_name]/help_content.py`
 
 6. **Auto add a new TTS engine to AllTalk (`new_engines.json`)**
    - When people update AllTalk `git pull` this file is downloaded along with any new engine code (the files above)
    - When AllTalk starts, any new TTS engines and its default model file specified are merged into their `tts_engines.json` if it doesn't exist
    - You **will** be working on this file
+   - Location: `/system/tts_engines/new_engines.json`
 
 ### Simpified workflow
 You will update:<br>
@@ -122,54 +129,6 @@ When integrating a new TTS engine, we need to:
 3. Handle errors and edge cases gracefully
 4. Support features like low VRAM mode when applicable
 5. Provide clear user feedback and debugging information
-
-## 2. Key Files and Their Purposes
-
-### Primary Template Files
-
-1. **model_engine.py**
-   - Core implementation file for the TTS engine
-   - Handles model loading, unloading, and voice generation
-   - Manages device (CPU/GPU) allocation and memory
-   - Implements standardized interface methods
-   - Location: `/system/tts_engines/[engine_name]/model_engine.py`
-
-2. **model_settings.json**
-   - Defines engine capabilities and default settings
-   - Configures feature flags and initial states
-   - Maps OpenAI-compatible voices
-   - Location: `/system/tts_engines/[engine_name]/model_settings.json`
-
-3. **[engine_name]_settings_page.py**
-   - Implements the settings UI for the engine
-   - Handles voice listing and management
-   - Provides help documentation
-   - Location: `/system/tts_engines/[engine_name]/[engine_name]_settings_page.py`
-
-4. **available_models.json**
-   - Lists downloadable models and their sources
-   - Defines default model selection
-   - Manages file dependencies
-   - Location: `/system/tts_engines/[engine_name]/available_models.json`
-
-### Supporting Files
-
-1. **tts_engines.json**
-   - System-wide engine configuration
-   - Tracks available engines and selected models
-   - Location: `/system/tts_engines/tts_engines.json`
-
-2. **new_engines.json**
-   - Used for registering new engines
-   - Defines initial model selection
-   - Location: `/system/new_engines.json`
-
-3. **tts_server.py**
-   - Main server implementation
-   - Handles API endpoints and request routing
-   - Manages engine lifecycle
-   - Location: `/system/tts_server.py`
-
 
 ## 3. Template Files and Required Modifications
 ### model_engine.py Core Components
