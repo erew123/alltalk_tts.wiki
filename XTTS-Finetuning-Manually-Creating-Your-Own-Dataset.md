@@ -160,9 +160,10 @@ Ensure your folder structure is laid out in the correct standard e.g.
 ```
 
 Start Finetuning and in the interface, go to Step 2 and populate:
-    - **Project Name:** the name of the project, aka the 3rd column you used in your CSV files
-    - **Train CSV file path:** pointed to the full path to `metadata_train.csv`
-    - **Eval CSV file path:** pointed to the full path to `metadata_eval.csv`
+
+- **Project Name:** the name of the project, aka the 3rd column you used in your CSV files
+- **Train CSV file path:** pointed to the full path to `metadata_train.csv`
+- **Eval CSV file path:** pointed to the full path to `metadata_eval.csv`
 
 Set all your other settings as you wish to use and click **"Run the Training"**
 
