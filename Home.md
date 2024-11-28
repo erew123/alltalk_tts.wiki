@@ -42,6 +42,8 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 ## 📖 XTTS Finetuning Guides (Coqui TTS XTTS)
 - [XTTS Model Finetuning Guide (Simple Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Simple-Version))
 - [XTTS Model Finetuning Guide (Advanced Version)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Model-Finetuning-Guide-(Advanced-Version))
+- [XTTS Model Finetuning Guide (Manual dataset creation for those whom want to manually create a dataset)](https://github.com/erew123/alltalk_tts/wiki/XTTS-Finetuning-Manually-Creating-Your-Own-Dataset)
+
 
 ## 📖 Support & Help
 - [FAQ, Quirks & General Questions](https://github.com/erew123/alltalk_tts/wiki/FAQ,-Quirks-&-General-Questions)
