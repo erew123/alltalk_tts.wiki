@@ -19,9 +19,6 @@
 ### Purpose
 This guide describes how to integrate a new Text-to-Speech (TTS) engine into the AllTalk framework. The integration process involves creating and modifying several files that work together to provide a consistent interface between AllTalk and the new TTS engine. In this guide, I will use `[engine_name]` as the placeholder for the TTS engine you are integrating. Please use the same CAPS/Non-Caps spelling throughout your code and folder names for [engine_name].
 
-### System Architecture
-AllTalk operates through several key components:
-
 ### Directory Structure
 ```
 📁 alltalk_tts/
