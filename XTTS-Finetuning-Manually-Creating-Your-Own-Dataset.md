@@ -59,7 +59,7 @@ wavs/audio10.wav|The cat chased the mouse.|projectname
 
 
 **Explanation of Rows**:
-1. **First Column**: The filename of the audio file located in the `wavs/` folder, e.g., `audio1.wav`.
+1. **First Column**: The filename of the audio file located in the `wavs/` folder, e.g., `wavs/audio1.wav`.
 2. **Second Column**: The **raw transcription** that matches exactly what is spoken in the audio.
 3. **Third Column**: The **Name of the person/project you wish to train** e.g. projectname
 4. **The very first row**: Should always have the text `audio_file|text|speaker_name` inside it.
@@ -86,7 +86,7 @@ wavs/<filename>|<raw transcription>|<project name>
 Here, the **pipe (`|`)** character is used to separate each of these columns.
 
 **Important Notes for Proper Formatting:**
-- **Filename**: Only the name of the audio file, not including the full path. For example, `audio1.wav`.
+- **Filename**: Only the name of the audio file, not including the full path. For example, `wavs/audio1.wav`.
 - **Pipe Delimiter (`|`)**: The pipe character (`|`) is used to separate the **three columns**. It is crucial that this character is not used inside the transcription text itself. It serves only as a **column separator**.
 - **Punctuation in Transcriptions**: Use natural punctuation marks like commas, periods, and question marks where needed within the **transcriptions** to accurately represent the spoken content of the audio. However, these punctuation marks should not interfere with the columns.
 - **No Extra Columns**: Each row should have exactly **three columns** separated by **two pipe characters (`|`)**. No more, no less.
@@ -124,7 +124,7 @@ Here, the **pipe (`|`)** character is used to separate each of these columns.
 
 1. **Incorrect Number of Pipes**: There should be **exactly two pipes (`|`)** in each row—one between each of the three columns. If there are more or fewer pipes, the CSV file will not be parsed correctly.
   
-2. **Missing or Incorrect Filenames**: Ensure the filenames in the first column match **exactly** to the names of the `.wav` files in the `wavs/` directory. They are case-sensitive, so `audio1.wav` and `Audio1.wav` would be considered different.
+2. **Missing or Incorrect Filenames**: Ensure the filenames in the first column match **exactly** to the names of the `.wav` files in the `wavs/` directory. They are case-sensitive, so `wavs/audio1.wav` and `wavs/Audio1.wav` would be considered different.
 
 3. **Excel Issues**: If you are using Excel to edit the CSV, it might not support using `|` as a delimiter by default. You may need to specify this when importing or exporting the data. Alternatively, you can use a plain text editor like **Notepad** or **VS Code** to manually check the format.
 
@@ -140,6 +140,6 @@ Here, the **pipe (`|`)** character is used to separate each of these columns.
 - **Step 5**: If editing manually, make sure there are no extra spaces around the pipes and each row ends correctly without trailing columns or delimiters.
 
 **Example of How a Full Row Should Look:**
-- **Correct**: `audio1.wav|This is an example sentence.|projectname`
+- **Correct**: `wavs/audio1.wav|This is an example sentence.|projectname`
 - **Incorrect**: `audio1.wav|This is an example sentence|` (missing one column), or `audio1.wav, This is an example sentence, This is an example sentence` (incorrect use of commas instead of pipes).
 
