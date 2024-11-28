@@ -1,5 +1,3 @@
-# Guide to Integrating New TTS Engines into AllTalk
-
 ## Table of Contents
 
 ## 1. Overview and System Architecture
