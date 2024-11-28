@@ -44,11 +44,6 @@ wavs/audio4.wav|The temperature today is 20°C.|projectname.
 wavs/audio5.wav|You'll need about $30 to buy that.|projectname.
 ```
 
-**Explanation of Rows**:
-1. **First Column**: The filename of the audio file located in the `wavs/` folder, e.g., `audio1.wav`.
-2. **Second Column**: The **raw transcription** that matches exactly what is spoken in the audio.
-3. **Third Column**: The **Name of the person/project you wish to train** e.g. projectname
-
 ### Example: `metadata_eval.csv`
 
 The `metadata_eval.csv` contains data that will be used for evaluating the model’s performance. It should have the same format as the training CSV file, with three columns separated by pipes (`|`). An Eval file will typically list 10-15% of your total amount audio files and you should **not** cross pollinate audio files between the `eval` and the `train` CSV files (do not share the same audio clips between them). Below is an example:
@@ -62,10 +57,12 @@ wavs/audio9.wav|My favorite year was 1995.|projectname
 wavs/audio10.wav|The cat chased the mouse.|projectname
 ```
 
+
 **Explanation of Rows**:
-1. **First Column**: The filename of the audio file, e.g., `audio6.wav`.
-2. **Second Column**: The **raw transcription**, exactly as it is spoken in the audio file.
+1. **First Column**: The filename of the audio file located in the `wavs/` folder, e.g., `audio1.wav`.
+2. **Second Column**: The **raw transcription** that matches exactly what is spoken in the audio.
 3. **Third Column**: The **Name of the person/project you wish to train** e.g. projectname
+4. **The very first row**: Should always have the text `audio_file|text|speaker_name` inside it.
 
 ## **2. Preparing `metadata_train.csv` and `metadata_eval.csv`**
 
