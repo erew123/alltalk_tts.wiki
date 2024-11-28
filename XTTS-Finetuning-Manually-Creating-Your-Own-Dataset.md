@@ -143,3 +143,27 @@ Here, the **pipe (`|`)** character is used to separate each of these columns.
 - **Correct**: `wavs/audio1.wav|This is an example sentence.|projectname`
 - **Incorrect**: `audio1.wav|This is an example sentence|` (missing one column), or `audio1.wav, This is an example sentence, This is an example sentence` (incorrect use of commas instead of pipes).
 
+## **5. Using the dataset and running training**
+
+Ensure your folder structure is laid out in the correct standard e.g.
+
+```
+📁 finetune/
+└── 📁 myproject/
+    ├── 🗎 metadata_train.csv
+    ├── 🗎 metadata_eval.csv
+    ├── 🗎 lang.txt
+    └── 📁 wavs/
+        ├── 🗣️ audio1.wav
+        ├── 🗣️ audio2.wav
+        └── 🗣️....
+```
+
+Start Finetuning and in the interface, go to Step 2 and populate:
+    - **Project Name:** the name of the project, aka the 3rd column you used in your CSV files
+    - **Train CSV file path:** pointed to the full path to `metadata_train.csv`
+    - **Eval CSV file path:** pointed to the full path to `metadata_eval.csv`
+
+Set all your other settings as you wish to use and click **"Run the Training"**
+
+![image](https://github.com/user-attachments/assets/fec6eac3-ff21-4709-8942-bfe020380a2e)
