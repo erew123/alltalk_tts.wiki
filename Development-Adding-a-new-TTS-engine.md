@@ -59,6 +59,16 @@ This guide and the template files may seem overwhelming at first glance, however
 
 ```
 
+### Simpified workflow
+You will update:<br>
+- `model_engine.py` to find models/voices/generate TTS/handle loading of models etc.
+- `model_settings.json` to store the settings about that TTS engine
+- `available_models.json` to store lists of all models or voice models that can be downloaded
+- `[engine_name]_settings_page` & `help_content.py` to present the UI, settings & help to the Gradio UI
+- `new_engines.json` to import the engine on the AllTalk's next start-up
+
+### The files you will work with
+
 1. **Core AllTalk Server (`tts_server.py`)**
    - Acts as the main interface between the web UI/API and TTS engines
    - Loads in the selected TTS engine as a Class
@@ -109,14 +119,6 @@ This guide and the template files may seem overwhelming at first glance, however
    - When AllTalk starts, any new TTS engines and its default model file specified are merged into their `tts_engines.json` from `new_engines.json` if the listed TTS engine & its default specified model doesn't exist yet
    - You **will** be working on this file
    - Location: `/system/tts_engines/new_engines.json`
-
-### Simpified workflow
-You will update:<br>
-- `model_engine.py` to find models/voices/generate TTS/handle loading of models etc.
-- `model_settings.json` to store the settings about that TTS engine
-- `available_models.json` to store lists of all models or voice models that can be downloaded
-- `[engine_name]_settings_page` & `help_content.py` to present the UI, settings & help to the Gradio UI
-- `new_engines.json` to import the engine on the AllTalk's next start-up
 
 ### Integration Goals
 When integrating a new TTS engine, we need to:
