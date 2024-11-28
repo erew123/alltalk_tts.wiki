@@ -184,7 +184,7 @@ Integrating a new TTS engine into AllTalk involves modifying several key compone
 - **Graceful Failure**: Consider how to handle errors gracefully, particularly during model loading or voice generation.
   - Providing **descriptive error messages** should your code fail is beneficial. Much of this should already be covered in the template code.
 - **Debug Logging**: Add logging to `model_engine.py` and other relevant files. This will help users troubleshoot and provide meaningful feedback if they encounter issues during the integration or usage of the TTS engine.
-- The debug options list is available [here](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-Debug-Options) and you would typically add `debug_func`, `debug_tts` and `debug_tts_variables` to your engine and use the print_message function.
+- The debug options list is available [here](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-Debug-Options) and you would typically add `debug_func`, `debug_tts` and `debug_tts_variables` to your engine and use the print_message function to automatically colour code and determine if debug printing is on or off at this time.
 
 ### Additional Considerations?
 - **Licensing**: In the `model_settings.json` you can link to the original TTS engine developer and also note any licensing information if necessary.
