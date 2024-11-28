@@ -5,7 +5,7 @@
 ## 1. Overview and System Architecture
 
 ### Purpose
-This guide describes how to integrate a new Text-to-Speech (TTS) engine into the AllTalk framework. The integration process involves creating and modifying several files that work together to provide a consistent interface between AllTalk and the new TTS engine. In this guide, I will use `[engine_name]` as the placeholder for the TTS engine you are integrating. Please use the same CAPS/Non-Caps spelling throughout your code and folder names for `[engine_name]` as this is important.
+This guide describes how to integrate a new Text-to-Speech (TTS) engine into the AllTalk framework. The integration process involves creating and modifying several files that work together to provide a consistent interface between AllTalk and the new TTS engine. In this guide, I will use `[engine_name]` as the placeholder for the TTS engine you are integrating. Please use the same CAPS/Non-Caps spelling throughout your code and folder names for `[engine_name]` as this is important. To clarify [engine_name] = xtts, it must be "xtts" everywhere, not "XTTS" or "Xtts")
 
 This guide and the template files may seem overwhelming at first glance, however, they have been designed to be as simple as possible to work with. This guide is quite large, but should be used as a reference point if ever needed. Additionally, the template files for adding a new engine contain instructions throughout and indicators where you should or shouldn't change code & also what that code would need to be e.g.
 
