@@ -6,11 +6,7 @@ This guide will help you prepare and format your dataset for training a TTS mode
 
 - [Step-by-Step Guide to Create Your Dataset for TTS Model Training](#step-by-step-guide-to-create-your-dataset-for-tts-model-training)
   - [1. Directory Structure](#1-directory-structure)
-    - [Example: `metadata_train.csv`](#example-metadatatraincsv)
-    - [Example: `metadata_eval.csv`](#example-metadataevalcsv)
   - [2. Preparing `metadata_train.csv` and `metadata_eval.csv`](#2-preparing-metadatatraincsv-and-metadataevalcsv)
-    - [Important Notes for Proper Formatting](#important-notes-for-proper-formatting)
-    - [Example of CSV Formatting](#example-of-csv-formatting)
   - [3. Common Formatting Mistakes to Avoid](#3-common-formatting-mistakes-to-avoid)
   - [4. Example Walkthrough for Creating CSV Files](#4-example-walkthrough-for-creating-csv-files)
   - [5. Using the dataset and running training](#5-using-the-dataset-and-running-training)
