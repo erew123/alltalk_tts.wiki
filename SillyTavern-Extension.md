@@ -1,4 +1,4 @@
-The new SillyTavern extension will work with both AllTalk V1 and AllTalk V2. You just need to select the correct AllTalk server version in the SillyTavern interface. Should you need to manually update your SillyTavern AllTalk extension, please follow the Basic Setup below.
+The new SillyTavern extension will work with both AllTalk V1 and AllTalk V2. You just need to select the correct AllTalk server version in the SillyTavern interface.
 
 If you had previously manually updated the AllTalk extension with SillyTavern and now have an update issue, please see the 4th item down here on ST's latest release to resolve https://github.com/SillyTavern/SillyTavern/releases/tag/1.12.8
 
