@@ -1,12 +1,6 @@
 The new SillyTavern extension will work with both AllTalk V1 and AllTalk V2. You just need to select the correct AllTalk server version in the SillyTavern interface. Should you need to manually update your SillyTavern AllTalk extension, please follow the Basic Setup below.
 
-## Basic Setup (
-
-1. Locate the `alltalk.js` file provided with AllTalk in `alltalk_tts\system\SillyTavern Extension\`.
-2. Navigate to your SillyTavern installation directory.
-3. Place the `alltalk.js` file in the following directory:
- - `\SillyTavern\public\scripts\extensions\tts\`
-4. This will replace the existing `alltalk.js` file, updating the extension to the latest version.
+If you had previously manually updated the AllTalk extension with SillyTavern and now have an update issue, please see the 4th item down here on ST's latest release to resolve https://github.com/SillyTavern/SillyTavern/releases/tag/1.12.8
 
 NOTE: Text-generation-webui users will need to disable the `Enable TTS` option in TGWUI's chat interface extensions area, otherwise not only will SillyTavern generate TTS, but also TGWUI will generate TTS, resulting in duplicate audio and long strings of numbers being pronounced in the audio.
 
