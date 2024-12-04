@@ -1033,6 +1033,28 @@ Before reporting issues with AllTalk integration in SillyTavern, always verify t
 
 </details>
 
+#### 🟧 SillyTavern: How To Reset AllTalk in SillyTavern/Settings Not Updating/Issue with IP/etc
+
+<details>
+<summary>Explanation and Resolution</summary>
+
+If you are encountering issues and wish to reset the AllTalk settings in SillyTavern, you can do so with the following process.
+
+### Resolution:
+
+1. Browse to your `\SillyTavern\data\default-user\` folder and make a backup copy of the `settings.json`. This is to be used if you make a mistake and need to recover the file.
+2. Open the `settings.json` file in notepad or whatever text editor software you use.
+3. Search the file for `alltalk` and you should find a section called `"tts": {` that has an AllTalk section within it.
+4. You are going to select from `"AllTalk": {` all the way down to its closing bracket `},` and delete that section e.g.
+
+![image](https://github.com/user-attachments/assets/020b0a9a-05b4-4d94-a0d8-0ef976278da9)
+
+5. Once you have deleted that section, save the file and re-start SillTavern. 
+6. Set up your AllTalk settings again in SillyTavern, as if it was a brand new installation.
+7. [Optional] If you have accidentally damaged the format of the file, you can recover from the copy you made earlier and try again.
+
+</details>
+
 ---
 
 ## TTS Generation Issues
