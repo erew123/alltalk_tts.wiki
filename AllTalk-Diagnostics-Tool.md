@@ -69,8 +69,8 @@ Start the diagnostics from the `alltalk_tts` folder using one of these methods:
 ### Comparing Diagnostic Logs
 
 1. From the Diagnostic's main menu, select option 2 to open the GUI comparison tool.
-2. Drag and drop the `basediagnostics.log` from `/alltalk_tts/system/config/` onto the **Base Diagnostics File** **Left Hand** window.
-3. Drag and drop your `diagnostics.log` from `/alltalk_tts/` onto the **Comparison Diagnostics File** **Right Hand** window.
+2. Drag and drop the `basediagnostics.log` from `/alltalk_tts/system/config/` onto the **`Base Diagnostics File`** **Left Hand** window.
+3. Drag and drop your `diagnostics.log` from `/alltalk_tts/` onto the **`Comparison Diagnostics File`** **Right Hand** window.
 4. Click **Compare the Base and Comparison log files**.
 
 ![Diagnostics Comparison](https://github.com/erew123/screenshots/raw/main/gendiags3.jpg)
