@@ -60,16 +60,17 @@ Start the diagnostics from the `alltalk_tts` folder using one of these methods:
 ### Generating a Diagnostics Log
 
 1. From the menu, select option 1 to generate your `diagnostics.log` file.
-2. The file will be created in the `alltalk_tts` folder.
-3. Review the on-screen output for any failure notifications or package version issues.
+2. Typically you will select **`requirements_standalone.txt`**
+3. Your **`diagnostics.log`** file will be created in the `alltalk_tts` folder.
+4. You can review the on-screen message for any obvious package issues.
 
 ![Diagnostics Menu](https://github.com/erew123/screenshots/raw/main/gendiags1.jpg)
 
 ### Comparing Diagnostic Logs
 
-1. From the main menu, select option 2 to open the GUI comparison tool.
-2. Drag and drop the `basediagnostics.log` from `/alltalk_tts/system/config/` onto the **Base Diagnostics File** window.
-3. Drag and drop your `diagnostics.log` from `/alltalk_tts/` onto the **Comparison Diagnostics File** window.
+1. From the Diagnostic's main menu, select option 2 to open the GUI comparison tool.
+2. Drag and drop the `basediagnostics.log` from `/alltalk_tts/system/config/` onto the **Base Diagnostics File** **Left Hand** window.
+3. Drag and drop your `diagnostics.log` from `/alltalk_tts/` onto the **Comparison Diagnostics File** **Right Hand** window.
 4. Click **Compare the Base and Comparison log files**.
 
 ![Diagnostics Comparison](https://github.com/erew123/screenshots/raw/main/gendiags3.jpg)
