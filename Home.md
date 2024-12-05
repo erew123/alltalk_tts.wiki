@@ -33,6 +33,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 
 ## 📖 3rd Party integrations
 - [Amica with AllTalk V2](https://github.com/erew123/alltalk_tts/wiki/Amica-with-AllTalk-V2)
+- [Final Fantasy XIV (FFXIV)](https://github.com/erew123/alltalk_tts/wiki/Final-Fantasy-XIV-(FFXIV))
 - [Home Assistant](https://github.com/erew123/alltalk_tts/wiki/Home-Assistant-Integration)
 - [Kobold Support](https://github.com/erew123/alltalk_tts/wiki/Kobold-Support)
 - [Obsidian Note & Knowledge](https://github.com/erew123/alltalk_tts/wiki/Obsidian-Note-&-Knowledge)
