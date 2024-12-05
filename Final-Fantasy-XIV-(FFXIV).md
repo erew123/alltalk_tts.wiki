@@ -1,6 +1,6 @@
 Final Fantasy XIV (FFXIV) is a popular MMORPG developed by Square Enix, known for its immersive storytelling, rich character interactions, and vibrant game world. For more details about the game, visit the official website: [Final Fantasy XIV](https://www.finalfantasyxiv.com/) (Copyright © SQUARE ENIX CO., LTD. All Rights Reserved).
 
-[RenNagasaki](https://github.com/RenNagasaki/), a longtime FFXIV player, has developed two plugins to enhance the gameplay experience with full voice narration using **AllTalk TTS**. The plugins are:
+[RenNagasaki](https://github.com/RenNagasaki/), a longtime FFXIV player, has developed a FFXIV plugin to enhance the gameplay experience with full voice narration using AllTalk TTS:
 
 ### **Echokraut**
 Echokraut integrates text-to-speech functionality into FFXIV, bringing voice to unvoiced dialogue, NPC interactions, and even battle speech. By connecting to a local or remote AllTalk TTS instance, the plugin aims to provide an immersive, fully voiced gameplay experience.
