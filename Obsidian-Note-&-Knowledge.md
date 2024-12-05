@@ -12,6 +12,10 @@ Mithadon has developed the [**AllTalk TTS Plugin for Obsidian**](https://github.
 
 - **Comprehensive Settings**: Customize server configurations, voice options, playback settings, and text processing to suit your preferences.
 
-The plugin can be found here: [Mithadon GitHub](https://github.com/Mithadon/obsidian-alltalk-tts-plugin)
+### Links:
 
-Please direct support requests to [Mithadon's GitHub Issues](https://github.com/Mithadon/obsidian-alltalk-tts-plugin/issues) or visit the [Obsidian Forums](https://forum.obsidian.md/).
+- The Obsidian Website can be [found here](https://obsidian.md/)
+
+- The plugin can be found here: [Mithadon GitHub](https://github.com/Mithadon/obsidian-alltalk-tts-plugin)
+
+- Please direct support requests to [Mithadon's GitHub Issues](https://github.com/Mithadon/obsidian-alltalk-tts-plugin/issues) or visit the [Obsidian Forums](https://forum.obsidian.md/).
