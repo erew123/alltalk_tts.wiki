@@ -19,9 +19,6 @@ Echokraut-Tools is a supplementary project that helps prepare training data for 
 
 For more details, visit: [Echokraut-Tools GitHub](https://github.com/RenNagasaki/Echokraut-Tools)
 
-### **Prerequisite**
-Both plugins require [Dalamud](https://github.com/goatcorp/Dalamud), a plugin development framework for FFXIV, which provides the necessary infrastructure to load these plugins within the game.
-
 ### Support
 For support, please direct your queries to RenNagasaki via [GitHub Issues for Echokraut](https://github.com/RenNagasaki/Echokraut/issues) or join the [Discord Community](https://discord.gg/5gesjDfDBr).
 
