@@ -36,7 +36,7 @@ text-generation-webui/
 ## Configuration
 
 1. **Option A** In the extension settings, enter the correct IP address and port of your remote AllTalk server's API address. If its a local machine you can use `127.0.0.1:{port-number}`, if its on a specific IP address, enter that IP address and port number e.g. `192.168.1.240:{port-numner}`. 
-2. **Option B** If your AllTalk server is accessed through a secure tunnel on the internet, use "https://" instead of "http://" in the protocol dropdown and enter the tunnel URL address.
+2. **Option B** If your AllTalk server is accessed through a secure tunnel on the internet, use `https://` instead of `http://` in the protocol dropdown and enter the tunnel URL address.
 3. Click the "Refresh settings & voices" button to download all available settings from the AllTalk server.
 
 > **💡 Tip**: The API port number is shown on the console splash screen and the default is `7851`.
