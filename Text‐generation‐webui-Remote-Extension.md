@@ -8,6 +8,8 @@ Aside from installing AllTalk as part of Text-generation-webui, AllTalk can be i
 
 ## Installation
 
+**After you have installed a Standalone AllTalk server**
+
 1. Locate your Text-generation-webui installation directory.
 2. In the Text-generation-webui `extensions` folder, create a new folder named `alltalk_tts`.
 3. Copy all files from within `\alltalk_tts\system\TGWUI Extension\` folder into the newly created `alltalk_tts` folder.
@@ -33,8 +35,8 @@ text-generation-webui/
 
 ## Configuration
 
-1. In the extension settings, enter the correct IP address and port of your remote AllTalk server.
-2. If your AllTalk server is accessed through a secure tunnel, use "https://" instead of "http://" in the protocol dropdown.
+1. In the extension settings, enter the correct IP address and port of your remote AllTalk server's API address (shown on the start-up splash screen).
+2. If your AllTalk server is accessed through a secure tunnel, use "https://" instead of "http://" in the protocol dropdown and enter the tunnel address.
 3. Click the "Refresh settings & voices" button to download all available settings from the AllTalk server.
 
 ## Usage
