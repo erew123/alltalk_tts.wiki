@@ -6,6 +6,7 @@
 * [Quick Setup - Standalone (Windows & Linux)](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Standalone-Installation)
 * [Quick Setup - For TGWUI (Windows & Linux)](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Text%E2%80%90generation%E2%80%90webui-Installation)
 * [Google Colab](https://github.com/erew123/alltalk_tts/wiki/Google-COLAB)
+* [Docker Beta build](https://github.com/erew123/alltalk_tts/wiki/Docker-Support-(Beta))
 * [Manual Installation (Windows, Linux & Mac)](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide)
 
 #### System Requirements
