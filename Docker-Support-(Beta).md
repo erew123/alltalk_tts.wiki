@@ -20,7 +20,7 @@ For any feedback, questions, or issues, please join the discussion at the follow
 4. **Scripts for Simplification**:  
    - `docker-build.sh`: Automates building of the conda environment and DeepSpeed.
    - `docker-start.sh`: Simplifies container startup with various optional arguments.
-5. **Documentation**: A detailed [DOCKER_README.md](./DOCKER_README.md) is included in the repository, covering arguments and setup.
+5. **Documentation**: A detailed [DOCKER_README.md](https://github.com/erew123/alltalk_tts/blob/alltalkbeta/DOCKER_README.md) is included in the repository, covering arguments and setup.
 
 ---
 
