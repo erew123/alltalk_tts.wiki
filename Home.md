@@ -16,6 +16,7 @@ The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not
 **Other/Alternative Installation Options**
 
 - [Google Colab](https://github.com/erew123/alltalk_tts/wiki/Google-COLAB)
+- [Docker Beta build](https://github.com/erew123/alltalk_tts/wiki/Docker-Support-(Beta))
 - [Manual Installation - Windows, Linux & Mac](https://github.com/erew123/alltalk_tts/wiki/Install-%E2%80%90-Manual-Installation-Guide)
 
 ## 📖 Quick Start User Guide - Getting Started 101
