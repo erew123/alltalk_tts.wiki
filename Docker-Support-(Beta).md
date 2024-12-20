@@ -1,4 +1,4 @@
-The Docker build for the **AllTalk** including these instructions, is currently in **Beta**. While functional, it is still undergoing testing and refinement. Please keep the following caveats in mind:
+The Docker build for **AllTalk** including these instructions, is currently in **Beta**. While functional, it is still undergoing testing and refinement. Please keep the following caveats in mind:
 
 ---
 
