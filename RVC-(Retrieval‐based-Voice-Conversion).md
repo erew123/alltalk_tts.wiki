@@ -11,7 +11,7 @@ When you first enable RVC on the `Global Settings > RVC Settings` tab and click 
 - If an index file is present, AllTalk will automatically select and use it.
 - If multiple index files are found, none will be used, and a message will be output to the console.
 - You can find 100,000+ pre-generated RVC voice models on sites like [voice-models.com](https://voice-models.com/) and Hugging Face.
-- There is currently no RVC voice model creation within AllTalk, it is on the TODO list.
+- There is currently no RVC voice model creation within AllTalk, it is on the TODO list (should be in the next release).
 
 /models<br> 
 └── /rvc_voices<br>
