@@ -116,4 +116,3 @@ For a full list of options, refer to the [DOCKER_README.md](./DOCKER_README.md).
 This build is a **work-in-progress**, and community feedback is vital for its improvement. If you encounter any issues, have suggestions, or want to contribute, please visit:
 
 ➡️ [Docker Build Discussion](https://github.com/erew123/alltalk_tts/discussions/378)
-```
