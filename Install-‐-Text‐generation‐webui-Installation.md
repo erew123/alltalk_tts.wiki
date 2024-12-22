@@ -58,6 +58,7 @@ Depending on your Linux distribution, you'll need to install some packages for A
 ## Quick Setup - Text-generation-webui installations
 
 #### Did you read the "🚨 READ THIS BEFORE INSTALLING INTO TGWUI's PYTHON ENVIRONMENT 🚨" up above?
+#### 🚨 TO BE 100% CLEAR I AM SAYING ⚠️DO NOT⚠️ INSTALL ALLTALK AT THE MOMENT DIRECTLY INTO TGWUI 🚨
 
 For a video guide on the TGWUI installation process, visit:
 [TGWUI Installation Guide](https://www.youtube.com/watch?v=icn2XS5rUH8)
