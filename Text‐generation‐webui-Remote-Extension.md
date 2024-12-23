@@ -11,7 +11,7 @@ Aside from installing AllTalk as part of Text-generation-webui, AllTalk can be i
 **After you have installed a Standalone AllTalk server**
 
 1. Locate your Text-generation-webui installation directory.
-2. In the Text-generation-webui `extensions` folder, create a new folder named `alltalk_tts`.
+2. In the Text-generation-webui `extensions` folder, create a new folder named `alltalk_tts`. <br>
 3.**Copy** all files from within your AllTalk Standalone Installation's `\alltalk_tts\system\TGWUI Extension\` folder into the newly created `alltalk_tts` folder.
 
 ```
