@@ -35,8 +35,16 @@ The error `CRYPT_E_NO_REVOCATION_CHECK` typically means:
 1. **Ensure Correct System Time and Date**  
    Make sure your system time, date, and timezone are accurate. Certificates depend on correct timestamps to verify their validity.
 
-2. **Update `curl` to a new build** - **Ensure you have done this** 
-   Sometimes newer versions of `curl` handle certificates differently. Updating to the latest version from this link [curl's website](https://curl.se/windows/) has been known to resolve issues in the past, so this is highly recommended as a troubleshooting step.
+2. **Update `curl` to a new build** - **Ensure you have done this**<br>
+   Typically on Windows systems you will have Microsoft's version of CURL installed, which at time of writing was 8.9.1. You can check the version by running `curl --version` at a command prompt:
+
+   ![image](https://github.com/user-attachments/assets/bd1b1661-11f5-4bc0-a4f0-00b01031a991)
+
+   Curl 8.9.1 has no known issues with downloads and this error, hence it would be something else causing the problem (Antivirus, Firewall etc). In this case you can either investigate your Antivirus, Firewall, Router etc OR perform Step 6 in the list below, which will bypass the CURL issue, but doesnt ensure you are downloading a confirmed/known copy of the software. 
+
+   To be 100% clear, some Antivirus, Internet Proxies and VPN software **may** be affecting CURL's ability to check SSL certificates, for example, Avast Antivirus appears to cause this issue [Source](https://answers.microsoft.com/en-us/windowsclient/forum/all/avast-curl-ssl-revocation-problem/a4fca682-55ec-499d-bb71-208862d617ea). 
+
+   If you have manually installed curl on your system you may want to update CURL to ensure its not a bug as there have been issues with some versions of CURL. Updating to the latest version from this link [curl's website](https://curl.se/windows/).
 
 3. **Check Internet Connection and Firewall Settings**  
    - **Internet Connection**: Ensure you’re connected to the internet and that the connection is stable.
