@@ -36,7 +36,7 @@ The error `CRYPT_E_NO_REVOCATION_CHECK` typically means:
    Make sure your system time, date, and timezone are accurate. Certificates depend on correct timestamps to verify their validity.
 
 2. **Update `curl` to a new build** - **Ensure you have done this** 
-   Sometimes newer versions of `curl` handle certificates differently. Updating to the latest version from [curl's website](https://curl.se/windows/) has been known to resolve issues in the past, so this is highly recommended as a troubleshooting step.
+   Sometimes newer versions of `curl` handle certificates differently. Updating to the latest version from this link [curl's website](https://curl.se/windows/) has been known to resolve issues in the past, so this is highly recommended as a troubleshooting step.
 
 3. **Check Internet Connection and Firewall Settings**  
    - **Internet Connection**: Ensure you’re connected to the internet and that the connection is stable.
