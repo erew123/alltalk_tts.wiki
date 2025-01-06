@@ -371,8 +371,8 @@ call python script.py
 
 Either way, once you start your Python environment, you would run:
 
-   `python script.py` to start AllTalk
-   `python finetuning.py` to start finetuning
+   - `python script.py` to start AllTalk<br>
+   - `python finetuning.py` to start finetuning
 
 ## Additional Notes
 
