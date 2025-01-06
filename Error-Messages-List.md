@@ -64,13 +64,13 @@ The error `CRYPT_E_NO_REVOCATION_CHECK` typically means:
      sudo update-ca-certificates                                       # Update cert store
      ```
 6. **Add `--ssl-no-revoke` to all curl commands in `atsetup.bat`**<br>
-   This technically speaking is a security risk as it bypasses checks to make sure things you are downloading are coming from a safe source, hence I do and will not add this to standard the setup routine. You would manually edit `atsetup.bat` and any lines that start with `curl` you would add `--ssl-no-revoke` onto the end of them e.g. 
+   This technically speaking is a security risk as it bypasses checks to make sure things you are downloading are coming from a safe source, hence I do and will not add this to standard the setup routine. You would manually edit `atsetup.bat` and any lines that start with `curl` you would add `--ssl-no-revoke` onto the start, before the `-LO` e.g. 
 
-   `curl -LO https://github.com/erew1.....311-win_amd64.whl`
+   `curl -LO https://github.com/erew123/file-blah-blah.....etc..`
 
-   you would add `--ssl-no-revoke` onto the end:
+   you would add `--ssl-no-revoke` after `curl` and before the `-LO` as shown below:
 
-   `curl -LO https://github.com/erew1.....311-win_amd64.whl --ssl-no-revoke`
+   `curl --ssl-no-revoke -LO https://github.com/erew123/file-blah-blah.....etc...`
 
    which should bypass the ssl revocation check.
 
