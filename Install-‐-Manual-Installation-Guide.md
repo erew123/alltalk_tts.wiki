@@ -352,6 +352,28 @@ xcode-select --install
 <br><br>
 </details>
 
+## Starting AllTalk
+The following will assume you have used Miniconda and not your own Python environment. If you have used your own Python environment, you will need to adapt the instructions specifically for that Python environment.
+
+To start a miniconda environment you would run the `conda.bat` file that's located in the `condabin` folder, specifying the python environment name you created in the earlier steps (typically `alltalk_environment`)
+
+The following example will assume you used the `C` drive on Windows and installed AllTalk into a folder called `myfolder`, hence the complete path that you would have installed AllTalk to would be `C:\myfolder\alltalk_tts\`
+
+### Example `start_alltalk.bat`
+```
+@echo off
+cd /D "%~dp0"
+set CONDA_ROOT_PREFIX=C:\myfolder\alltalk_tts\alltalk_environment\conda
+set INSTALL_ENV_DIR=C:\myfolder\alltalk_tts\alltalk_environment\env
+call "%CONDA_ROOT_PREFIX%\condabin\conda.bat" activate "%INSTALL_ENV_DIR%"
+call python script.py
+```
+
+Either way, once you start your Python environment, you would run:
+
+   `python script.py` to start AllTalk
+   `python finetuning.py` to start finetuning
+
 ## Additional Notes
 
 - DeepSpeed is automatically installed but will only work on Nvidia GPUs (Windows and Linux only).
