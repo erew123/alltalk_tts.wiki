@@ -22,7 +22,7 @@ To understand how tts requests to this endpoint flow through AllTalk V2, please 
 | `rvcnarrator_voice_gen` | string | The name of the RVC voice file for the narrator. Format: `folder\file.pth` or `Disabled` |
 | `rvcnarrator_pitch` | integer | The pitch for the RVC voice for the narrator. Range: -24 to 24 |
 | `text_not_inside` | string | Specify handling of lines not inside quotes or asterisks. Options: `character`, `narrator`, `silent` |
-| `language` | string | Choose the language for TTS. (See supported languages below) |
+| `language` | string | Choose the language for TTS or use `auto` for auto detection. (See supported languages below) |
 | `output_file_name` | string | The name of the output file (excluding the .wav extension). |
 | `output_file_timestamp` | boolean | Add a timestamp to the output file name. |
 | `autoplay` | boolean | Enable or disable playing the generated TTS to your standard sound output device at the Terminal/Command prompt window. |
@@ -36,6 +36,7 @@ To understand how tts requests to this endpoint flow through AllTalk V2, please 
 
 | Code | Language |
 |------|----------|
+| `auto` | Auto detect language |
 | `ar` | Arabic |
 | `zh-cn` | Chinese (Simplified) |
 | `cs` | Czech |
