@@ -35,7 +35,7 @@ The error `CRYPT_E_NO_REVOCATION_CHECK` typically means:
 1. **Ensure Correct System Time and Date**  
    Make sure your system time, date, and timezone are accurate. Certificates depend on correct timestamps to verify their validity.
 
-2. **Update `curl` to a new build**  
+2. **Update `curl` to a new build** - **Ensure you have done this** 
    Sometimes newer versions of `curl` handle certificates differently. Updating to the latest version from [curl's website](https://curl.se/windows/) has been known to resolve issues in the past, so this is highly recommended as a troubleshooting step.
 
 3. **Check Internet Connection and Firewall Settings**  
@@ -55,6 +55,18 @@ The error `CRYPT_E_NO_REVOCATION_CHECK` typically means:
      sudo apt update && sudo apt install --reinstall ca-certificates   # Debian/Ubuntu
      sudo update-ca-certificates                                       # Update cert store
      ```
+6. **Add `--ssl-no-revoke` to all curl commands in `atsetup.bat`**<br>
+   This technically speaking is a security risk as it bypasses checks to make sure things you are downloading are coming from a safe source, hence I do and will not add this to standard the setup routine. You would manually edit `atsetup.bat` and any lines that start with `curl` you would add `--ssl-no-revoke` onto the end of them e.g. 
+
+   `curl -LO https://github.com/erew1.....311-win_amd64.whl`
+
+   you would add `--ssl-no-revoke` onto the end:
+
+   `curl -LO https://github.com/erew1.....311-win_amd64.whl --ssl-no-revoke`
+
+   which should bypass the ssl revocation check.
+
+   As the line numbers change when updating atsetup.bat I cannot specify the exact line numbers here.
 
 ### Additional Context on Certificate Validation
 Certificate validation checks occur locally on your machine, but they may also involve communication with a Certificate Authority (CA). Here’s a simplified explanation:
