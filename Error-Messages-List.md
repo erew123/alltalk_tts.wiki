@@ -1253,3 +1253,29 @@ For more detailed discussions on this topic, you can refer to:
 - [GitHub Issue Comment on Tokenizer Limits](https://github.com/coqui-ai/TTS/issues/1680#issuecomment-1812220966)
 
 </details>
+
+#### 🟩 Audio Cut Off/Not all Text to Speech generated
+
+<details>
+<summary>Explanation and Potential Solutions</summary>
+
+Using one of the TTS engines, audio is cut short, not produced correctly etc.
+
+### Explanation:
+I do **NOT** make any of the underlying TTS engines or models, they are developed/made/managed and maintained by the original 3rd parties. 
+
+If you want to confirm that AllTalk is passing over the **full** text to whatever TTS engine you are using, please enable the `debug_fullttstext` in the debug options as [detailed here](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-Debug-Options#debug_fullttstext) in the Gradio interface > `Global Settings' tab. Whatever is shown in the console output is passed onto the underlying TTS engine, its then up to the underlying TTS engine to generate the TTS and hand it back to AllTalk.
+
+### Potential Solutions:
+1. **Contact the TTS engine developer**: The link to the developers sites can be found in the AllTalk interface in `TTS Engine Settings` > `{chosen TTS engine}` > `Engine Information`. A list with links to the TTS developers sites is also [maintained here](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-QuickStart-Guide#currently-available-tts-engines)
+
+2. **Ensure correct punctuation/formatting**: Anecdotal experience suggests ensuring you have correct punctuation e.g. ensure there is a full stop/period at the end of sentences. 
+
+3. **Voice cloning engines**: When using voice cloning, audio samples that cut early have been observed to potentially lead to cut audio or additions of audio silences. 
+
+4. **Coqui/XTTS specific**: DeepSpeed **may** have some impact, but I have been unable to validate this. You can:
+
+   - Try disabling DeepSpeed to see if that helps with the issue (if you have DeepSpeed enabled).
+   - Try the alternative generation method `API TTS`, which can be loaded with the `Load Different Model` choices on the Gradio interface `Generate TTS` tab.
+
+</details>
