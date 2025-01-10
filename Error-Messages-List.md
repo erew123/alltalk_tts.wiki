@@ -1269,7 +1269,7 @@ If you want to confirm that AllTalk is passing over the **full** text to whateve
 With that debugging enabled, whatever is shown in the console output is passed onto the underlying TTS engine, its then up to the underlying TTS engine to generate the TTS and hand it back to AllTalk.
 
 ### Potential Solutions:
-1. **Contact the TTS engine developer**: The link to the developers sites can be found in the AllTalk interface in `TTS Engine Settings` > `{chosen TTS engine}` > `Engine Information`. A list with links to the TTS developers sites is also [maintained here](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-QuickStart-Guide#currently-available-tts-engines)
+1. **Contact the TTS engine developer**: Raise the issue with the original developers if you believe there is a bug they need to investigate. The link to the developers sites can be found in the AllTalk interface in `TTS Engine Settings` > `{chosen TTS engine}` > `Engine Information`. A list with links to the TTS developers sites is also [maintained here](https://github.com/erew123/alltalk_tts/wiki/AllTalk-V2-QuickStart-Guide#currently-available-tts-engines). 
 
 2. **Ensure correct punctuation/formatting**: Anecdotal experience suggests ensuring you have correct punctuation e.g. ensure there is a full stop/period at the end of sentences. 
 
