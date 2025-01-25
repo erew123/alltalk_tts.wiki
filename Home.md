@@ -1,5 +1,7 @@
 The pages within the Wiki are aimed towards **AllTalk V2** and therefore may not be applicable to **AllTalk V1**
 
+**Important Project status update & support message** [here](https://github.com/erew123/alltalk_tts/issues/377)
+
 ## 📖 General Installation Options
 
 **Typical Installation Options**
