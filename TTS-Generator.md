@@ -103,16 +103,69 @@ Generates a subtitle file matching your exported WAV file with the correct times
 
 ## Analyzing Generated TTS
 
-The **Analyze TTS** feature scans WAV files and compares original text with generated TTS, flagging inconsistencies.
+The Analysis feature uses Whisper to compare generated audio with original text. This can be used to highlight TTS that doesn't sound correct because you may have gone beyond a TTS engines text length limit for an individual TTS generation **or** because of other reasons (examples below). This is nothing more than a guide to highlight TTS generations you **may** wish to check/inspect.
 
-- Uses Whisper Larger-v2 AI engine (2.5GB download on first use).
-- Adjustable accuracy percentage (96-98% recommended for best results).
-- Test with small text samples (10-20 lines) to understand detection patterns.
-- Results viewable in terminal/command prompt window.
-- Usable on non-Nvidia GPU systems, but may be slow on CPUs.
+### How Analysis Works
+1. Uses Whisper to transcribe the generated audio
+2. Compares transcription with original text
+3. Highlights potential issues in red
 
-### Accuracy Considerations
-The analyzer attempts to identify similar-sounding words (e.g., "their" vs "there") to reduce false positives. Higher accuracy settings may increase unwanted detections.
+### Understanding Analysis Results
+
+Red highlights (problematic segments) may appear due to:
+
+1. **Punctuation Differences**:
+   - Original: "...Sorry, uh...allergies"
+   - Transcribed: "Sorry allergies"
+   - Multiple periods and punctuation marks aren't pronounced in TTS
+
+2. **Homophones**:
+   - Words that sound alike but are spelled differently
+   - Example: "there" vs "their" vs "they're"
+   - Whisper transcribes based on sound, not context
+
+3. **Token Length Issues**:
+   - Text exceeding a TTS engine's limits (use smaller chunk sizes)
+   - Resulting in garbled or incomplete audio
+
+### Adjusting Analysis Sensitivity
+
+#### Accuracy Settings
+- Higher percentages (98-99%): Stricter matching
+- Lower percentages (90-97%): More flexible matching
+- Adjust based on your quality requirements
+
+#### Available Whisper Models
+- Large-v3 (Default): Best accuracy, slower processing
+- Tiny/Base: Faster, less accurate
+- Medium: Balance of speed and accuracy
+- Turbo: Optimized for speed
+
+### Best Practices for Analysis
+
+1. Start with small text samples (10-20 lines)
+2. Use 96-98% accuracy for initial testing
+3. Adjust accuracy based on your needs
+4. Check red-highlighted sections manually
+5. Consider context when evaluating homophones
+
+## Understanding TTS Engine Limitations
+
+Each TTS engine in AllTalk has built-in manufacturer limits that affect text processing, for example:
+
+- **XTTS Model**: 250 character limit per generation in English (varies by language)
+- **Character Limits by Language**:
+  - English: 250 characters
+  - Chinese: Approximately 200 characters
+  - Other languages: Limits vary by specific language
+
+These limits are not AllTalk restrictions but are built into the underlying TTS engines themselves. Exceeding these limits can result in:
+- Quality degradation
+- Audio artifacts
+- Unexpected sounds or silences
+- Incomplete generation
+
+As such, sticking with a smaller chunk size can assist in ensuring you don't breach a TTS engine's text to speech limit per single generation. Please see each TTS engines manufacturer website for in-depth information on their TTS engine's capabilties.
 
 ## Tips for Correct Pronunciation
 
