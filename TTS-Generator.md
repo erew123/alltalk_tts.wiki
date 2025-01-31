@@ -165,7 +165,7 @@ These limits are not AllTalk restrictions but are built into the underlying TTS 
 - Unexpected sounds or silences
 - Incomplete generation
 
-As such, sticking with a smaller chunk size can assist in ensuring you don't breach a TTS engine's text to speech limit per single generation. Please see each TTS engines manufacturer website for in-depth information on their TTS engine's capabilties.
+As such, sticking with a smaller chunk size can assist in ensuring you don't breach a TTS engine's text to speech limit per single generation. Please see each TTS engines manufacturer website for in-depth information on their TTS engine's capabilities.
 
 ## Tips for Correct Pronunciation
 
